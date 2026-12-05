@@ -40,24 +40,57 @@ const S = {
 };
 const player = new Player();
 
-/* ---------- sleep timer (specific HH:MM) ---------- */
-let sleepTick = 0;
+/* ---------- sleep timer (scroll-snap wheel HH:MM) ---------- */
+let sleepTick = 0, pickH = 0, pickM = 0;
+const ITEM_H = 44;
+function buildWheels() {
+  const wh = $('#wheelH'), wm = $('#wheelM');
+  if (wh.children.length) return;
+  wh.innerHTML = Array.from({ length: 24 }, (_, i) => `<div data-v="${i}">${pad2(i)}</div>`).join('');
+  wm.innerHTML = Array.from({ length: 60 }, (_, i) => `<div data-v="${i}">${pad2(i)}</div>`).join('');
+  const wire = (el, max, set) => {
+    let t = 0;
+    const sync = () => {
+      const idx = Math.max(0, Math.min(max - 1, Math.round(el.scrollTop / ITEM_H)));
+      set(idx);
+      [...el.children].forEach((c, i) => c.classList.toggle('on', i === idx));
+      updateTimerPreview();
+    };
+    el.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(sync, 40); }, { passive: true });
+    el.addEventListener('click', e => {
+      const d = e.target.closest('div[data-v]'); if (!d) return;
+      el.scrollTo({ top: Number(d.dataset.v) * ITEM_H, behavior: 'smooth' });
+    });
+  };
+  wire(wh, 24, v => { pickH = v; });
+  wire(wm, 60, v => { pickM = v; });
+}
+function updateTimerPreview() {
+  const now = new Date();
+  const target = new Date(now.getFullYear(), now.getMonth(), now.getDate(), pickH, pickM, 0, 0);
+  const day = target.getTime() <= now.getTime() ? '明天' : '今天';
+  $('#timerPreview').textContent = `将于 ${day} ${pad2(pickH)}:${pad2(pickM)} 自动停止播放`;
+}
 function openTimer(show = true) {
   $('#timerSheet').classList.toggle('hide', !show);
   if (!show) return;
+  buildWheels();
   const d = S.sleepAt ? new Date(S.sleepAt) : new Date(Date.now() + 30 * 60 * 1000);
-  $('#timerInput').value = `${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+  pickH = d.getHours(); pickM = d.getMinutes();
+  const wh = $('#wheelH'), wm = $('#wheelM');
+  wh.scrollTop = pickH * ITEM_H;
+  wm.scrollTop = pickM * ITEM_H;
+  [...wh.children].forEach((c, i) => c.classList.toggle('on', i === pickH));
+  [...wm.children].forEach((c, i) => c.classList.toggle('on', i === pickM));
+  updateTimerPreview();
 }
 function saveTimer() {
-  const val = $('#timerInput').value;
-  if (!val || !/^\d{2}:\d{2}$/.test(val)) return toast('请选择具体时间');
-  const [h, m] = val.split(':').map(Number);
   const now = new Date();
-  const target = new Date(now.getFullYear(), now.getMonth(), now.getDate(), h, m, 0, 0);
+  const target = new Date(now.getFullYear(), now.getMonth(), now.getDate(), pickH, pickM, 0, 0);
   let tomorrow = false;
   if (target.getTime() <= now.getTime()) { target.setDate(target.getDate() + 1); tomorrow = true; }
   S.sleepAt = target.getTime();
-  S.sleepLabel = `${pad2(h)}:${pad2(m)}`;
+  S.sleepLabel = `${pad2(pickH)}:${pad2(pickM)}`;
   clearInterval(sleepTick);
   sleepTick = setInterval(() => {
     if (Date.now() >= S.sleepAt) {
@@ -97,9 +130,10 @@ async function refreshNowPlaying() {
   const pv = S.prov; if (!pv?.qt) return;
   try {
     for (let page = 1; page < 5; page++) {
-      const d = await getJSON(`https://rapi.qingting.fm/categories/${pv.qt}/channels?page=${page}&pagesize=100`);
-      for (const it of d.Data.items) if (it.nowplaying?.title) S.nowplaying['qt' + it.content_id] = it.nowplaying.title;
-      if (d.Data.items.length < 100) break;
+      const d = await getJSON(`https://rapi.qingting.fm/categories/${pv.qt}/channels?with_total=true&page=${page}&pagesize=100`);
+      const items = Array.isArray(d.Data) ? d.Data : (d.Data?.items || []);
+      for (const it of items) if (it.nowplaying?.title) S.nowplaying['qt' + it.content_id] = it.nowplaying.title;
+      if (items.length < 100) break;
     }
     document.querySelectorAll('.row[data-id]').forEach(el => { const n = S.nowplaying[el.dataset.id]; const x = el.querySelector('.np'); if (x && n) x.textContent = '正在播：' + n; });
     updateMini(); updateFull();

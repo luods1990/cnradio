@@ -127,11 +127,17 @@ main { padding: 0 12px; }
 .prog-info small { display: block; font-size: 12px; color: var(--sub); margin-top: 2px; }
 .prog-live { flex: none; padding: 2px 8px; border-radius: 10px; background: color-mix(in srgb, var(--acc) 14%, transparent); color: var(--acc); font-size: 11px; font-weight: 600; }
 
-/* sleep timer sheet */
+/* sleep timer sheet: iOS-style scroll-snap wheel */
 .timer-card { max-width: 440px; }
-.timer-hint { margin: 0 0 16px; font-size: 13px; color: var(--sub); }
-.timer-pick { display: flex; justify-content: center; margin-bottom: 20px; }
-#timerInput { font: 600 32px/1.2 ui-monospace, "SF Mono", Menlo, monospace; padding: 12px 24px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
+.timer-hint { margin: 0 0 12px; font-size: 13px; color: var(--sub); text-align: center; }
+.wheel-box { position: relative; display: flex; align-items: center; justify-content: center; gap: 6px; height: 220px; margin: 0 auto 18px; max-width: 260px; user-select: none; }
+.wheel-bar { position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); border-radius: 12px; background: var(--chip); pointer-events: none; }
+.wheel { position: relative; z-index: 1; width: 96px; height: 220px; overflow-y: auto; scroll-snap-type: y mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; mask-image: linear-gradient(180deg, transparent 0%, #000 30%, #000 70%, transparent 100%); -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 30%, #000 70%, transparent 100%); }
+.wheel::-webkit-scrollbar { display: none; }
+.wheel::before, .wheel::after { content: ""; display: block; height: 88px; }
+.wheel div { height: 44px; line-height: 44px; text-align: center; scroll-snap-align: center; font: 600 22px/44px ui-monospace, "SF Mono", Menlo, monospace; color: var(--sub); cursor: pointer; transition: color .12s, transform .12s; }
+.wheel div.on { color: var(--fg); font-size: 26px; }
+.wheel-sep { position: relative; z-index: 1; font: 700 24px/1 ui-monospace, "SF Mono", Menlo, monospace; color: var(--fg); padding-bottom: 3px; }
 .timer-acts { display: flex; gap: 10px; }
 .timer-acts button { flex: 1; height: 44px; border-radius: 12px; font-weight: 600; }
 .t-off { background: var(--chip); color: var(--sub); }

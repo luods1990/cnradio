@@ -71,8 +71,13 @@
 <section class="sheet hide" id="timerSheet" aria-label="定时关闭">
   <div class="sheet-card timer-card">
     <header><b>定时关闭</b><button class="x" id="timerClose" aria-label="关闭">✕</button></header>
-    <p class="timer-hint">选择自动停止播放的时间（若早于当前时间则按明天计算）</p>
-    <div class="timer-pick"><input type="time" id="timerInput"></div>
+    <p class="timer-hint" id="timerPreview">滑动选择自动停止播放的时间</p>
+    <div class="wheel-box">
+      <div class="wheel-bar" aria-hidden="true"></div>
+      <div class="wheel" id="wheelH" aria-label="小时"></div>
+      <span class="wheel-sep" aria-hidden="true">:</span>
+      <div class="wheel" id="wheelM" aria-label="分钟"></div>
+    </div>
     <div class="timer-acts">
       <button class="t-off" id="timerClear">关闭定时</button>
       <button class="t-ok" id="timerSave">确定</button>
