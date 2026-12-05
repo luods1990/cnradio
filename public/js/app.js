@@ -16,19 +16,53 @@ const ICON = {
   pause: '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>',
   load: '<svg viewBox="0 0 24 24" class="spin"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7z"/></svg>',
   heart: '<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.3 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.7 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21Z"/></svg>',
+  clock: '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7Z"/></svg>',
   radio: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a2f3a"/><rect x="12" y="24" width="40" height="26" rx="5" fill="#e8553f"/><circle cx="24" cy="37" r="7" fill="#2a2f3a"/><rect x="35" y="32" width="12" height="3" rx="1.5" fill="#fff"/><rect x="35" y="39" width="12" height="3" rx="1.5" fill="#fff"/><path d="M20 24 44 12" stroke="#c9ced8" stroke-width="3" stroke-linecap="round"/></svg>'),
+  cnr: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#c82820"/><circle cx="32" cy="32" r="20" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"/><text x="32" y="38" text-anchor="middle" fill="#fff" font-family="-apple-system,PingFang SC,sans-serif" font-size="18" font-weight="700">央广</text></svg>'),
 };
+const fallbackImg = s => s?.p === '中央台' ? ICON.cnr : ICON.radio;
+const coverOf = s => s?.img || fallbackImg(s);
+function setImg(el, s) { el.onerror = () => { el.onerror = null; el.src = fallbackImg(s); }; el.src = coverOf(s); }
 
 const NAT_CODE = 'national';
 
 /* ---------- state ---------- */
 const S = {
   index: null, prov: null, provData: {}, national: [], nowplaying: {},
-  tab: 'all', sort: LS.get('sort', 'hot'), city: '', q: '',
+  tab: 'all', city: '', q: '',
   favs: LS.get('favs', []), recent: LS.get('recent', []),
   visible: [], current: null,
+  sleepAt: 0, sleepStep: 0,
 };
 const player = new Player();
+
+/* ---------- sleep timer ---------- */
+const SLEEP_MINS = [0, 15, 30, 60];
+let sleepTick = 0;
+function cycleSleep() {
+  S.sleepStep = (S.sleepStep + 1) % SLEEP_MINS.length;
+  const mins = SLEEP_MINS[S.sleepStep];
+  clearInterval(sleepTick);
+  if (!mins) {
+    S.sleepAt = 0; updateTimerBtn(); toast('已关闭定时'); return;
+  }
+  S.sleepAt = Date.now() + mins * 60 * 1000;
+  updateTimerBtn(); toast(`将在 ${mins} 分钟后停止播放`);
+  sleepTick = setInterval(() => {
+    const left = S.sleepAt - Date.now();
+    if (left <= 0) {
+      clearInterval(sleepTick); S.sleepAt = 0; S.sleepStep = 0;
+      player.stop(); updateTimerBtn(); toast('定时时间到，已停止播放');
+    } else updateTimerBtn();
+  }, 1000);
+}
+function updateTimerBtn() {
+  const btn = $('#fTimer'); if (!btn) return;
+  if (!S.sleepAt) { btn.innerHTML = ICON.clock + '定时关闭'; btn.classList.remove('on'); return; }
+  const sec = Math.max(0, Math.ceil((S.sleepAt - Date.now()) / 1000));
+  const m = Math.floor(sec / 60), s = String(sec % 60).padStart(2, '0');
+  btn.innerHTML = ICON.clock + `${m}:${s}`; btn.classList.add('on');
+}
 
 /* ---------- data ---------- */
 async function getJSON(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }
@@ -58,16 +92,8 @@ async function refreshNowPlaying() {
 }
 setInterval(refreshNowPlaying, 4 * 60 * 1000);
 
-/* ---------- filtering / sorting ---------- */
+/* ---------- search ---------- */
 const primary = s => s.fm?.length ? ['fm', s.fm[0]] : s.am?.length ? ['am', s.am[0]] : null;
-function sortList(list) {
-  const by = {
-    hot: (a, b) => (b.hot || 0) - (a.hot || 0),
-    name: (a, b) => a.n.localeCompare(b.n, 'zh'),
-    freq: (a, b) => { const pa = primary(a), pb = primary(b); if (!pa || !pb) return pa ? -1 : pb ? 1 : 0; return pa[0] !== pb[0] ? (pa[0] === 'fm' ? -1 : 1) : pa[1] - pb[1]; },
-  }[S.sort];
-  return [...list].sort(by);
-}
 function matchQuery(s, q) {
   const num = q.replace(/^(fm|am|调频|中波)\s*/i, '');
   if (/^\d+(\.\d+)?$/.test(num)) { const v = parseFloat(num); return (s.fm || []).some(f => Math.abs(f - v) < 0.05) || (s.am || []).includes(v); }
@@ -76,11 +102,11 @@ function matchQuery(s, q) {
 }
 
 /* ---------- rendering ---------- */
-function badge(s) {
-  const pr = primary(s);
-  if (!pr) return `<span class="fq none">${s.p === '中央台' ? '央广' : '网络'}</span>`;
-  const [b, v] = pr; const more = (s.fm?.length || 0) + (s.am?.length || 0) - 1;
-  return `<span class="fq ${b}"><i>${b.toUpperCase()}</i>${fmt[b](v)}${more > 0 ? `<em>+${more}</em>` : ''}</span>`;
+function freqTags(s) {
+  const tags = [];
+  if (s.fm?.length) tags.push(`<span class="ftag fm">FM ${fmt.fm(s.fm[0])}</span>`);
+  if (s.am?.length) tags.push(`<span class="ftag am">AM ${s.am[0]}</span>`);
+  return tags.join('');
 }
 function freqText(s) {
   const a = [];
@@ -91,39 +117,51 @@ function freqText(s) {
 function row(s, showProv = false) {
   const fav = S.favs.some(f => f.id === s.id);
   const np = S.nowplaying[s.id];
+  const isCur = S.current?.id === s.id;
+  const isPlaying = isCur && player.playing;
   const where = showProv && s.p && s.p !== s.c ? `${s.p}${s.c ? ' · ' + s.c : ''}` : s.c;
   const sub = [where, s.cat].filter(Boolean).join(' · ');
-  return `<div class="row${S.current?.id === s.id ? ' cur' : ''}" data-id="${esc(s.id)}" role="button" tabindex="0">
-    ${badge(s)}
-    <div class="meta"><b>${esc(s.n)}</b><small>${esc(sub)}${s.warn ? ' · <span class="warn">信号不稳</span>' : ''}</small><small class="np">${np ? '正在播：' + esc(np) : ''}</small></div>
+  return `<div class="row${isCur ? ' cur' : ''}" data-id="${esc(s.id)}" role="button" tabindex="0">
+    <div class="thumb-wrap">
+      <img src="${esc(coverOf(s))}" alt="" loading="lazy" data-fb="${esc(fallbackImg(s))}">
+      ${isPlaying ? '<div class="eq"><i></i><i></i><i></i></div>' : ''}
+    </div>
+    <div class="meta">
+      <b>${esc(s.n)}</b>
+      <small>${freqTags(s)}<span class="sub-txt">${esc(sub)}${s.warn ? ' · <span class="warn">信号不稳</span>' : ''}</span></small>
+      <small class="np">${np ? '正在播：' + esc(np) : ''}</small>
+    </div>
     <button class="fav${fav ? ' on' : ''}" data-fav="${esc(s.id)}" aria-label="收藏">${ICON.heart}</button>
   </div>`;
 }
-function section(title, list, showProv = false) {
+function section(title, list, showProv = false, actHtml = '') {
   if (!list.length) return '';
-  return `<h3>${esc(title)}<span>${list.length}</span></h3>` + list.map(s => row(s, showProv)).join('');
+  return `<div class="sec-hd"><h3>${esc(title)}<span>${list.length}</span></h3>${actHtml}</div>` + list.map(s => row(s, showProv)).join('');
+}
+function bindImgFallbacks(root) {
+  root.querySelectorAll('img[data-fb]').forEach(img => {
+    img.onerror = () => { img.onerror = null; img.src = img.dataset.fb; };
+  });
 }
 
 let renderTok = 0;
 async function render() {
   const tok = ++renderTok;
   const main = $('#list');
-  $('#sort').classList.toggle('hide', S.tab !== 'all' && !S.q);
 
   let html = '', visible = [];
   if (S.q) {
-    // search across 中央台 + every published province
     const all = [...S.national];
     for (const pv of S.index.provinces.filter(p => p.enabled)) { try { const x = await loadProvince(pv.code); all.push(...x.stations); } catch {} }
     if (tok !== renderTok) return;
     const seen = new Set();
-    const hits = sortList(all.filter(s => !seen.has(s.id) && seen.add(s.id) && matchQuery(s, S.q)));
+    const hits = all.filter(s => !seen.has(s.id) && seen.add(s.id) && matchQuery(s, S.q));
     visible = hits;
     html = hits.length ? section(`搜索“${S.q}”`, hits, true) : `<div class="empty">没有找到“${esc(S.q)}”</div>`;
   } else if (S.tab === 'recent') {
     const list = S.recent.map(r => stationById(r.id) || r);
     visible = list;
-    html = list.length ? section('最近收听', list, true) : `<div class="empty">还没有收听记录</div>`;
+    html = list.length ? section('最近收听', list, true, '<button class="sec-act" id="clearRecent">清空</button>') : `<div class="empty">还没有收听记录</div>`;
   } else if (S.tab === 'fav') {
     const list = S.favs.map(f => stationById(f.id) || f);
     visible = list;
@@ -134,13 +172,15 @@ async function render() {
     if (tok !== renderTok) return;
     let list = d.stations;
     if (S.city) list = list.filter(s => s.c === S.city);
-    list = S.prov.code === NAT_CODE && S.sort === 'hot' ? [...list] : sortList(list);
     visible = list;
-    const title = S.prov.code === NAT_CODE ? '中央台' : `${S.prov.name}${S.city ? ' · ' + S.city : ''}`;
+    const title = S.prov.code === NAT_CODE ? '中央台' : `${S.prov.name}${S.city ? ' · ' + S.city.replace(/(市|土家族苗族自治州)$/, '') : ''}`;
     html = list.length ? section(title, list) : `<div class="empty">这个地区暂无电台</div>`;
   }
   S.visible = visible;
-  main.innerHTML = html + `<p class="foot">数据更新于 ${new Date(S.index.generatedAt).toLocaleDateString('zh-CN')} · 直播流来自蜻蜓FM、央广，频率仅供参考</p>`;
+  main.innerHTML = html;
+  bindImgFallbacks(main);
+  const clr = $('#clearRecent');
+  if (clr) clr.onclick = () => { S.recent = []; LS.set('recent', []); toast('已清空最近收听'); render(); };
 }
 
 function renderCities() {
@@ -149,7 +189,11 @@ function renderCities() {
   const d = S.provData[S.prov.code];
   if (!d) { box.innerHTML = ''; return; }
   const cnt = {}; d.stations.forEach(s => { if (s.c) cnt[s.c] = (cnt[s.c] || 0) + 1; });
-  const cities = Object.entries(cnt).sort((a, b) => b[1] - a[1]);
+  const cities = Object.entries(cnt).sort((a, b) => {
+    if (a[0] === '省台') return -1;
+    if (b[0] === '省台') return 1;
+    return b[1] - a[1];
+  });
   box.innerHTML = `<button data-c="" class="${S.city ? '' : 'on'}">全省</button>` + cities.map(([c, n]) => `<button data-c="${esc(c)}" class="${S.city === c ? 'on' : ''}">${esc(c.replace(/(市|土家族苗族自治州)$/, ''))}<i>${n}</i></button>`).join('');
 }
 
@@ -161,13 +205,24 @@ function stationById(id) {
 }
 const snap = s => ({ id: s.id, n: s.n, u: s.u, fm: s.fm, am: s.am, img: s.img, c: s.c, p: s.p, cat: s.cat });
 
+function syncRowIndicators() {
+  document.querySelectorAll('.row').forEach(el => {
+    const isCur = S.current?.id === el.dataset.id;
+    el.classList.toggle('cur', isCur);
+    const wrap = el.querySelector('.thumb-wrap'); if (!wrap) return;
+    const eq = wrap.querySelector('.eq');
+    const need = isCur && player.playing;
+    if (need && !eq) wrap.insertAdjacentHTML('beforeend', '<div class="eq"><i></i><i></i><i></i></div>');
+    else if (!need && eq) eq.remove();
+  });
+}
+
 function play(s) {
   S.current = s;
   player.play(s);
   S.recent = [snap(s), ...S.recent.filter(r => r.id !== s.id)].slice(0, 30); LS.set('recent', S.recent);
   LS.set('last', snap(s));
-  document.querySelectorAll('.row.cur').forEach(e => e.classList.remove('cur'));
-  document.querySelectorAll(`.row[data-id="${CSS.escape(s.id)}"]`).forEach(e => e.classList.add('cur'));
+  if (S.tab === 'recent' && !S.q) render(); else syncRowIndicators();
   updateMini(); updateFull(); mediaSession();
 }
 function step(dir) {
@@ -180,7 +235,7 @@ function ppIcon() { return player.state === 'loading' ? ICON.load : player.playi
 function updateMini() {
   const s = S.current; if (!s) return;
   $('#mini').classList.remove('hide'); document.body.classList.add('has-mini');
-  $('#miniImg').src = s.img || ICON.radio;
+  setImg($('#miniImg'), s);
   $('#miniName').textContent = s.n;
   const pr = primary(s);
   const st = { loading: '连接中…', error: '暂时无法播放', paused: '已暂停' }[player.state];
@@ -189,31 +244,16 @@ function updateMini() {
 }
 function updateFull() {
   const s = S.current; if (!s) return;
-  const pr = primary(s);
-  $('#fBand').textContent = pr ? pr[0].toUpperCase() : 'LIVE';
-  $('#fFreq').textContent = pr ? fmt[pr[0]](pr[1]) : '----';
-  $('#fUnit').textContent = pr ? (pr[0] === 'fm' ? 'MHz' : 'kHz') : '';
-  drawScale(pr);
-  $('#fImg').src = s.img || ICON.radio;
+  setImg($('#fImg'), s);
   $('#fName').textContent = s.n;
   $('#fWhere').textContent = [s.p, s.c && s.c !== s.p ? s.c : '', s.cat].filter(Boolean).join(' · ') + (freqText(s) ? `\n${freqText(s)}` : '');
   $('#fNow').textContent = S.nowplaying[s.id] ? '正在播：' + S.nowplaying[s.id] : '';
-  $('#fDesc').textContent = [s.note, s.d].filter(Boolean).join('\n');
   $('#fPP').innerHTML = ppIcon();
   const fav = S.favs.some(f => f.id === s.id);
   $('#fFav').innerHTML = ICON.heart + (fav ? '已收藏' : '收藏'); $('#fFav').classList.toggle('on', fav);
+  updateTimerBtn();
   $('#fState').textContent = { loading: '连接中…', error: '暂时无法播放，可稍后再试或换个台', paused: '', playing: '直播中', idle: '' }[player.state];
-  $('#fState').className = player.state;
-}
-function drawScale(pr) {
-  const el = $('#fScale');
-  const [b, v] = pr || ['fm', null];
-  const [lo, hi, major] = b === 'fm' ? [87, 108, 2] : [522, 1611, 100];
-  let ticks = '';
-  const start = b === 'fm' ? 88 : 600;
-  for (let x = start; x <= hi; x += major) ticks += `<span style="left:${((x - lo) / (hi - lo)) * 100}%">${x}</span>`;
-  const pos = v == null ? -10 : ((v - lo) / (hi - lo)) * 100;
-  el.innerHTML = ticks + `<i style="left:${pos}%"></i>`;
+  $('#fState').className = 'fstate ' + player.state;
 }
 function mediaSession() {
   if (!('mediaSession' in navigator) || !S.current) return;
@@ -230,7 +270,7 @@ function mediaSession() {
   ms.setActionHandler('nexttrack', () => step(1));
 }
 player.addEventListener('state', e => {
-  updateMini(); updateFull();
+  updateMini(); updateFull(); syncRowIndicators();
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = player.playing ? 'playing' : 'paused';
   if (e.detail === 'error') toast(`${S.current?.n || ''} 暂时无法播放`);
 });
@@ -264,6 +304,7 @@ async function setProv(code, silent) {
     : S.index.provinces.find(p => p.code === code && p.enabled);
   if (!pv) return;
   S.prov = pv; S.city = ''; LS.set('prov', code);
+  if (S.q) { S.q = ''; $('#q').value = ''; }
   $('#provName').textContent = pv.name;
   openProv(false);
   if (S.tab !== 'all') setTab('all');
@@ -290,10 +331,7 @@ function bind() {
   $('#provGrid').onclick = e => { const b = e.target.closest('button[data-code]'); if (b) setProv(b.dataset.code); };
   $('#locBtn').onclick = locate;
 
-  const seg = $('#tab');
-  seg.onclick = e => { const b = e.target.closest('button'); if (!b) return; setTab(b.dataset.v); };
-  $('#sort').value = S.sort;
-  $('#sort').onchange = e => { S.sort = e.target.value; LS.set('sort', S.sort); render(); };
+  $('#tab').onclick = e => { const b = e.target.closest('button'); if (!b) return; setTab(b.dataset.v); };
   $('#cities').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.city = b.dataset.c; renderCities(); render(); };
 
   let qT = 0;
@@ -316,6 +354,7 @@ function bind() {
   $('#fPrev').onclick = () => step(-1);
   $('#fNext').onclick = () => step(1);
   $('#fFav').onclick = () => S.current && toggleFav(S.current.id);
+  $('#fTimer').onclick = cycleSleep;
   window.addEventListener('popstate', () => { if (!$('#full').classList.contains('hide')) openFull(false, true); });
   document.addEventListener('keydown', e => {
     if (e.target.tagName === 'INPUT') return;

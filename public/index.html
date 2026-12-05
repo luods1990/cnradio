@@ -25,7 +25,6 @@
   <div class="seg" id="tab" role="tablist">
     <button data-v="all" class="on">全部</button><button data-v="recent">最近收听</button><button data-v="fav">我的收藏</button>
   </div>
-  <select id="sort" aria-label="排序"><option value="hot">按热度</option><option value="freq">按频率</option><option value="name">按名称</option></select>
 </nav>
 <div class="chips" id="cities"></div>
 
@@ -36,26 +35,26 @@
   <button class="pp" id="miniPP" aria-label="播放/暂停"></button>
 </div>
 
-<section class="full hide" id="full" aria-label="正在播放">
-  <button class="close" id="fullClose" aria-label="收起"><svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg></button>
-  <div class="dial">
-    <div class="lcd"><span id="fBand">FM</span><b id="fFreq">--</b><span id="fUnit">MHz</span></div>
-    <div class="scale" id="fScale"></div>
+<section class="full hide" id="full" aria-label="电台详情">
+  <header class="full-bar">
+    <button class="back" id="fullClose" aria-label="返回"><svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
+  </header>
+  <div class="full-main">
+    <img class="cover" id="fImg" alt="">
+    <h2 id="fName"></h2>
+    <p class="where" id="fWhere"></p>
+    <p class="now" id="fNow"></p>
+    <div class="ctrl">
+      <button id="fPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
+      <button class="pp big" id="fPP" aria-label="播放/暂停"></button>
+      <button id="fNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+    </div>
+    <div class="ctrl2">
+      <button id="fFav" aria-label="收藏"></button>
+      <button id="fTimer" aria-label="定时关闭"></button>
+    </div>
+    <p class="fstate" id="fState"></p>
   </div>
-  <img class="cover" id="fImg" alt="">
-  <h2 id="fName"></h2>
-  <p class="where" id="fWhere"></p>
-  <p class="now" id="fNow"></p>
-  <div class="ctrl">
-    <button id="fPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
-    <button class="pp big" id="fPP" aria-label="播放/暂停"></button>
-    <button id="fNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
-  </div>
-  <div class="ctrl2">
-    <button id="fFav" aria-label="收藏"></button>
-    <span id="fState"></span>
-  </div>
-  <p class="desc" id="fDesc"></p>
 </section>
 
 <section class="sheet hide" id="provSheet" aria-label="选择地区">

@@ -6,6 +6,8 @@ import { p, readJSON, parseFreqs } from './lib.mjs';
 export const qtUrls = id => [`https://lhttp.qtfm.cn/live/${id}/64k.mp3`, `https://lhttp-hw.qtfm.cn/live/${id}/64k.mp3`];
 
 const uniq = a => [...new Set(a)].sort((x, y) => x - y);
+const CITY_FIX = { '襄樊市': '襄阳市' };
+const fixCity = c => CITY_FIX[c] || c || '';
 
 export function loadConfig() {
   const cfg = readJSON(p('data/config.json'));
@@ -37,7 +39,7 @@ export function assemble() {
       const fm = o.replace ? (o.fm || []) : uniq([...auto.fm, ...(o.fm || [])]);
       const am = o.replace ? (o.am || []) : uniq([...auto.am, ...(o.am || [])]);
       stations.push({
-        id: 'qt' + c.id, name: o.name || c.name, province: prov, city: c.city, cat: c.cat, desc: c.desc,
+        id: 'qt' + c.id, name: o.name || c.name, province: prov, city: o.city ?? fixCity(c.city), cat: c.cat, desc: c.desc,
         cover: c.cover, urls: qtUrls(c.id), fm, am, audience: c.audience,
         fsrc: o.fm || o.am ? 'manual' : (auto.fm.length || auto.am.length ? 'auto' : ''),
         note: o.note || '',
