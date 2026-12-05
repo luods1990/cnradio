@@ -17,13 +17,13 @@
 </head>
 <body>
 <header class="top">
-  <button class="prov" id="provBtn" aria-label="选择省份"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span id="provName">选择省份</span><svg class="chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg></button>
+  <button class="prov" id="provBtn" aria-label="选择地区"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span id="provName">选择地区</span><svg class="chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg></button>
   <div class="search"><svg viewBox="0 0 24 24"><path d="M10 4a6 6 0 1 0 3.7 10.7l4.8 4.8 1.4-1.4-4.8-4.8A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><input id="q" type="search" placeholder="搜索台名、频率、城市" autocomplete="off" enterkeyhint="search"></div>
 </header>
 
 <nav class="filters">
-  <div class="seg" id="band" role="tablist">
-    <button data-v="all" class="on">全部</button><button data-v="fm">FM 调频</button><button data-v="am">AM 中波</button>
+  <div class="seg" id="tab" role="tablist">
+    <button data-v="all" class="on">全部</button><button data-v="recent">最近收听</button><button data-v="fav">我的收藏</button>
   </div>
   <select id="sort" aria-label="排序"><option value="hot">按热度</option><option value="freq">按频率</option><option value="name">按名称</option></select>
 </nav>
@@ -58,9 +58,9 @@
   <p class="desc" id="fDesc"></p>
 </section>
 
-<section class="sheet hide" id="provSheet" aria-label="选择省份">
+<section class="sheet hide" id="provSheet" aria-label="选择地区">
   <div class="sheet-card">
-    <header><b>选择省份</b><button id="locBtn">📍 定位</button><button class="x" id="provClose" aria-label="关闭">✕</button></header>
+    <header><b>选择地区</b><button id="locBtn">📍 定位</button><button class="x" id="provClose" aria-label="关闭">✕</button></header>
     <div class="grid" id="provGrid"></div>
     <p class="hint">灰色的省份正在整理数据，即将上线。</p>
   </div>

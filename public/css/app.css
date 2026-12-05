@@ -101,6 +101,8 @@ main h3 span { font-weight: 400; opacity: .7; }
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .grid button { height: 52px; border-radius: 12px; background: var(--card); font-weight: 600; box-shadow: 0 0 0 1px var(--line) inset; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .grid button i { font: 400 11px/1 -apple-system, sans-serif; color: var(--sub); margin-top: 3px; }
+.grid button.nat { grid-column: 1 / -1; flex-direction: row; gap: 8px; height: 48px; }
+.grid button.nat i { margin-top: 0; }
 .grid button.on { box-shadow: 0 0 0 2px var(--acc) inset; }
 .grid button.off { opacity: .35; cursor: default; font-weight: 400; }
 .hint { color: var(--sub); font-size: 12px; text-align: center; margin: 14px 0 0; }

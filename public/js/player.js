@@ -12,7 +12,7 @@ export class Player extends EventTarget {
     a.addEventListener('playing', () => this._set('playing'));
     a.addEventListener('waiting', () => { if (this.state === 'playing') this._set('loading'); this._watch(); });
     a.addEventListener('pause', () => { if (this.state !== 'loading' && this.state !== 'error') this._set('paused'); });
-    a.addEventListener('error', () => { if (a.getAttribute('src') || this.hls) this._fail('media error ' + (a.error?.code || '')); });
+    a.addEventListener('error', () => { if (!this.hls && a.getAttribute('src')) this._fail('media error ' + (a.error?.code || '')); });
     a.addEventListener('timeupdate', () => { if (this.state === 'playing') this._watch(); });
   }
 
@@ -37,7 +37,8 @@ export class Player extends EventTarget {
 
   _teardown() {
     if (this.hls) { this.hls.destroy(); this.hls = null; }
-    this.audio.pause(); this.audio.removeAttribute('src'); this.audio.load();
+    this.audio.pause();
+    if (this.audio.getAttribute('src')) { this.audio.removeAttribute('src'); this.audio.load(); }
   }
 
   _start() {
