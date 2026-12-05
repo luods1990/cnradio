@@ -1,9 +1,10 @@
 {
  "_说明": "中央广播电视总台（央广）的全国频率。直播流来自 satellitepull.cnr.cn（支持跨域）。全国发射频点太多，不在这里列；各省本地频点写在 overrides/<省>.json 的 relays 里。",
  "stations": [
-  {"id": "cnr-zgzs", "name": "中国之声",       "cat": ["资讯台"], "desc": "中央人民广播电台第一套节目，全国新闻综合广播。", "urls": ["https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8", "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8"]},
+  {"id": "cnr-zgzs", "name": "中国之声",       "cat": ["资讯台"], "desc": "中央人民广播电台第一套节目，全国新闻综合广播。", "urls": ["https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8", "https://lhttp.qtfm.cn/live/15318317/64k.mp3", "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8"]},
   {"id": "cnr-jjzs", "name": "经济之声",       "cat": ["经济台"], "desc": "中央人民广播电台第二套节目，财经资讯。",       "urls": ["https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8", "https://ngcdn002.cnr.cn/live/jjzs/index.m3u8"]},
   {"id": "cnr-yyzs", "name": "音乐之声",       "cat": ["音乐台"], "desc": "中央人民广播电台第三套节目，流行音乐。",       "urls": ["https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8"]},
+  {"id": "cnr-jdyy", "name": "经典音乐广播",   "cat": ["音乐台"], "desc": "中央广播电视总台经典音乐广播。",               "urls": ["https://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8"]},
   {"id": "cnr-thzs", "name": "台海之声",       "cat": ["资讯台"], "desc": "面向台湾地区的综合广播（原中华之声）。",       "urls": ["https://satellitepull.cnr.cn/live/wxzhzs/playlist.m3u8"]},
   {"id": "cnr-szzs", "name": "神州之声",       "cat": ["方言台"], "desc": "闽南话、客家话等方言综合广播。",               "urls": ["https://satellitepull.cnr.cn/live/wxszzs/playlist.m3u8"]},
   {"id": "cnr-dwqzs","name": "大湾区之声",     "cat": ["综合台"], "desc": "粤港澳大湾区之声（原华夏之声）。",             "urls": ["https://satellitepull.cnr.cn/live/wxhxzs/playlist.m3u8"]},

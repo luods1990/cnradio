@@ -1,8 +1,8 @@
 {
  "_说明": "人工补充的频率与归属地。stations 以蜻蜓FM id 为键，city 可修正归属地，fm 单位 MHz、am 单位 kHz，会与自动解析结果合并。来源：2P3 湖北中波表 + 复核整理。",
  "stations": {
-  "1303":     {"city": "省台", "am": [846, 1440]},
-  "1291":     {"city": "省台", "fm": [92.7], "am": [684, 945, 1179], "note": "AM684 荆门转播、945 荆州转播"},
+  "1303":     {"city": "省台", "am": [846, 1440], "extraUrls": ["https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8"]},
+  "1291":     {"city": "省台", "fm": [92.7], "am": [684, 945, 1179], "extraUrls": ["https://satellitepull.cnr.cn/live/wx32hubctjtgb/playlist.m3u8"], "note": "AM684 荆门转播、945 荆州转播"},
   "1295":     {"city": "省台", "am": [1125]},
   "1296":     {"city": "省台"},
   "5021868":  {"city": "省台"},

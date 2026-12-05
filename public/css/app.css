@@ -27,6 +27,12 @@ svg { width: 1em; height: 1em; fill: currentColor; }
 .seg button { flex: 1; height: 34px; border-radius: 8px; font-size: 14px; color: var(--sub); }
 .seg button.on { background: var(--card); color: var(--fg); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 
+/* quick live-program shortcuts: 音乐 / 新闻 / 评书 */
+.quick { display: flex; gap: 8px; padding: 0 12px 8px; }
+.quick button { flex: 1; height: 34px; border-radius: 10px; background: var(--card); box-shadow: 0 0 0 1px var(--line) inset; font-size: 13px; font-weight: 500; color: var(--fg); display: flex; align-items: center; justify-content: center; gap: 5px; transition: background .12s, color .12s, box-shadow .12s; }
+.quick button span { font-size: 14px; }
+.quick button.on { background: color-mix(in srgb, var(--acc) 12%, var(--card)); color: var(--acc); font-weight: 600; box-shadow: 0 0 0 1.5px var(--acc) inset; }
+
 /* city chips: wrap to show all places completely */
 .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 12px 6px; }
 .chips:empty { padding: 0; }
@@ -58,6 +64,7 @@ main { padding: 0 12px; }
 .meta { flex: 1; min-width: 0; }
 .meta b { display: block; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .meta .freq, .meta .np { display: block; color: var(--sub); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+.meta .np.hit { color: var(--acc); font-weight: 500; }
 .meta .freq:empty, .meta .np:empty { display: none; }
 .warn { color: var(--am); }
 .fav { flex: none; width: 36px; height: 36px; font-size: 20px; color: var(--line); display: grid; place-items: center; }

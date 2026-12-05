@@ -1,0 +1,16 @@
+{
+ "_说明": "台湾地区补充与规范化配置。extraStations 为人工实测补充的台湾电台；自动采集来自 radio-browser.info 的 TW HTTPS 直播流。",
+ "extraStations": [
+  {
+   "id": "tw-yuye",
+   "name": "台湾渔业广播电台",
+   "city": "高雄",
+   "cat": ["综合台"],
+   "am": [738, 1143],
+   "urls": ["https://n03.rcs.revma.com/mk0c5vq122hvv"]
+  }
+ ],
+ "stations": {},
+ "relays": [],
+ "hide": ["Supreme Master TV", "民本廣播 AM 1296"]
+}

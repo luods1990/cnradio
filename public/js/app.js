@@ -29,14 +29,33 @@ const qtIdOf = s => (s?.id && /^qt(\d+)$/.test(s.id)) ? s.id.slice(2) : null;
 
 const NAT_CODE = 'national';
 
+/* ---------- live-program quick matchers (音乐 / 新闻 / 评书) ---------- */
+const QUICK = {
+  music: {
+    label: '此刻在播 · 音乐',
+    progRe: /音乐|歌|金曲|流行|民谣|古典|旋律|乐享|乐动|听歌|点歌|唱片|怀旧|夜色|爵士|摇滚|蓝调|榜单|爱乐|留声|好声音|经典|唱|DJ|Hit|Music|Classic/i,
+    stationRe: /音乐|金曲|流行|古典|爱乐|Music|Classic/i,
+  },
+  news: {
+    label: '此刻在播 · 新闻',
+    progRe: /新闻|资讯|早报|晚报|联播|播报|头条|要闻|时事|纵横|观察|评说|早高峰|晚高峰|快讯|热点|天下|焦点|视点|报道|政务|晨报|夜线/i,
+    stationRe: /中国之声|新闻|資訊|资讯|News/i,
+  },
+  pingshu: {
+    label: '此刻在播 · 评书',
+    progRe: /评书|相声|书场|说书|小品|故事|曲艺|戏曲|粤剧|黄梅戏|楚剧|广播剧|书会|单田芳|袁阔成|刘兰芳|郭德纲|长篇|连播|小说|讲古|剧场/i,
+    stationRe: /评书|书场|曲艺|戏曲|故事/i,
+  },
+};
+
 /* ---------- state ---------- */
 const S = {
   index: null, prov: null, provData: {}, national: [], nowplaying: {}, playbills: {},
-  tab: 'all', city: '', q: '',
+  tab: 'all', quick: '', city: '', q: '',
   favs: LS.get('favs', []), recent: LS.get('recent', []),
   visible: [], current: null,
   sleepAt: 0, sleepLabel: '',
-  progDay: 0,
+  progDay: 0, allNpAt: 0,
 };
 const player = new Player();
 
@@ -125,21 +144,33 @@ async function loadProvince(code) {
   return d;
 }
 
-/** live "now playing" from Qingting, refreshed every few minutes for the current province */
+async function fetchQtNowPlaying(qtId) {
+  for (let page = 1; page < 5; page++) {
+    const d = await getJSON(`https://rapi.qingting.fm/categories/${qtId}/channels?with_total=true&page=${page}&pagesize=100`);
+    const items = Array.isArray(d.Data) ? d.Data : (d.Data?.items || []);
+    for (const it of items) if (it.nowplaying?.title) S.nowplaying['qt' + it.content_id] = it.nowplaying.title;
+    if (items.length < 100) break;
+  }
+}
+
+/** live "now playing" from Qingting for the current province */
 async function refreshNowPlaying() {
   const pv = S.prov; if (!pv?.qt) return;
   try {
-    for (let page = 1; page < 5; page++) {
-      const d = await getJSON(`https://rapi.qingting.fm/categories/${pv.qt}/channels?with_total=true&page=${page}&pagesize=100`);
-      const items = Array.isArray(d.Data) ? d.Data : (d.Data?.items || []);
-      for (const it of items) if (it.nowplaying?.title) S.nowplaying['qt' + it.content_id] = it.nowplaying.title;
-      if (items.length < 100) break;
-    }
+    await fetchQtNowPlaying(pv.qt);
     document.querySelectorAll('.row[data-id]').forEach(el => { const n = S.nowplaying[el.dataset.id]; const x = el.querySelector('.np'); if (x && n) x.textContent = '正在播：' + n; });
     updateMini(); updateFull();
-  } catch (e) { /* optional feature */ }
+  } catch {}
 }
-setInterval(refreshNowPlaying, 4 * 60 * 1000);
+
+/** live "now playing" across ALL enabled provinces (for national 音乐/新闻/评书 quick finder) */
+async function refreshAllNowPlaying(force = false) {
+  if (!force && Date.now() - S.allNpAt < 3 * 60 * 1000) return;
+  const provs = S.index.provinces.filter(p => p.enabled && p.qt);
+  await Promise.allSettled(provs.map(p => fetchQtNowPlaying(p.qt)));
+  S.allNpAt = Date.now();
+}
+setInterval(() => { if (S.quick) refreshAllNowPlaying(true).then(() => render()); else refreshNowPlaying(); }, 4 * 60 * 1000);
 
 /** fetch full-week program schedule for a Qingting station */
 async function loadPlaybill(s) {
@@ -207,7 +238,8 @@ function renderProgList(pb) {
 function matchQuery(s, q) {
   const num = q.replace(/^(fm|am|调频|中波)\s*/i, '');
   if (/^\d+(\.\d+)?$/.test(num)) { const v = parseFloat(num); return (s.fm || []).some(f => Math.abs(f - v) < 0.05) || (s.am || []).includes(v); }
-  const t = `${s.n} ${s.c || ''} ${s.p || ''} ${s.cat || ''}`.toLowerCase();
+  const np = S.nowplaying[s.id] || '';
+  const t = `${s.n} ${np} ${s.c || ''} ${s.p || ''}`.toLowerCase();
   return q.toLowerCase().split(/\s+/).every(w => t.includes(w));
 }
 
@@ -218,12 +250,13 @@ function freqLine(s) {
   if (s.am?.length) a.push('AM ' + s.am.join(' / '));
   return a.join(' · ');
 }
-function row(s) {
+function row(s, opts = {}) {
   const fav = S.favs.some(f => f.id === s.id);
   const np = S.nowplaying[s.id];
   const isCur = S.current?.id === s.id;
   const isPlaying = isCur && player.playing;
   const fq = freqLine(s);
+  const metaLine = opts.showProv && s.p ? [s.p, fq].filter(Boolean).join(' · ') : fq;
   return `<div class="row${isCur ? ' cur' : ''}" data-id="${esc(s.id)}" role="button" tabindex="0">
     <div class="thumb-wrap">
       <img src="${esc(coverOf(s))}" alt="" loading="lazy" data-fb="${esc(fallbackImg(s))}">
@@ -231,20 +264,29 @@ function row(s) {
     </div>
     <div class="meta">
       <b>${esc(s.n)}</b>
-      <small class="freq">${esc(fq)}${s.warn ? (fq ? ' · ' : '') + '<span class="warn">信号不稳</span>' : ''}</small>
-      <small class="np">${np ? '正在播：' + esc(np) : ''}</small>
+      <small class="freq">${esc(metaLine)}${s.warn ? (metaLine ? ' · ' : '') + '<span class="warn">信号不稳</span>' : ''}</small>
+      <small class="np${opts.hitNp && np ? ' hit' : ''}">${np ? '正在播：' + esc(np) : ''}</small>
     </div>
     <button class="fav${fav ? ' on' : ''}" data-fav="${esc(s.id)}" aria-label="收藏">${ICON.heart}</button>
   </div>`;
 }
-function section(title, list, actHtml = '') {
+function section(title, list, actHtml = '', opts = {}) {
   if (!list.length) return '';
-  return `<div class="sec-hd"><h3>${esc(title)}<span>${list.length}</span></h3>${actHtml}</div>` + list.map(row).join('');
+  return `<div class="sec-hd"><h3>${esc(title)}<span>${list.length}</span></h3>${actHtml}</div>` + list.map(s => row(s, opts)).join('');
 }
 function bindImgFallbacks(root) {
   root.querySelectorAll('img[data-fb]').forEach(img => {
     img.onerror = () => { img.onerror = null; img.src = img.dataset.fb; };
   });
+}
+
+async function allEnabledStations() {
+  const all = [...S.national];
+  const provs = S.index.provinces.filter(p => p.enabled);
+  const loaded = await Promise.allSettled(provs.map(p => loadProvince(p.code)));
+  for (const r of loaded) if (r.status === 'fulfilled') all.push(...r.value.stations);
+  const seen = new Set();
+  return all.filter(s => !seen.has(s.id) && seen.add(s.id));
 }
 
 let renderTok = 0;
@@ -254,13 +296,27 @@ async function render() {
 
   let html = '', visible = [];
   if (S.q) {
-    const all = [...S.national];
-    for (const pv of S.index.provinces.filter(p => p.enabled)) { try { const x = await loadProvince(pv.code); all.push(...x.stations); } catch {} }
+    const all = await allEnabledStations();
     if (tok !== renderTok) return;
-    const seen = new Set();
-    const hits = all.filter(s => !seen.has(s.id) && seen.add(s.id) && matchQuery(s, S.q));
+    const hits = all.filter(s => matchQuery(s, S.q));
     visible = hits;
-    html = hits.length ? section(`搜索“${S.q}”`, hits) : `<div class="empty">没有找到“${esc(S.q)}”</div>`;
+    html = hits.length ? section(`搜索“${S.q}”`, hits, '', { showProv: true }) : `<div class="empty">没有找到“${esc(S.q)}”</div>`;
+  } else if (S.quick) {
+    const qcfg = QUICK[S.quick];
+    if (!S.allNpAt) main.innerHTML = `<div class="empty">正在检索全国此刻在播节目…</div>`;
+    const [all] = await Promise.all([allEnabledStations(), refreshAllNowPlaying()]);
+    if (tok !== renderTok) return;
+    // Tier 1: live program title explicitly matches right now; Tier 2: dedicated stations with no live program feed
+    const liveHits = [], dedicated = [];
+    for (const s of all) {
+      const np = S.nowplaying[s.id] || '';
+      if (np && qcfg.progRe.test(np)) liveHits.push(s);
+      else if (!np && qcfg.stationRe.test(`${s.n} ${s.cat || ''}`)) dedicated.push(s);
+    }
+    visible = [...liveHits, ...dedicated];
+    html = visible.length
+      ? section(qcfg.label, visible, '<button class="sec-act" id="refreshQuick">刷新节目</button>', { showProv: true, hitNp: true })
+      : `<div class="empty">此刻全国已上线电台暂无此类节目，可稍后点刷新</div>`;
   } else if (S.tab === 'recent') {
     const list = S.recent.map(r => stationById(r.id) || r);
     visible = list;
@@ -284,20 +340,23 @@ async function render() {
   bindImgFallbacks(main);
   const clr = $('#clearRecent');
   if (clr) clr.onclick = () => { S.recent = []; LS.set('recent', []); toast('已清空最近收听'); render(); };
+  const ref = $('#refreshQuick');
+  if (ref) ref.onclick = async () => { ref.textContent = '刷新中…'; await refreshAllNowPlaying(true); toast('已更新此刻在播节目'); render(); };
 }
 
 function renderCities() {
   const box = $('#cities');
-  if (S.q || S.tab !== 'all' || !S.prov || S.prov.code === NAT_CODE) { box.innerHTML = ''; return; }
+  if (S.q || S.quick || S.tab !== 'all' || !S.prov || S.prov.code === NAT_CODE) { box.innerHTML = ''; return; }
   const d = S.provData[S.prov.code];
   if (!d) { box.innerHTML = ''; return; }
   const cnt = {}; d.stations.forEach(s => { if (s.c) cnt[s.c] = (cnt[s.c] || 0) + 1; });
   const cities = Object.entries(cnt).sort((a, b) => {
-    if (a[0] === '省台') return -1;
-    if (b[0] === '省台') return 1;
+    if (a[0] === '省台' || a[0] === '全岛') return -1;
+    if (b[0] === '省台' || b[0] === '全岛') return 1;
     return b[1] - a[1];
   });
-  box.innerHTML = `<button data-c="" class="${S.city ? '' : 'on'}">全省</button>` + cities.map(([c, n]) => `<button data-c="${esc(c)}" class="${S.city === c ? 'on' : ''}">${esc(c.replace(/(市|土家族苗族自治州)$/, ''))}<i>${n}</i></button>`).join('');
+  const allLabel = S.prov.name === '台湾' ? '全部' : '全省';
+  box.innerHTML = `<button data-c="" class="${S.city ? '' : 'on'}">${allLabel}</button>` + cities.map(([c, n]) => `<button data-c="${esc(c)}" class="${S.city === c ? 'on' : ''}">${esc(c.replace(/(市|土家族苗族自治州)$/, ''))}<i>${n}</i></button>`).join('');
 }
 
 /* ---------- player UI ---------- */
@@ -325,7 +384,7 @@ function play(s) {
   player.play(s);
   S.recent = [snap(s), ...S.recent.filter(r => r.id !== s.id)].slice(0, 30); LS.set('recent', S.recent);
   LS.set('last', snap(s));
-  if (S.tab === 'recent' && !S.q) render(); else syncRowIndicators();
+  if (S.tab === 'recent' && !S.q && !S.quick) render(); else syncRowIndicators();
   updateMini(); updateFull(); mediaSession();
   if (qtIdOf(s) && !S.nowplaying[s.id]) loadPlaybill(s).catch(() => {});
 }
@@ -390,7 +449,7 @@ function toggleFav(id) {
   render(); updateFull();
 }
 
-/* ---------- region picker (中央台 + 各省) ---------- */
+/* ---------- region picker (中央台 + 各省含台湾) ---------- */
 function openProv(show = true) {
   $('#provSheet').classList.toggle('hide', !show);
   if (!show) return;
@@ -399,8 +458,15 @@ function openProv(show = true) {
     `<button data-code="${p.code}" class="${p.enabled ? '' : 'off'} ${S.prov?.code === p.code ? 'on' : ''}" ${p.enabled ? '' : 'disabled'}>${esc(p.name)}${p.enabled ? `<i>${p.count}</i>` : ''}</button>`).join('');
   $('#provGrid').innerHTML = natBtn + provBtns;
 }
+function setQuick(k) {
+  S.quick = S.quick === k ? '' : k;
+  $('#quick').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.k === S.quick));
+  if (S.quick && S.q) { S.q = ''; $('#q').value = ''; }
+  renderCities(); render();
+}
 function setTab(v) {
   S.tab = v;
+  if (S.quick) { S.quick = ''; $('#quick').querySelectorAll('button').forEach(b => b.classList.remove('on')); }
   $('#tab').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
   renderCities(); render();
 }
@@ -411,6 +477,7 @@ async function setProv(code, silent) {
   if (!pv) return;
   S.prov = pv; S.city = ''; LS.set('prov', code);
   if (S.q) { S.q = ''; $('#q').value = ''; }
+  if (S.quick) { S.quick = ''; $('#quick').querySelectorAll('button').forEach(b => b.classList.remove('on')); }
   $('#provName').textContent = pv.name;
   openProv(false);
   if (S.tab !== 'all') setTab('all');
@@ -438,10 +505,18 @@ function bind() {
   $('#locBtn').onclick = locate;
 
   $('#tab').onclick = e => { const b = e.target.closest('button'); if (!b) return; setTab(b.dataset.v); };
+  $('#quick').onclick = e => { const b = e.target.closest('button[data-k]'); if (!b) return; setQuick(b.dataset.k); };
   $('#cities').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.city = b.dataset.c; renderCities(); render(); };
 
   let qT = 0;
-  $('#q').oninput = e => { clearTimeout(qT); qT = setTimeout(() => { S.q = e.target.value.trim(); renderCities(); render(); }, 200); };
+  $('#q').oninput = e => {
+    clearTimeout(qT);
+    qT = setTimeout(() => {
+      S.q = e.target.value.trim();
+      if (S.q && S.quick) { S.quick = ''; $('#quick').querySelectorAll('button').forEach(b => b.classList.remove('on')); }
+      renderCities(); render();
+    }, 200);
+  };
 
   $('#list').onclick = e => {
     const f = e.target.closest('[data-fav]'); if (f) { e.stopPropagation(); toggleFav(f.dataset.fav); return; }
