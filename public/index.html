@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>全国电台</title>
+<meta name="description" content="在线收听全国调频（FM）和中波（AM）广播电台">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="全国电台">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <button class="prov" id="provBtn" aria-label="选择省份"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span id="provName">选择省份</span><svg class="chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg></button>
+  <div class="search"><svg viewBox="0 0 24 24"><path d="M10 4a6 6 0 1 0 3.7 10.7l4.8 4.8 1.4-1.4-4.8-4.8A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><input id="q" type="search" placeholder="搜索台名、频率、城市" autocomplete="off" enterkeyhint="search"></div>
+</header>
+
+<nav class="filters">
+  <div class="seg" id="band" role="tablist">
+    <button data-v="all" class="on">全部</button><button data-v="fm">FM 调频</button><button data-v="am">AM 中波</button>
+  </div>
+  <select id="sort" aria-label="排序"><option value="hot">按热度</option><option value="freq">按频率</option><option value="name">按名称</option></select>
+</nav>
+<div class="chips" id="cities"></div>
+
+<main id="list" aria-live="polite"></main>
+
+<div class="mini hide" id="mini">
+  <button class="mini-body" id="miniOpen"><img id="miniImg" alt=""><div><b id="miniName"></b><small id="miniSub"></small></div></button>
+  <button class="pp" id="miniPP" aria-label="播放/暂停"></button>
+</div>
+
+<section class="full hide" id="full" aria-label="正在播放">
+  <button class="close" id="fullClose" aria-label="收起"><svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg></button>
+  <div class="dial">
+    <div class="lcd"><span id="fBand">FM</span><b id="fFreq">--</b><span id="fUnit">MHz</span></div>
+    <div class="scale" id="fScale"></div>
+  </div>
+  <img class="cover" id="fImg" alt="">
+  <h2 id="fName"></h2>
+  <p class="where" id="fWhere"></p>
+  <p class="now" id="fNow"></p>
+  <div class="ctrl">
+    <button id="fPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
+    <button class="pp big" id="fPP" aria-label="播放/暂停"></button>
+    <button id="fNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+  </div>
+  <div class="ctrl2">
+    <button id="fFav" aria-label="收藏"></button>
+    <span id="fState"></span>
+  </div>
+  <p class="desc" id="fDesc"></p>
+</section>
+
+<section class="sheet hide" id="provSheet" aria-label="选择省份">
+  <div class="sheet-card">
+    <header><b>选择省份</b><button id="locBtn">📍 定位</button><button class="x" id="provClose" aria-label="关闭">✕</button></header>
+    <div class="grid" id="provGrid"></div>
+    <p class="hint">灰色的省份正在整理数据，即将上线。</p>
+  </div>
+</section>
+
+<div class="toast hide" id="toast"></div>
+<script src="js/hls.light.min.js" defer></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
