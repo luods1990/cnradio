@@ -8,6 +8,7 @@ const LS = {
   set: (k, v) => { try { localStorage.setItem('cnradio.' + k, JSON.stringify(v)); } catch {} },
 };
 const fmt = { fm: v => v.toFixed(1), am: v => String(v) };
+const pad2 = n => String(n).padStart(2, '0');
 let toastT = 0;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.remove('hide'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.add('hide'), 2600); }
 
@@ -16,6 +17,7 @@ const ICON = {
   pause: '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>',
   load: '<svg viewBox="0 0 24 24" class="spin"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7z"/></svg>',
   heart: '<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.3 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.7 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21Z"/></svg>',
+  list: '<svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h11v2H4z"/></svg>',
   clock: '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7Z"/></svg>',
   radio: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a2f3a"/><rect x="12" y="24" width="40" height="26" rx="5" fill="#e8553f"/><circle cx="24" cy="37" r="7" fill="#2a2f3a"/><rect x="35" y="32" width="12" height="3" rx="1.5" fill="#fff"/><rect x="35" y="39" width="12" height="3" rx="1.5" fill="#fff"/><path d="M20 24 44 12" stroke="#c9ced8" stroke-width="3" stroke-linecap="round"/></svg>'),
   cnr: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#c82820"/><circle cx="32" cy="32" r="20" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"/><text x="32" y="38" text-anchor="middle" fill="#fff" font-family="-apple-system,PingFang SC,sans-serif" font-size="18" font-weight="700">央广</text></svg>'),
@@ -23,45 +25,58 @@ const ICON = {
 const fallbackImg = s => s?.p === '中央台' ? ICON.cnr : ICON.radio;
 const coverOf = s => s?.img || fallbackImg(s);
 function setImg(el, s) { el.onerror = () => { el.onerror = null; el.src = fallbackImg(s); }; el.src = coverOf(s); }
+const qtIdOf = s => (s?.id && /^qt(\d+)$/.test(s.id)) ? s.id.slice(2) : null;
 
 const NAT_CODE = 'national';
 
 /* ---------- state ---------- */
 const S = {
-  index: null, prov: null, provData: {}, national: [], nowplaying: {},
+  index: null, prov: null, provData: {}, national: [], nowplaying: {}, playbills: {},
   tab: 'all', city: '', q: '',
   favs: LS.get('favs', []), recent: LS.get('recent', []),
   visible: [], current: null,
-  sleepAt: 0, sleepStep: 0,
+  sleepAt: 0, sleepLabel: '',
+  progDay: 0,
 };
 const player = new Player();
 
-/* ---------- sleep timer ---------- */
-const SLEEP_MINS = [0, 15, 30, 60];
+/* ---------- sleep timer (specific HH:MM) ---------- */
 let sleepTick = 0;
-function cycleSleep() {
-  S.sleepStep = (S.sleepStep + 1) % SLEEP_MINS.length;
-  const mins = SLEEP_MINS[S.sleepStep];
+function openTimer(show = true) {
+  $('#timerSheet').classList.toggle('hide', !show);
+  if (!show) return;
+  const d = S.sleepAt ? new Date(S.sleepAt) : new Date(Date.now() + 30 * 60 * 1000);
+  $('#timerInput').value = `${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+}
+function saveTimer() {
+  const val = $('#timerInput').value;
+  if (!val || !/^\d{2}:\d{2}$/.test(val)) return toast('请选择具体时间');
+  const [h, m] = val.split(':').map(Number);
+  const now = new Date();
+  const target = new Date(now.getFullYear(), now.getMonth(), now.getDate(), h, m, 0, 0);
+  let tomorrow = false;
+  if (target.getTime() <= now.getTime()) { target.setDate(target.getDate() + 1); tomorrow = true; }
+  S.sleepAt = target.getTime();
+  S.sleepLabel = `${pad2(h)}:${pad2(m)}`;
   clearInterval(sleepTick);
-  if (!mins) {
-    S.sleepAt = 0; updateTimerBtn(); toast('已关闭定时'); return;
-  }
-  S.sleepAt = Date.now() + mins * 60 * 1000;
-  updateTimerBtn(); toast(`将在 ${mins} 分钟后停止播放`);
   sleepTick = setInterval(() => {
-    const left = S.sleepAt - Date.now();
-    if (left <= 0) {
-      clearInterval(sleepTick); S.sleepAt = 0; S.sleepStep = 0;
+    if (Date.now() >= S.sleepAt) {
+      clearInterval(sleepTick); S.sleepAt = 0; S.sleepLabel = '';
       player.stop(); updateTimerBtn(); toast('定时时间到，已停止播放');
-    } else updateTimerBtn();
+    }
   }, 1000);
+  updateTimerBtn();
+  openTimer(false);
+  toast(`已设定${tomorrow ? '明天' : '今天'} ${S.sleepLabel} 停止播放`);
+}
+function clearTimer() {
+  clearInterval(sleepTick); S.sleepAt = 0; S.sleepLabel = '';
+  updateTimerBtn(); openTimer(false); toast('已关闭定时');
 }
 function updateTimerBtn() {
   const btn = $('#fTimer'); if (!btn) return;
   if (!S.sleepAt) { btn.innerHTML = ICON.clock + '定时关闭'; btn.classList.remove('on'); return; }
-  const sec = Math.max(0, Math.ceil((S.sleepAt - Date.now()) / 1000));
-  const m = Math.floor(sec / 60), s = String(sec % 60).padStart(2, '0');
-  btn.innerHTML = ICON.clock + `${m}:${s}`; btn.classList.add('on');
+  btn.innerHTML = ICON.clock + `${S.sleepLabel} 停`; btn.classList.add('on');
 }
 
 /* ---------- data ---------- */
@@ -87,13 +102,74 @@ async function refreshNowPlaying() {
       if (d.Data.items.length < 100) break;
     }
     document.querySelectorAll('.row[data-id]').forEach(el => { const n = S.nowplaying[el.dataset.id]; const x = el.querySelector('.np'); if (x && n) x.textContent = '正在播：' + n; });
-    updateFull();
+    updateMini(); updateFull();
   } catch (e) { /* optional feature */ }
 }
 setInterval(refreshNowPlaying, 4 * 60 * 1000);
 
+/** fetch full-week program schedule for a Qingting station */
+async function loadPlaybill(s) {
+  const qid = qtIdOf(s); if (!qid) return null;
+  if (S.playbills[qid]) return S.playbills[qid];
+  const d = await getJSON(`https://rapi.qingting.fm/v2/channels/${qid}/playbills?day=1,2,3,4,5,6,7`);
+  const data = d?.data || null;
+  if (data) {
+    S.playbills[qid] = data;
+    const cur = findLiveProgram(data);
+    if (cur) { S.nowplaying[s.id] = cur.title; updateMini(); updateFull(); }
+  }
+  return data;
+}
+function dayKey(offset = 0) {
+  const d = new Date(); d.setDate(d.getDate() + offset);
+  return String(d.getDay() + 1);   // Qingting: 1=Sun .. 7=Sat
+}
+function nowHMS() {
+  const d = new Date();
+  return `${pad2(d.getHours())}:${pad2(d.getMinutes())}:${pad2(d.getSeconds())}`;
+}
+function findLiveProgram(pb) {
+  const list = pb?.[dayKey(0)] || [];
+  const t = nowHMS();
+  return list.find(p => p.start_time <= t && t < p.end_time) || null;
+}
+
+/* ---------- program schedule sheet (Scheme A) ---------- */
+async function openProg(show = true) {
+  $('#progSheet').classList.toggle('hide', !show);
+  if (!show || !S.current) return;
+  S.progDay = 0;
+  $('#progTitle').textContent = `${S.current.n} · 节目单`;
+  $('#progDays').querySelectorAll('button').forEach(b => b.classList.toggle('on', Number(b.dataset.d) === 0));
+  $('#progList').innerHTML = `<div class="empty">加载节目单中…</div>`;
+  try {
+    const pb = await loadPlaybill(S.current);
+    renderProgList(pb);
+  } catch {
+    $('#progList').innerHTML = `<div class="empty">暂时无法获取节目单</div>`;
+  }
+}
+function renderProgList(pb) {
+  const box = $('#progList');
+  const list = pb?.[dayKey(S.progDay)] || [];
+  if (!list.length) { box.innerHTML = `<div class="empty">暂无当日节目单</div>`; return; }
+  const t = nowHMS();
+  box.innerHTML = list.map(p => {
+    const isLive = S.progDay === 0 && p.start_time <= t && t < p.end_time;
+    const isPast = S.progDay < 0 || (S.progDay === 0 && p.end_time <= t);
+    const hosts = (p.broadcasters || []).map(b => b.username).filter(Boolean).join('、');
+    const time = `${(p.start_time || '').slice(0, 5)} - ${(p.end_time || '').slice(0, 5)}`;
+    return `<div class="prog-item${isLive ? ' live' : ''}${isPast ? ' past' : ''}">
+      <span class="prog-time">${esc(time)}</span>
+      <div class="prog-info"><b>${esc(p.title)}</b>${hosts ? `<small>主播：${esc(hosts)}</small>` : ''}</div>
+      ${isLive ? '<span class="prog-live">直播中</span>' : ''}
+    </div>`;
+  }).join('');
+  const liveEl = box.querySelector('.prog-item.live');
+  if (liveEl) setTimeout(() => liveEl.scrollIntoView({ block: 'center' }), 60);
+}
+
 /* ---------- search ---------- */
-const primary = s => s.fm?.length ? ['fm', s.fm[0]] : s.am?.length ? ['am', s.am[0]] : null;
 function matchQuery(s, q) {
   const num = q.replace(/^(fm|am|调频|中波)\s*/i, '');
   if (/^\d+(\.\d+)?$/.test(num)) { const v = parseFloat(num); return (s.fm || []).some(f => Math.abs(f - v) < 0.05) || (s.am || []).includes(v); }
@@ -102,25 +178,18 @@ function matchQuery(s, q) {
 }
 
 /* ---------- rendering ---------- */
-function freqTags(s) {
-  const tags = [];
-  if (s.fm?.length) tags.push(`<span class="ftag fm">FM ${fmt.fm(s.fm[0])}</span>`);
-  if (s.am?.length) tags.push(`<span class="ftag am">AM ${s.am[0]}</span>`);
-  return tags.join('');
-}
-function freqText(s) {
+function freqLine(s) {
   const a = [];
   if (s.fm?.length) a.push('FM ' + s.fm.map(fmt.fm).join(' / '));
   if (s.am?.length) a.push('AM ' + s.am.join(' / '));
-  return a.join('　');
+  return a.join(' · ');
 }
-function row(s, showProv = false) {
+function row(s) {
   const fav = S.favs.some(f => f.id === s.id);
   const np = S.nowplaying[s.id];
   const isCur = S.current?.id === s.id;
   const isPlaying = isCur && player.playing;
-  const where = showProv && s.p && s.p !== s.c ? `${s.p}${s.c ? ' · ' + s.c : ''}` : s.c;
-  const sub = [where, s.cat].filter(Boolean).join(' · ');
+  const fq = freqLine(s);
   return `<div class="row${isCur ? ' cur' : ''}" data-id="${esc(s.id)}" role="button" tabindex="0">
     <div class="thumb-wrap">
       <img src="${esc(coverOf(s))}" alt="" loading="lazy" data-fb="${esc(fallbackImg(s))}">
@@ -128,15 +197,15 @@ function row(s, showProv = false) {
     </div>
     <div class="meta">
       <b>${esc(s.n)}</b>
-      <small>${freqTags(s)}<span class="sub-txt">${esc(sub)}${s.warn ? ' · <span class="warn">信号不稳</span>' : ''}</span></small>
+      <small class="freq">${esc(fq)}${s.warn ? (fq ? ' · ' : '') + '<span class="warn">信号不稳</span>' : ''}</small>
       <small class="np">${np ? '正在播：' + esc(np) : ''}</small>
     </div>
     <button class="fav${fav ? ' on' : ''}" data-fav="${esc(s.id)}" aria-label="收藏">${ICON.heart}</button>
   </div>`;
 }
-function section(title, list, showProv = false, actHtml = '') {
+function section(title, list, actHtml = '') {
   if (!list.length) return '';
-  return `<div class="sec-hd"><h3>${esc(title)}<span>${list.length}</span></h3>${actHtml}</div>` + list.map(s => row(s, showProv)).join('');
+  return `<div class="sec-hd"><h3>${esc(title)}<span>${list.length}</span></h3>${actHtml}</div>` + list.map(row).join('');
 }
 function bindImgFallbacks(root) {
   root.querySelectorAll('img[data-fb]').forEach(img => {
@@ -157,15 +226,15 @@ async function render() {
     const seen = new Set();
     const hits = all.filter(s => !seen.has(s.id) && seen.add(s.id) && matchQuery(s, S.q));
     visible = hits;
-    html = hits.length ? section(`搜索“${S.q}”`, hits, true) : `<div class="empty">没有找到“${esc(S.q)}”</div>`;
+    html = hits.length ? section(`搜索“${S.q}”`, hits) : `<div class="empty">没有找到“${esc(S.q)}”</div>`;
   } else if (S.tab === 'recent') {
     const list = S.recent.map(r => stationById(r.id) || r);
     visible = list;
-    html = list.length ? section('最近收听', list, true, '<button class="sec-act" id="clearRecent">清空</button>') : `<div class="empty">还没有收听记录</div>`;
+    html = list.length ? section('最近收听', list, '<button class="sec-act" id="clearRecent">清空</button>') : `<div class="empty">还没有收听记录</div>`;
   } else if (S.tab === 'fav') {
     const list = S.favs.map(f => stationById(f.id) || f);
     visible = list;
-    html = list.length ? section('我的收藏', list, true) : `<div class="empty">还没有收藏的电台，点电台右侧爱心即可收藏</div>`;
+    html = list.length ? section('我的收藏', list) : `<div class="empty">还没有收藏的电台，点电台右侧爱心即可收藏</div>`;
   } else {
     if (!S.prov) { main.innerHTML = `<div class="empty">请先选择地区</div>`; return; }
     let d; try { d = await loadProvince(S.prov.code); } catch { main.innerHTML = `<div class="empty">数据加载失败，请检查网络后重试</div>`; return; }
@@ -224,6 +293,7 @@ function play(s) {
   LS.set('last', snap(s));
   if (S.tab === 'recent' && !S.q) render(); else syncRowIndicators();
   updateMini(); updateFull(); mediaSession();
+  if (qtIdOf(s) && !S.nowplaying[s.id]) loadPlaybill(s).catch(() => {});
 }
 function step(dir) {
   if (!S.current || !S.visible.length) return;
@@ -237,29 +307,31 @@ function updateMini() {
   $('#mini').classList.remove('hide'); document.body.classList.add('has-mini');
   setImg($('#miniImg'), s);
   $('#miniName').textContent = s.n;
-  const pr = primary(s);
   const st = { loading: '连接中…', error: '暂时无法播放', paused: '已暂停' }[player.state];
-  $('#miniSub').textContent = st || [pr ? `${pr[0].toUpperCase()} ${fmt[pr[0]](pr[1])}` : '', S.nowplaying[s.id] || s.c || s.p || ''].filter(Boolean).join(' · ');
+  $('#miniSub').textContent = st || S.nowplaying[s.id] || freqLine(s) || '直播中';
   $('#miniPP').innerHTML = ppIcon();
 }
 function updateFull() {
   const s = S.current; if (!s) return;
   setImg($('#fImg'), s);
+  setImg($('#fBg'), s);
   $('#fName').textContent = s.n;
-  $('#fWhere').textContent = [s.p, s.c && s.c !== s.p ? s.c : '', s.cat].filter(Boolean).join(' · ') + (freqText(s) ? `\n${freqText(s)}` : '');
-  $('#fNow').textContent = S.nowplaying[s.id] ? '正在播：' + S.nowplaying[s.id] : '';
+  $('#fNow').textContent = S.nowplaying[s.id] ? `正在播：${S.nowplaying[s.id]}` : (freqLine(s) || '');
   $('#fPP').innerHTML = ppIcon();
   const fav = S.favs.some(f => f.id === s.id);
   $('#fFav').innerHTML = ICON.heart + (fav ? '已收藏' : '收藏'); $('#fFav').classList.toggle('on', fav);
+  const hasProg = !!qtIdOf(s);
+  $('#fProg').classList.toggle('hide', !hasProg);
+  $('#fProg').innerHTML = ICON.list + '节目单';
   updateTimerBtn();
   $('#fState').textContent = { loading: '连接中…', error: '暂时无法播放，可稍后再试或换个台', paused: '', playing: '直播中', idle: '' }[player.state];
   $('#fState').className = 'fstate ' + player.state;
 }
 function mediaSession() {
   if (!('mediaSession' in navigator) || !S.current) return;
-  const s = S.current; const pr = primary(s);
+  const s = S.current;
   navigator.mediaSession.metadata = new MediaMetadata({
-    title: s.n, artist: [pr ? `${pr[0].toUpperCase()} ${fmt[pr[0]](pr[1])}` : '', s.c || s.p].filter(Boolean).join(' · '), album: '全国电台',
+    title: s.n, artist: S.nowplaying[s.id] || freqLine(s) || '全国电台', album: '全国电台',
     artwork: s.img ? [{ src: s.img, sizes: '400x400' }] : [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
   });
   const ms = navigator.mediaSession;
@@ -354,19 +426,40 @@ function bind() {
   $('#fPrev').onclick = () => step(-1);
   $('#fNext').onclick = () => step(1);
   $('#fFav').onclick = () => S.current && toggleFav(S.current.id);
-  $('#fTimer').onclick = cycleSleep;
+  $('#fProg').onclick = () => openProg(true);
+  $('#fTimer').onclick = () => openTimer(true);
+
+  $('#progClose').onclick = () => openProg(false);
+  $('#progSheet').onclick = e => { if (e.target.id === 'progSheet') openProg(false); };
+  $('#progDays').onclick = e => {
+    const b = e.target.closest('button[data-d]'); if (!b || !S.current) return;
+    S.progDay = Number(b.dataset.d);
+    $('#progDays').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    const qid = qtIdOf(S.current);
+    if (qid && S.playbills[qid]) renderProgList(S.playbills[qid]);
+  };
+
+  $('#timerClose').onclick = () => openTimer(false);
+  $('#timerSheet').onclick = e => { if (e.target.id === 'timerSheet') openTimer(false); };
+  $('#timerSave').onclick = saveTimer;
+  $('#timerClear').onclick = clearTimer;
+
   window.addEventListener('popstate', () => { if (!$('#full').classList.contains('hide')) openFull(false, true); });
   document.addEventListener('keydown', e => {
     if (e.target.tagName === 'INPUT') return;
     if (e.code === 'Space') { e.preventDefault(); player.toggle(); }
     if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1);
-    if (e.key === 'Escape') { openFull(false); openProv(false); }
+    if (e.key === 'Escape') { openProg(false); openTimer(false); openFull(false); openProv(false); }
   });
 }
 function openFull(show, fromPop) {
   const el = $('#full'); if (show === !el.classList.contains('hide')) return;
   el.classList.toggle('hide', !show);
-  if (show) { updateFull(); history.pushState({ full: 1 }, ''); } else if (!fromPop && history.state?.full) history.back();
+  if (show) {
+    updateFull();
+    if (S.current && qtIdOf(S.current) && !S.nowplaying[S.current.id]) loadPlaybill(S.current).catch(() => {});
+    history.pushState({ full: 1 }, '');
+  } else if (!fromPop && history.state?.full) history.back();
 }
 
 /* ---------- boot ---------- */
