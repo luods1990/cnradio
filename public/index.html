@@ -58,6 +58,7 @@
       <button id="fFav" aria-label="收藏"></button>
       <button id="fProg" aria-label="节目单"></button>
       <button id="fTimer" aria-label="定时关闭"></button>
+      <button id="fReport" aria-label="反馈问题"></button>
     </div>
     <p class="fstate" id="fState"></p>
   </div>
@@ -87,6 +88,22 @@
       <button class="t-off" id="timerClear">关闭定时</button>
       <button class="t-ok" id="timerSave">确定</button>
     </div>
+  </div>
+</section>
+
+<section class="sheet hide" id="fbSheet" aria-label="反馈电台问题">
+  <div class="sheet-card fb-card">
+    <header><b>反馈电台问题</b><button class="x" id="fbClose" aria-label="关闭">✕</button></header>
+    <p class="fb-st" id="fbStation"></p>
+    <div class="fb-reasons" id="fbReasons">
+      <button data-r="无法播放" class="on">无法播放</button>
+      <button data-r="串台/台名不符">串台/台名不符</button>
+      <button data-r="卡顿断流">卡顿断流</button>
+      <button data-r="频率/归属有误">频率/归属有误</button>
+    </div>
+    <input class="fb-note" id="fbNote" type="text" maxlength="200" placeholder="补充说明（选填，例如实际播的是哪个台）">
+    <p class="fb-hint">提交后会同步记录到代码仓库的反馈档案，便于后续集中核查修正。</p>
+    <button class="t-ok fb-sub" id="fbSubmit">提交反馈</button>
   </div>
 </section>
 

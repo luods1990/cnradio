@@ -3,36 +3,36 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6261,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7223,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://1716664847.rsc.cdn77.org/1716664847/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6550,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6979,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6079,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6593,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://1946218710.rsc.cdn77.org/1946218710/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6306,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8241,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8": {
@@ -93,9 +93,9 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6762,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7376,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8": {
@@ -165,18 +165,18 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 5685,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6455,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://c25.radioboss.fm:8334/stream": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6050,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6472,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/bb/playlist.m3u8": {
@@ -210,27 +210,27 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 819,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 772,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://das-edge11-live365-dal03.cdnstream.com/a57743": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 5966,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6493,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://das-edge14-live365-dal02.cdnstream.com/a57743_2": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 6082,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6796,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://ec3.yesstreaming.net:3455/stream": {
@@ -264,90 +264,90 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 235,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 438,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://fm-live-pull.jxtvcn.com.cn/live-jxrtv/fm974.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 458,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 511,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://fm983.cityfm.com.tw:8083/983": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6009,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7247,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://fm997.cityfm.com.tw:8083/997": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6002,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6427,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://gbw.ynradio.cn/radio/gjgb.stream/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 622,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 904,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://gbw.ynradio.cn/radio/jjgb.stream/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 933,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 1089,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://gbw.ynradio.cn/radio/jtgb.stream/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 1111,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 885,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://gbw.ynradio.cn/radio/mzgb.stream/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 1056,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 944,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://gbw.ynradio.cn/radio/xwgb.stream/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 1409,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 895,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://gbw.ynradio.cn/radio/yygb.stream/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 884,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 668,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://globallive.tdm.com.mo/live/rch1a.live/playlist.m3u8": {
@@ -372,73 +372,73 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6464,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7110,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://hls.nntv.cn/nnradio/895_24.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16001,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14002,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://hongkongstream.axr.online/": {
   "ok": false,
   "cors": false,
-  "ms": 16004,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14000,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://hplayer1.juyun.tv/camera/115978148.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 7424,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3351,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://hplayer1.juyun.tv/camera/115986128.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3450,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3637,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://hplayer1.juyun.tv/camera/115987102.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3203,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3512,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://hplayer1.juyun.tv/camera/63973146.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16000,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14002,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://hwapi.yntv.net/r5fc3f/wr84m9.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 85,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 99,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "fails": 2,
+  "err": "fetch failed (CERT_HAS_EXPIRED)"
  },
  "https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8": {
   "ok": true,
@@ -453,9 +453,9 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 5665,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6389,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://jwcdnqx.hebyun.com.cn/live/snrmgb01/1500k/tzwj_video.m3u8": {
@@ -471,27 +471,27 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 376,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 207,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://jwcdnqx.hebyun.com.cn/live/xinxingtaiRD/1500k/tzwj_video.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 241,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 286,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://jwcdnqx.hebyun.com.cn/live/xtjtyygb/1500k/tzwj_video.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 253,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 510,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/1084/64k.mp3": {
@@ -1361,28 +1361,28 @@
  "https://lhttp-hw.qtfm.cn/live/15318178/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 273,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 106,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/15318180/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 147,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 281,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/15318182/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 172,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 181,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/15318189/64k.mp3": {
@@ -1487,10 +1487,10 @@
  "https://lhttp-hw.qtfm.cn/live/15318231/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 262,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 2251,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3": {
@@ -1514,10 +1514,10 @@
  "https://lhttp-hw.qtfm.cn/live/15318285/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 107,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 147,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/15318294/64k.mp3": {
@@ -1712,10 +1712,10 @@
  "https://lhttp-hw.qtfm.cn/live/15318480/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 237,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 154,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/15318481/64k.mp3": {
@@ -2531,10 +2531,10 @@
  "https://lhttp-hw.qtfm.cn/live/1831/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 303,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 229,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/1840/64k.mp3": {
@@ -3008,10 +3008,10 @@
  "https://lhttp-hw.qtfm.cn/live/20003/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 191,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 2179,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/20005/64k.mp3": {
@@ -3566,10 +3566,10 @@
  "https://lhttp-hw.qtfm.cn/live/20209340/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 131,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 140,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/20210236/64k.mp3": {
@@ -3665,10 +3665,10 @@
  "https://lhttp-hw.qtfm.cn/live/20211578/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 133,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 79,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 3,
+  "fails": 4,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/20211580/64k.mp3": {
@@ -4142,10 +4142,10 @@
  "https://lhttp-hw.qtfm.cn/live/20212230/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 230,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 107,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/20212256/64k.mp3": {
@@ -4232,10 +4232,10 @@
  "https://lhttp-hw.qtfm.cn/live/20212397/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 179,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 180,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/20212405/64k.mp3": {
@@ -4266,13 +4266,13 @@
   "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/20212414/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 242,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "HTTP 404"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 2120,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/20212417/64k.mp3": {
   "ok": true,
@@ -4410,13 +4410,13 @@
   "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/20326/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5004,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 974,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/20330/64k.mp3": {
   "ok": true,
@@ -4646,10 +4646,10 @@
  "https://lhttp-hw.qtfm.cn/live/20500036/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 96,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 95,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/20500037/64k.mp3": {
@@ -5402,20 +5402,20 @@
  "https://lhttp-hw.qtfm.cn/live/20500206/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 204,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 244,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/20500209/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1350,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/20500210/64k.mp3": {
   "ok": true,
@@ -6264,13 +6264,13 @@
   "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/276/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5006,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1319,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/2775/64k.mp3": {
   "ok": true,
@@ -7596,31 +7596,31 @@
   "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5000/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1155,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5004/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5003,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1166,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5005/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1887,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5008/64k.mp3": {
   "ok": true,
@@ -8030,10 +8030,10 @@
  "https://lhttp-hw.qtfm.cn/live/5021914/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 108,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 2351,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/5021918/64k.mp3": {
@@ -8201,10 +8201,10 @@
  "https://lhttp-hw.qtfm.cn/live/5022022/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 53,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 202,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/5022025/64k.mp3": {
@@ -8354,19 +8354,19 @@
  "https://lhttp-hw.qtfm.cn/live/5022069/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 250,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 209,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/5022070/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 207,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 1504,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/5022071/64k.mp3": {
@@ -8570,10 +8570,10 @@
  "https://lhttp-hw.qtfm.cn/live/5022186/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 208,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 285,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/5022198/64k.mp3": {
@@ -9126,13 +9126,13 @@
   "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5022484/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 256,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "HTTP 404"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 772,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5022488/64k.mp3": {
   "ok": true,
@@ -9191,10 +9191,10 @@
  "https://lhttp-hw.qtfm.cn/live/5022526/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 528,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 1247,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/5022527/64k.mp3": {
@@ -9614,10 +9614,10 @@
  "https://lhttp-hw.qtfm.cn/live/5028/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 80,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 224,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp-hw.qtfm.cn/live/5029/64k.mp3": {
@@ -9702,13 +9702,13 @@
   "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5055/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1469,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp-hw.qtfm.cn/live/5056/64k.mp3": {
   "ok": true,
@@ -10703,28 +10703,28 @@
  "https://lhttp.qingting.fm/live/15318178/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 587,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 133,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/15318180/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 342,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 1437,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/15318182/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 4626,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 177,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/15318189/64k.mp3": {
@@ -10829,10 +10829,10 @@
  "https://lhttp.qingting.fm/live/15318231/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 194,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 1325,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/15318233/64k.mp3": {
@@ -10856,10 +10856,10 @@
  "https://lhttp.qingting.fm/live/15318285/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 43,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 670,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/15318294/64k.mp3": {
@@ -11054,10 +11054,10 @@
  "https://lhttp.qingting.fm/live/15318480/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 203,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 200,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/15318481/64k.mp3": {
@@ -11873,10 +11873,10 @@
  "https://lhttp.qingting.fm/live/1831/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 231,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 278,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/1840/64k.mp3": {
@@ -12350,10 +12350,10 @@
  "https://lhttp.qingting.fm/live/20003/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 203,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 292,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/20005/64k.mp3": {
@@ -12908,10 +12908,10 @@
  "https://lhttp.qingting.fm/live/20209340/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 189,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 266,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/20210236/64k.mp3": {
@@ -13007,10 +13007,10 @@
  "https://lhttp.qingting.fm/live/20211578/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 316,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 204,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 2,
+  "fails": 3,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/20211580/64k.mp3": {
@@ -13484,10 +13484,10 @@
  "https://lhttp.qingting.fm/live/20212230/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 105,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 163,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/20212256/64k.mp3": {
@@ -13574,10 +13574,10 @@
  "https://lhttp.qingting.fm/live/20212397/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 188,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 286,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/20212405/64k.mp3": {
@@ -13608,13 +13608,13 @@
   "fails": 0
  },
  "https://lhttp.qingting.fm/live/20212414/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 183,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "HTTP 404"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 679,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qingting.fm/live/20212417/64k.mp3": {
   "ok": true,
@@ -13988,10 +13988,10 @@
  "https://lhttp.qingting.fm/live/20500036/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 219,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 211,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/20500037/64k.mp3": {
@@ -14744,10 +14744,10 @@
  "https://lhttp.qingting.fm/live/20500206/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 290,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 117,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/20500209/64k.mp3": {
@@ -16830,13 +16830,13 @@
   "fails": 0
  },
  "https://lhttp.qingting.fm/live/4963/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5004,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1116,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qingting.fm/live/4967/64k.mp3": {
   "ok": true,
@@ -16938,31 +16938,31 @@
   "fails": 0
  },
  "https://lhttp.qingting.fm/live/5000/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 598,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qingting.fm/live/5004/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5004,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1867,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qingting.fm/live/5005/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1454,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qingting.fm/live/5008/64k.mp3": {
   "ok": true,
@@ -17372,10 +17372,10 @@
  "https://lhttp.qingting.fm/live/5021914/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 321,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 209,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/5021918/64k.mp3": {
@@ -17543,10 +17543,10 @@
  "https://lhttp.qingting.fm/live/5022022/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 110,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 2240,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/5022025/64k.mp3": {
@@ -17696,19 +17696,19 @@
  "https://lhttp.qingting.fm/live/5022069/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 1298,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 635,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/5022070/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 247,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 94,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/5022071/64k.mp3": {
@@ -17912,10 +17912,10 @@
  "https://lhttp.qingting.fm/live/5022186/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 136,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 390,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/5022198/64k.mp3": {
@@ -18468,13 +18468,13 @@
   "fails": 0
  },
  "https://lhttp.qingting.fm/live/5022484/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 249,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "HTTP 404"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1006,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qingting.fm/live/5022488/64k.mp3": {
   "ok": true,
@@ -18533,10 +18533,10 @@
  "https://lhttp.qingting.fm/live/5022526/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 525,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 318,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/5022527/64k.mp3": {
@@ -18956,10 +18956,10 @@
  "https://lhttp.qingting.fm/live/5028/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 2541,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 138,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qingting.fm/live/5029/64k.mp3": {
@@ -19044,13 +19044,13 @@
   "fails": 0
  },
  "https://lhttp.qingting.fm/live/5055/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 2112,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qingting.fm/live/5056/64k.mp3": {
   "ok": true,
@@ -20045,28 +20045,28 @@
  "https://lhttp.qtfm.cn/live/15318178/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 288,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 149,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/15318180/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 153,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 59,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/15318182/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 312,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 334,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/15318189/64k.mp3": {
@@ -20171,10 +20171,10 @@
  "https://lhttp.qtfm.cn/live/15318231/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 274,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 1299,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/15318233/64k.mp3": {
@@ -20198,10 +20198,10 @@
  "https://lhttp.qtfm.cn/live/15318285/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 139,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 1504,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/15318294/64k.mp3": {
@@ -20396,10 +20396,10 @@
  "https://lhttp.qtfm.cn/live/15318480/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 115,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 111,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/15318481/64k.mp3": {
@@ -21215,10 +21215,10 @@
  "https://lhttp.qtfm.cn/live/1831/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 316,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 1255,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/1840/64k.mp3": {
@@ -21692,10 +21692,10 @@
  "https://lhttp.qtfm.cn/live/20003/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 2470,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 2715,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/20005/64k.mp3": {
@@ -22250,10 +22250,10 @@
  "https://lhttp.qtfm.cn/live/20209340/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 72,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 46,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/20210236/64k.mp3": {
@@ -22349,10 +22349,10 @@
  "https://lhttp.qtfm.cn/live/20211578/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 103,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 209,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 3,
+  "fails": 4,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/20211580/64k.mp3": {
@@ -22725,13 +22725,13 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/20211708/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 10044,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 2886,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/20211711/64k.mp3": {
   "ok": true,
@@ -22826,10 +22826,10 @@
  "https://lhttp.qtfm.cn/live/20212230/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 225,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 241,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/20212256/64k.mp3": {
@@ -22916,10 +22916,10 @@
  "https://lhttp.qtfm.cn/live/20212397/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 223,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 141,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/20212405/64k.mp3": {
@@ -22950,13 +22950,13 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/20212414/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 1551,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "HTTP 404"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1635,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/20212417/64k.mp3": {
   "ok": true,
@@ -23330,10 +23330,10 @@
  "https://lhttp.qtfm.cn/live/20500036/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 155,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 157,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/20500037/64k.mp3": {
@@ -24086,10 +24086,10 @@
  "https://lhttp.qtfm.cn/live/20500206/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 176,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 230,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/20500209/64k.mp3": {
@@ -26118,13 +26118,13 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/4944/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5004,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1396,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/4945/64k.mp3": {
   "ok": true,
@@ -26172,13 +26172,13 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/4963/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1864,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/4967/64k.mp3": {
   "ok": true,
@@ -26280,31 +26280,31 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5000/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5004,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 4303,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5004/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5003,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1272,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5005/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 904,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5008/64k.mp3": {
   "ok": true,
@@ -26343,13 +26343,13 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5021381/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5004,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1550,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5021395/64k.mp3": {
   "ok": true,
@@ -26714,10 +26714,10 @@
  "https://lhttp.qtfm.cn/live/5021914/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 141,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 2142,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/5021918/64k.mp3": {
@@ -26885,10 +26885,10 @@
  "https://lhttp.qtfm.cn/live/5022022/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 159,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 227,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/5022025/64k.mp3": {
@@ -27038,19 +27038,19 @@
  "https://lhttp.qtfm.cn/live/5022069/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 123,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 45,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/5022070/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 194,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 171,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/5022071/64k.mp3": {
@@ -27254,10 +27254,10 @@
  "https://lhttp.qtfm.cn/live/5022186/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 177,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 297,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/5022198/64k.mp3": {
@@ -27810,13 +27810,13 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5022484/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 55,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "HTTP 404"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 588,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5022488/64k.mp3": {
   "ok": true,
@@ -27875,10 +27875,10 @@
  "https://lhttp.qtfm.cn/live/5022526/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 600,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 327,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/5022527/64k.mp3": {
@@ -28298,10 +28298,10 @@
  "https://lhttp.qtfm.cn/live/5028/64k.mp3": {
   "ok": false,
   "cors": false,
-  "ms": 180,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 170,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://lhttp.qtfm.cn/live/5029/64k.mp3": {
@@ -28386,22 +28386,22 @@
   "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5055/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1682,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5056/64k.mp3": {
-  "ok": false,
-  "cors": false,
-  "ms": 5005,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": null,
-  "fails": 1,
-  "err": "fetch failed"
+  "ok": true,
+  "cors": true,
+  "type": "mp3",
+  "ms": 1958,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
+  "fails": 0
  },
  "https://lhttp.qtfm.cn/live/5057/64k.mp3": {
   "ok": true,
@@ -28524,135 +28524,135 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 5821,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6659,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://listen.radioking.com/radio/333865/stream/382282": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 7032,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7534,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn//live/am738.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 147,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 492,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn//live/fm1033.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 151,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 497,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn/live/fm1001.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 300,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 648,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn/live/fm1019.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 425,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 533,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn/live/fm1038.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 150,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 526,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn/live/fm927.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 464,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 534,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn/live/fm953.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 282,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 542,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-jlr.jlntv.cn/live/fm976.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 651,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 533,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-news.kelamayi.com.cn/hls/k907/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 256,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 423,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-news.kelamayi.com.cn/hls/k926/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 623,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 685,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live-news.kelamayi.com.cn/hls/k971/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 673,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 433,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.0359tv.com/lsdream/4TTDb6q/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 560,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 602,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.0359tv.com/lsdream/p3e1Pzg/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 602,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 614,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.0593tv.cn/live/1x71vlpybkk5.m3u8": {
@@ -28677,180 +28677,180 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 374,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 182,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.gstv.com.cn/live/jvd00wc.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 550,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 501,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.gstv.com.cn/live/lpe9j17.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 345,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 299,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.gstv.com.cn/live/yi22rbb.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 238,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 322,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.nxw.org.cn/lsdream/H2qFv3M/1000/live.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 269,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 272,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "empty playlist"
  },
  "https://live.nxw.org.cn/lsdream/oRu0aoe/1000/live.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 293,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 265,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "empty playlist"
  },
  "https://live.nxw.org.cn/lsdream/uE7XojO/1000/live.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 313,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 266,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "empty playlist"
  },
  "https://live.nxw.org.cn/lsdream/uE7XojO/4096/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 573,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 600,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.talkonly.net:8443/talkonly.mp3": {
   "ok": true,
   "cors": false,
   "type": "mp3",
-  "ms": 5812,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6729,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live.ximalaya.com/radio-first-page-app/live/1182/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 438,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 456,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/1364/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 189,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 209,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/154/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 511,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 428,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/1692/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 467,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 288,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/174/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 377,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 402,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/1834/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 211,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 376,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/1835/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 443,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 236,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/1836/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 426,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 561,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2514/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 630,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 516,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2515/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 660,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 486,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2516/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 507,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 460,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8": {
@@ -28874,91 +28874,91 @@
  "https://live.ximalaya.com/radio-first-page-app/live/2773/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 251,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 210,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2781/64.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 465,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 197,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2870/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 374,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 201,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2882/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 334,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 234,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2892/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 595,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 630,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2912/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 514,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 251,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/2916/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 733,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 167,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/987/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 403,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 510,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.ximalaya.com/radio-first-page-app/live/988/64.m3u8?transcode=ts": {
   "ok": false,
   "cors": false,
-  "ms": 506,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 183,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.xmcdn.com/live/1845/64.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 211,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 183,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 403"
  },
  "https://live.xmcdn.com/live/2732/64.m3u8": {
@@ -28983,81 +28983,81 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 448,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 441,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live1.gatv.com.cn:90/live/xwgb.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 448,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 190,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live2.hkbtv.cn/live/fm1018.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 841,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 1224,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live2.hkbtv.cn/live/fm1044.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 706,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 857,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live2.hkbtv.cn/live/fm916.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 671,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 1311,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://live2.hkbtv.cn/live/fm954.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 578,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 914,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveds-yc.newsyc.com/fmb/sd/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 893,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 362,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveds-yc.newsyc.com/fmmf/sd/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 435,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 370,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://livenew.lyg1.com/JTGB927/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 486,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 554,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplay-srs.voc.com.cn/hls/broadcast/143_a544b7.m3u8": {
@@ -29091,72 +29091,72 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 333,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 275,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplay.ycrmt.cn/fm/qct.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 268,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 238,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplay.ycrmt.cn/fm/xwt.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 186,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 261,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplaysr.dbw.cn/lsdream/lYKK5cb/2000/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 621,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 697,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplaysr.dbw.cn/lsdream/nktcdk0/2000/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 583,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 700,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplus.lzr.com.cn/aac_jtyy/HD/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 527,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 473,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplus.lzr.com.cn/aac_shwy/HD/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 152,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 283,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://liveplus.lzr.com.cn/aac_zhgb/HD/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 302,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 185,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://livepull.dlrm.cn/dlrm/0f7ecdf4-629d-458a-ab20-bfdb6618cec3.m3u8?txSecret=f211e4ab812934736a9f6f9f5bc16db120c49ee0a75220fed3db295ea1ca8fa5&txTime=8FAFDD5C": {
@@ -29172,28 +29172,28 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 293,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 339,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://livesy.chinamcache.com/live/gb01.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 631,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 803,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://lizeradio.com/radio/stream": {
   "ok": false,
   "cors": false,
-  "ms": 4896,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 5611,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 2,
-  "err": "fetch failed"
+  "fails": 3,
+  "err": "fetch failed (CERT_HAS_EXPIRED)"
  },
  "https://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8": {
   "ok": true,
@@ -29217,108 +29217,108 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 10560,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 11815,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n01.rcs.revma.com/fkdywbc59duvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 12100,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 13506,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n02.rcs.revma.com/zr7xzec59duvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 11851,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12440,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/044q61ha7a0uv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 9137,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 10151,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/1qxn2vg3qtzuv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 7336,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8371,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/78fm9wyy2tzuv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 11530,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12839,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/aw9uqyxy2tzuv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 5789,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8444,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/mk0c5vq122hvv": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 12637,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 13578,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/ndk05tyy2tzuv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 10941,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8815,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/p2e3rfg3qtzuv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 8943,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 13388,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n03.rcs.revma.com/uyaghqmdm3hvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 3948,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8500,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n05-eu.rcs.revma.com/q2m07dc59duvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 12947,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12719,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n05.rcs.revma.com/4r99rt1g1bkvv": {
@@ -29334,127 +29334,129 @@
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 9376,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 11250,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n06.rcs.revma.com/srn5f9kmwxhvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 12479,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 10506,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n08.rcs.revma.com/akqrbx94gbkvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 10692,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 9708,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n09.rcs.revma.com/9ssfduqkr0hvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 11790,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 10538,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n10.rcs.revma.com/em90w4aeewzuv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 12102,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 13237,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n10.rcs.revma.com/h4ta80hbqwuvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 8808,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 11727,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n10.rcs.revma.com/q2m07dc59duvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 6165,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 9084,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n13.rcs.revma.com/e0tdah74hv8uv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 10750,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 13243,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n13.rcs.revma.com/kydend74hv8uv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 9323,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12051,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n13.rcs.revma.com/pet2dvug1bkvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 6532,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 10424,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n13.rcs.revma.com/xpgtqc74hv8uv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 12574,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7973,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n14.rcs.revma.com/hpeqh9mkc6hvv": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 10629,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 13350,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://n17a-eu.rcs.revma.com/pntx1639ntzuv": {
-  "ok": true,
-  "cors": true,
+  "ok": false,
+  "cors": false,
   "type": "aac",
-  "ms": 13358,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14001,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": "2026-12-06T00:08:05.068Z",
-  "fails": 0
+  "fails": 1,
+  "err": "The operation was aborted due to timeout"
  },
  "https://n27a-eu.rcs.revma.com/nkdfurztxp3vv": {
-  "ok": true,
-  "cors": true,
+  "ok": false,
+  "cors": false,
   "type": "aac",
-  "ms": 13300,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14002,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": "2026-12-06T00:08:05.068Z",
-  "fails": 0
+  "fails": 1,
+  "err": "The operation was aborted due to timeout"
  },
  "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8": {
   "ok": true,
@@ -29505,18 +29507,18 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 466,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 470,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play-a2.quklive.com/live/1763082752100268.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 452,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 282,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play-radio-stream3.hndt.com/now/SFZeH2cb/chunklist.m3u8": {
@@ -29532,135 +29534,135 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 852,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 684,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1677655624984920.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16001,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14001,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://play.kankanlive.com/live/1677655747873919.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16002,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14001,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://play.kankanlive.com/live/1694762955080949.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 954,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 5379,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1709171646630903.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16001,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14001,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://play.kankanlive.com/live/1712564707088949.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 693,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 699,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1715588389099939.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 490,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 557,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1715588420818938.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 673,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 874,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1719371517772901.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16001,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14001,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://play.kankanlive.com/live/1720516773210367.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16000,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14002,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://play.kankanlive.com/live/1743389402991299.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 977,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 953,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1745231947900292.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 911,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 1058,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1745232015441290.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 696,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 958,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.kankanlive.com/live/1750649719216047.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 763,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 945,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://play.yunxya.com/audiolive/1047.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 2492,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 2628,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "HTTP 404"
  },
  "https://play.yunxya.com/audiolive/whsh.m3u8": {
@@ -29685,99 +29687,99 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 5612,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6546,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.nitro-server.uk/listen/1940sshanghaioldtimesmusicradio/radio.mp3": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6946,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8142,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebjj.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 292,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 305,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebjt.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 388,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 295,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebly.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 288,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 318,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebnczx.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 157,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 268,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebqcyy.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 141,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 375,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebshzx.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 288,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 251,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebwy.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 209,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 240,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebyy.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 204,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 138,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.pull.hebtv.com/live/hebzh.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 305,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 197,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radio.suprememastertv.com/128K": {
@@ -29793,279 +29795,279 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6836,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7320,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radiocast.rtp.pt/antena1madeira80a.mp3": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 7208,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7839,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_46_audio.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 359,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 355,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_42_audio.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 298,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 342,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_44_audio.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 232,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 326,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_46_audio.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 298,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 307,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1090/nglive_1090.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 292,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 226,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1115/nglive_1115.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 144,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 289,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1116/nglive_1116.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 152,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 282,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1117/nglive_1117.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 256,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 273,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1118/nglive_1118.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 243,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 305,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1119/nglive_1119.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 238,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 345,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1122/nglive_1122.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 269,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 297,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1152/nglive_1152.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 141,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 230,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1199/nglive_1199.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 256,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 187,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1224/nglive_1224.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 670,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 234,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1246/nglive_1246.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 221,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 324,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1249/nglive_1249.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 214,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 207,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1274/nglive_1274.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 170,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 244,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1275/nglive_1275.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 178,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 208,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1277/nglive_1277.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 281,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 300,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1284/nglive_1284.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 214,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 246,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1286/nglive_1286.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 236,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 225,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1288/nglive_1288.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 291,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 191,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1345/nglive_1345.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 161,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 408,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1346/nglive_1346.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 237,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 246,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1348/nglive_1348.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 237,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 220,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1374/nglive_1374.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 204,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 245,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1375/nglive_1375.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 207,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 306,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_138/nglive_138.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 172,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 204,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_139/nglive_139.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 259,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 257,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1614/nglive_1614.m3u8": {
@@ -30081,99 +30083,99 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 211,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 219,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1638/nglive_1638.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 168,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 369,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1700/nglive_1700.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 294,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 278,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_175/nglive_175.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 163,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 198,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1756/nglive_1756.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 175,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 305,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1798/nglive_1798.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 186,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 256,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1800/nglive_1800.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 226,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 246,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1801/nglive_1801.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 201,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 237,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1806/nglive_1806.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 286,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 244,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1816/nglive_1816.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 255,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 221,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_1827/nglive_1827.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 233,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 306,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2023/nglive_2023.m3u8": {
@@ -30189,81 +30191,81 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 185,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 306,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2212/nglive_2212.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 322,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 296,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2445/nglive_2445.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 259,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 235,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2481/nglive_2481.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 215,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 222,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2482/nglive_2482.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 254,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 318,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2525/nglive_2525.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 155,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 271,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2868/nglive_2868.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 146,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 214,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2869/nglive_2869.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 221,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 270,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_2921/nglive_2921.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 116,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 259,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8": {
@@ -30288,18 +30290,18 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 216,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 213,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rscdn.ajmide.com/r_49/nglive_49.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 240,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 201,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/master.m3u8": {
@@ -30360,54 +30362,54 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 5691,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7679,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/master.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6101,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7942,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6496,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7859,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6227,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7486,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 5880,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7154,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6494,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7095,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://s10.webradio-hosting.com/proxy/fredradiocn/stream": {
@@ -30423,171 +30425,171 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3142,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3622,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wx32hubctjtgb/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 2743,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3137,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3117,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3131,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wx32nmghlbehygb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174814248595620&wsIPSercert=302e928c9e06924943d63c021170d763": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3098,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 2559,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wx32nmghlbemygb/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174814238782426&wsIPSercert=302e928c9e06924943d63c021170d763": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3095,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 2577,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3715,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 2700,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 749,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 313,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 201,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 227,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxhebjjgb/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174814197009714&wsIPSercert=302e928c9e06924943d63c021170d763": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3082,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3131,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxhebjtgb/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174814190710731&wsIPSercert=302e928c9e06924943d63c021170d763": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 2649,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3056,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxhebshgb/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174814204119356&wsIPSercert=302e928c9e06924943d63c021170d763": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3092,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3096,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxhebwygb/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174814121476253&wsIPSercert=302e928c9e06924943d63c021170d763": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 2589,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3055,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxhebzhgb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174814184394876&wsIPSercert=302e928c9e06924943d63c021170d763": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 2584,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3147,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxhxzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3187,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3699,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3261,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3730,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 718,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3712,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxlnzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3270,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3741,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxmzzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3251,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3243,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxnhzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3296,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3244,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8": {
@@ -30603,81 +30605,81 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3261,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3637,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxwygb/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3249,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3649,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxwyzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3205,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3654,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxxczs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3270,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3716,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxxgzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3214,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 2751,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3182,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3671,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3208,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 322,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxzhzs/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3219,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3724,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://satellitepull.cnr.cn/live/wxzygb/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3219,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3703,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.beijihainews.com.cn/video/FM927/index.m3u8": {
@@ -30693,9 +30695,9 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 143,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 507,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.beijihainews.com.cn/video/jjgb/index.m3u8": {
@@ -30720,162 +30722,162 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 727,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 614,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.iyb983.cn/audio/FM1059/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 605,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 530,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.iyb983.cn/audio/FM983/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 831,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 887,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.iybtv.cn/audio/AM1206/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 664,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 789,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.iybtv.cn/audio/FM1023/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 716,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 705,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.yanews.cn/audio/FM107-7/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 375,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 555,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://srs.yanews.cn/audio/FM98-7/index.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 269,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 776,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8": {
   "ok": false,
   "cors": false,
-  "ms": 16002,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14000,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": null,
-  "fails": 1,
+  "fails": 2,
   "err": "The operation was aborted due to timeout"
  },
  "https://stream-icy.bauermedia.pt/m80.mp3": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 7916,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6949,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream-icy.bauermedia.pt/m8090.aac": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 7083,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6968,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream-icy.bauermedia.pt/m80rock.aac": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 8016,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7835,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream-icy.bauermedia.pt/smooth.aac": {
   "ok": true,
   "cors": true,
   "type": "aac",
-  "ms": 7943,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8556,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream-test.hkcr.live/hls/main.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 5649,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7021,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.bbrtv.com:10443/hls/I7LJVL1Gg/I7LJVL1Gg_live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 123,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 203,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.bbrtv.com:10443/hls/rCjJ4Y1MR/rCjJ4Y1MR_live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 347,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 4483,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.bbrtv.com:10443/hls/sIoyCf1Gg/sIoyCf1Gg_live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 307,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 613,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.bbrtv.com:10443/hls/scGbVLJGR/scGbVLJGR_live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 277,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 352,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.bbrtv.com:10443/hls/wrr24LJGR/wrr24LJGR_live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 89,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 370,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.gensokyoradio.net/3": {
@@ -30900,198 +30902,199 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 9621,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3126,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 5208,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6594,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3311,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 4152,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 4618,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 3250,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm903/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 4293,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 11423,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm909/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 4045,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 11595,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/modern/playlist.m3u8": {
-  "ok": true,
-  "cors": true,
+  "ok": false,
+  "cors": false,
   "type": "hls",
-  "ms": 9855,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14001,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": "2026-12-06T00:08:05.068Z",
-  "fails": 0
+  "fails": 1,
+  "err": "The operation was aborted due to timeout"
  },
  "https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6178,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7337,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6019,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 8557,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.gxqzxw.com/aac_audio889/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 402,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 376,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.gxqzxw.com/aac_zhgb986/fm/live.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 318,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 470,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/jiaotong/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 402,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 390,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/jiaoyu/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 345,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 367,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/jingji/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 260,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 241,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/leling/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 383,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 433,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/nongcun/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 278,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 319,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/sijiache/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 384,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 395,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/xinwen/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 362,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 367,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/yingshi/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 287,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 352,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/yinyue/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 359,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 401,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hndt.com/live/yule/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 400,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 403,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hrbtv.net/876pl/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 981,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 829,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hrbtv.net/gdpl/playlist.m3u8": {
@@ -31107,36 +31110,36 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 591,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 817,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hrbtv.net/wypl/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 451,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 458,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hrbtv.net/xwpl/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 462,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 458,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.hrbtv.net/yypl/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 435,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 822,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.pbs.gov.tw/live/ELS/playlist.m3u8": {
@@ -31221,13 +31224,14 @@
   "fails": 0
  },
  "https://stream.radiojar.com/ehzvurp9tv8uv": {
-  "ok": true,
-  "cors": true,
+  "ok": false,
+  "cors": false,
   "type": "mp3",
-  "ms": 13487,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14001,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": "2026-12-06T00:08:05.068Z",
-  "fails": 0
+  "fails": 1,
+  "err": "The operation was aborted due to timeout"
  },
  "https://stream.rcs.revma.com/k6q5h6yy2tzuv": {
   "ok": true,
@@ -31242,27 +31246,27 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 240,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 213,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.sun0769.com/dgrtv1/mp4tv11/index.m3u8?channel=1&t=1768649828&ttl=3600&key=6b0bf8d7f487b09d77d33797b44714c0": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 212,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 414,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/2uvcyzjw38ivv": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 10925,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12923,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/advmk81bu68uv": {
@@ -31278,18 +31282,18 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 12699,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7873,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/fjsl1teq6vjuv": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 12572,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7678,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/gzsk9r47sc9uv": {
@@ -31305,18 +31309,18 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 12409,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7516,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/qa9punk6ynhvv": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 12352,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 13624,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/qefuzz74kfhvv": {
@@ -31332,36 +31336,36 @@
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 8230,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 5183,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/rzwzgu0dd8zuv": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 12519,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12153,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/vzgtzzs0x68uv": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 8255,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 9643,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://stream.zeno.fm/w66d3dp6ynhvv": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 12515,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 4026,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/chunklist.m3u8": {
@@ -31386,144 +31390,145 @@
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6241,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7556,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 6095,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6978,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://streamipcfapp.akamaized.net/live2/_definst_/fm963/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 15694,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12599,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://us3.internet-radio.com/proxy/cancheers?mp=/stream": {
   "ok": true,
   "cors": true,
   "type": "mp3",
-  "ms": 6130,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7271,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://v.hwadzan.info/liveedge/_definst_/education/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 3278,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 12993,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://v.hwadzan.info/liveedge/_definst_/smil:sanshi_720p.smil/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 4422,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 6454,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://v.hwadzan.info/liveedge/_definst_/smil:sx.smil/playlist.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 4968,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 7210,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8": {
-  "ok": true,
-  "cors": true,
+  "ok": false,
+  "cors": false,
   "type": "hls",
-  "ms": 15595,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
+  "ms": 14000,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
   "lastOk": "2026-12-06T00:08:05.068Z",
-  "fails": 0
+  "fails": 1,
+  "err": "The operation was aborted due to timeout"
  },
  "https://videoplaynew.yanqingrmzx.com/yq/gb.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 482,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 349,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://vod.bsyjrb.cn/live/82c95bdd98f2.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 330,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 1649,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://vod.bsyjrb.cn/live/9cb859019bb6.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 185,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 155,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://www.scnj.tv/hls_njtv/live/jtgb.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 377,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 199,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://www.scnj.tv/hls_njtv/live/zhgb.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 449,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 445,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://zbzy.zyrb.com.cn/sclivedt/zydt.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 486,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 641,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://zjtv-wshls.homecdn.com/live/64522.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 293,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 364,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  },
  "https://zjtv-wshls.homecdn.com/live/64524.m3u8": {
   "ok": true,
   "cors": true,
   "type": "hls",
-  "ms": 201,
-  "checkedAt": "2026-12-06T00:08:05.068Z",
-  "lastOk": "2026-12-06T00:08:05.068Z",
+  "ms": 313,
+  "checkedAt": "2026-12-06T05:49:40.677Z",
+  "lastOk": "2026-12-06T05:49:40.677Z",
   "fails": 0
  }
 }

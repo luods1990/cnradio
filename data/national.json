@@ -1,8 +1,8 @@
 {
- "_说明": "中央广播电视总台（央广）的全国频率。直播流来自 satellitepull.cnr.cn（支持跨域）。全国发射频点太多，不在这里列；各省本地频点写在 overrides/<省>.json 的 relays 里。",
+ "_说明": "中央广播电视总台（央广）的全国频率。所有流均需经过频道身份核验，严禁混入未核验的第三方同名/误标源（如已剔除误标为中国之声的蜻蜓 15318317 河北欢乐调频，以及已返回 403 的 ngcdn001/002）。",
  "stations": [
-  {"id": "cnr-zgzs", "name": "中国之声",       "cat": ["资讯台"], "desc": "中央人民广播电台第一套节目，全国新闻综合广播。", "urls": ["https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8", "https://lhttp.qtfm.cn/live/15318317/64k.mp3", "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8"]},
-  {"id": "cnr-jjzs", "name": "经济之声",       "cat": ["经济台"], "desc": "中央人民广播电台第二套节目，财经资讯。",       "urls": ["https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8", "https://ngcdn002.cnr.cn/live/jjzs/index.m3u8"]},
+  {"id": "cnr-zgzs", "name": "中国之声",       "cat": ["资讯台"], "desc": "中央人民广播电台第一套节目，全国新闻综合广播。", "urls": ["https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8"]},
+  {"id": "cnr-jjzs", "name": "经济之声",       "cat": ["经济台"], "desc": "中央人民广播电台第二套节目，财经资讯。",       "urls": ["https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8"]},
   {"id": "cnr-yyzs", "name": "音乐之声",       "cat": ["音乐台"], "desc": "中央人民广播电台第三套节目，流行音乐。",       "urls": ["https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8"]},
   {"id": "cnr-jdyy", "name": "经典音乐广播",   "cat": ["音乐台"], "desc": "中央广播电视总台经典音乐广播。",               "urls": ["https://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8"]},
   {"id": "cnr-thzs", "name": "台海之声",       "cat": ["资讯台"], "desc": "面向台湾地区的综合广播（原中华之声）。",       "urls": ["https://satellitepull.cnr.cn/live/wxzhzs/playlist.m3u8"]},
@@ -16,6 +16,6 @@
   {"id": "cnr-nhzs", "name": "南海之声",       "cat": ["综合台"], "desc": "面向南海地区的综合广播。",                     "urls": ["https://satellitepull.cnr.cn/live/wxnhzs/playlist.m3u8"]},
   {"id": "cnr-zygb", "name": "藏语广播",       "cat": ["综合台"], "desc": "中央人民广播电台藏语广播。",                   "urls": ["https://satellitepull.cnr.cn/live/wxzygb/playlist.m3u8"]},
   {"id": "cnr-wygb", "name": "维吾尔语广播",   "cat": ["综合台"], "desc": "中央人民广播电台维吾尔语广播。",               "urls": ["https://satellitepull.cnr.cn/live/wxwygb/playlist.m3u8"]},
-  {"id": "cnr-hygb", "name": "哈萨克语广播",   "cat": ["综合台"], "desc": "中央人民广播电台哈萨克语广播（流名称 wxhygb，待人工确认）。", "urls": ["https://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8"]}
+  {"id": "cnr-hygb", "name": "哈萨克语广播",   "cat": ["综合台"], "desc": "中央人民广播电台哈萨克语广播。",               "urls": ["https://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8"]}
  ]
 }

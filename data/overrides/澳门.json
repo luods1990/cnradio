@@ -1,16 +1,8 @@
 {
- "_说明": "澳门特别行政区官方电台（澳广视 TDM 中文/葡文台 + 澳门绿邨电台）+ radio-browser.info 补充。",
+ "_说明": "澳门特别行政区电台。澳广视 globallive.tdm.com.mo 经复测仅限澳门本地 IP（大陆直连超时、代理返回 403），已剔除；保留双路径实测可用的澳门绿邨电台及 radio-browser 补充源。",
  "extraStations": [
   {
-   "id": "mo-tdm-zh", "name": "澳门电台中文频道", "city": "澳广视", "cat": ["综合台"], "fm": [100.7],
-   "urls": ["https://globallive.tdm.com.mo/live/rch2a.live/playlist.m3u8"]
-  },
-  {
-   "id": "mo-tdm-pt", "name": "澳门电台葡文频道", "city": "澳广视", "cat": ["双语台"], "fm": [98.0],
-   "urls": ["https://globallive.tdm.com.mo/live/rch1a.live/playlist.m3u8"]
-  },
-  {
-   "id": "mo-lec", "name": "澳门绿邨电台", "city": "绿邨电台", "cat": ["综合台"], "fm": [99.5],
+   "id": "mo-lec", "name": "澳门绿邨电台", "city": "绿邨电台", "cat": ["综合台"], "fm": [99.5], "audience": 500000,
    "urls": ["https://macaofm995.com/hls1/fm995.m3u8"]
   }
  ],

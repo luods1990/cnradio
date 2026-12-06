@@ -1,0 +1,61 @@
+name: Sync Station Feedback
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sync:
+    if: contains(github.event.issue.labels.*.name, 'station-feedback') || startsWith(github.event.issue.title, '[反馈]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Parse issue into data/feedback.json
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          node - <<'EOF'
+          import fs from 'node:fs';
+          const f = 'data/feedback.json';
+          const db = JSON.parse(fs.readFileSync(f, 'utf8'));
+          if (!Array.isArray(db.reports)) db.reports = [];
+          const body = process.env.ISSUE_BODY || '';
+          let parsed = {};
+          const m = body.match(/```json\s*([\s\S]*?)```/);
+          if (m) { try { parsed = JSON.parse(m[1]); } catch {} }
+          const num = Number(process.env.ISSUE_NUMBER);
+          const entry = {
+            issueNumber: num,
+            issueUrl: process.env.ISSUE_URL,
+            id: parsed.id || '',
+            name: parsed.name || process.env.ISSUE_TITLE.replace(/^\[反馈\]\s*/, '').trim(),
+            province: parsed.province || '',
+            reason: parsed.reason || '无法播放',
+            note: parsed.note || '',
+            url: parsed.url || '',
+            error: parsed.error || '',
+            status: 'open',
+            source: 'github-issue',
+            reportedBy: process.env.ISSUE_USER || '',
+            reportedAt: parsed.reportedAt || new Date().toISOString(),
+          };
+          db.reports = [entry, ...db.reports.filter(r => r.issueNumber !== num)];
+          fs.writeFileSync(f, JSON.stringify(db, null, 1) + '\n');
+          EOF
+      - name: Commit updated feedback.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feedback.json
+          git diff --cached --quiet || (git commit -m "chore(feedback): sync issue #${{ github.event.issue.number }}" && git push)

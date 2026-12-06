@@ -1,25 +1,6 @@
-// Audio playback: <audio> + hls.js, with multi-URL failover and live radio-browser.info fallback.
-const STALL_MS = 12000;
-const RB_HOSTS = ['de1.api.radio-browser.info', 'fi1.api.radio-browser.info', 'nl1.api.radio-browser.info'];
-
-async function rbFallback(name) {
-  if (!name) return [];
-  const key = name.replace(/[\sFMAM\d.]+/gi, '').slice(0, 4);
-  if (key.length < 2) return [];
-  for (const h of RB_HOSTS) {
-    try {
-      const r = await fetch(`https://${h}/json/stations/search?hidebroken=true&limit=12&name=${encodeURIComponent(key)}`, { signal: AbortSignal.timeout(5000) });
-      if (!r.ok) continue;
-      const list = await r.json();
-      const urls = list
-        .filter(x => x.lastcheckok && (x.name || '').includes(key.slice(0, 2)))
-        .map(x => x.url_resolved || x.url)
-        .filter(u => /^https:\/\//.test(u));
-      if (urls.length) return [...new Set(urls)].slice(0, 4);
-    } catch {}
-  }
-  return [];
-}
+// Audio playback: <audio> + hls.js, with strict multi-URL failover (no unverified fuzzy fallback, preventing station spoofing).
+const CONNECT_MS = 20000;
+const STALL_MS = 14000;
 
 export class Player extends EventTarget {
   constructor() {
@@ -28,21 +9,21 @@ export class Player extends EventTarget {
     this.audio.preload = 'none';
     this.audio.setAttribute('playsinline', '');
     this.hls = null; this.station = null; this.urls = []; this.idx = 0;
-    this.state = 'idle'; this.timer = 0; this.token = 0; this.rbTried = false;
+    this.state = 'idle'; this.timer = 0; this.token = 0; this.lastError = '';
     const a = this.audio;
-    a.addEventListener('playing', () => this._set('playing'));
-    a.addEventListener('waiting', () => { if (this.state === 'playing') this._set('loading'); this._watch(); });
+    a.addEventListener('playing', () => { this.lastError = ''; this._set('playing'); clearTimeout(this.timer); });
+    a.addEventListener('waiting', () => { if (this.state === 'playing') this._set('loading'); this._watch(STALL_MS); });
     a.addEventListener('pause', () => { if (this.state !== 'loading' && this.state !== 'error') this._set('paused'); });
     a.addEventListener('ended', () => { if (this.station && this.state === 'playing') this._start(); });
     a.addEventListener('error', () => { if (!this.hls && a.getAttribute('src')) this._fail('media error ' + (a.error?.code || '')); });
-    a.addEventListener('timeupdate', () => { if (this.state === 'playing') this._watch(); });
+    a.addEventListener('timeupdate', () => { if (this.state === 'playing') clearTimeout(this.timer); });
   }
 
   get playing() { return this.state === 'playing' || this.state === 'loading'; }
   get currentUrl() { return this.urls[this.idx]; }
 
   play(station) {
-    this.station = station; this.urls = [...station.u]; this.idx = 0; this.rbTried = false;
+    this.station = station; this.urls = [...station.u]; this.idx = 0; this.lastError = '';
     this._start();
   }
 
@@ -64,12 +45,21 @@ export class Player extends EventTarget {
   }
 
   _start() {
-    const tok = ++this.token; this._teardown(); this._set('loading'); this._watch();
+    const tok = ++this.token; this._teardown(); this._set('loading'); this._watch(CONNECT_MS);
     const url = this.currentUrl, a = this.audio;
-    const isHls = /\.m3u8(\?|$)/.test(url);
+    const isHls = /\.m3u8(\?|$)/i.test(url);
     const nativeHls = a.canPlayType('application/vnd.apple.mpegurl');
-    if (isHls && !nativeHls && window.Hls?.isSupported()) {
-      const hls = this.hls = new window.Hls({ lowLatencyMode: false, liveSyncDurationCount: 3, liveMaxLatencyDurationCount: 10, manifestLoadingMaxRetry: 3, levelLoadingMaxRetry: 4, fragLoadingMaxRetry: 4 });
+    if (isHls && window.Hls?.isSupported()) {
+      // Prefer hls.js where MSE is supported; liveSyncDurationCount: 1 avoids jumping to expiring segment #0 on 3-segment playlists (e.g. RTHK)
+      const hls = this.hls = new window.Hls({
+        lowLatencyMode: false,
+        liveSyncDurationCount: 1,
+        liveMaxLatencyDurationCount: 5,
+        maxBufferLength: 20,
+        manifestLoadingMaxRetry: 2,
+        levelLoadingMaxRetry: 3,
+        fragLoadingMaxRetry: 3,
+      });
       let medRec = 0;
       hls.on(window.Hls.Events.ERROR, (_, d) => {
         if (!d?.fatal || tok !== this.token) return;
@@ -78,36 +68,31 @@ export class Player extends EventTarget {
       });
       hls.on(window.Hls.Events.MANIFEST_PARSED, () => {
         if (tok !== this.token) return;
+        this._watch(CONNECT_MS);
         a.play().catch(e => { if (tok !== this.token) return; if (e.name === 'NotAllowedError') this._set('paused'); else this._fail(e.message); });
       });
+      hls.on(window.Hls.Events.FRAG_LOADED, () => {
+        if (tok === this.token && this.state === 'loading') this._watch(STALL_MS);
+      });
       hls.loadSource(url); hls.attachMedia(a);
-    } else {
+    } else if (!isHls || nativeHls) {
       a.src = url;
       a.play().catch(e => { if (tok !== this.token) return; if (e.name === 'NotAllowedError') this._set('paused'); else this._fail(e.message); });
+    } else {
+      this._fail('hls unsupported');
     }
   }
 
-  _watch() {   // if no progress for STALL_MS, move to the next backup URL
+  _watch(ms = STALL_MS) {
     clearTimeout(this.timer); const tok = this.token;
-    this.timer = setTimeout(() => { if (tok === this.token && this.state === 'loading') this._fail('timeout'); }, STALL_MS);
+    this.timer = setTimeout(() => { if (tok === this.token && this.state === 'loading') this._fail('timeout'); }, ms);
   }
 
   _fail(why) {
     if (!this.station || this.state === 'paused') return;
+    this.lastError = `${why} (${this.currentUrl || ''})`;
     console.warn('[player]', this.station.n, this.currentUrl, why);
     if (this.idx < this.urls.length - 1) { this.idx++; this._start(); return; }
-    // All built-in URLs failed → try radio-browser.info once as a live safety net
-    if (!this.rbTried) {
-      this.rbTried = true;
-      const tok = ++this.token; clearTimeout(this.timer); this._teardown(); this._set('loading');
-      rbFallback(this.station.n).then(extra => {
-        if (tok !== this.token) return;
-        const fresh = extra.filter(u => !this.urls.includes(u));
-        if (fresh.length) { this.urls.push(...fresh); this.idx = this.urls.length - fresh.length; this._start(); }
-        else { this._set('error'); }
-      });
-      return;
-    }
     this.token++; clearTimeout(this.timer); this._teardown(); this._set('error');
   }
 

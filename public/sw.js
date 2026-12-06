@@ -1,5 +1,5 @@
 // Offline shell: app files cache-first; data network-first (falls back to cache when offline).
-const V = 'cnradio-v7';
+const V = 'cnradio-v8';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/player.js', 'js/hls.light.min.js', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-512.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });

@@ -21,7 +21,8 @@
   - 播放器支持多路自动秒切、断流重连，以及内置源全部失效时实时向 `radio-browser.info` 兜底寻源；
   - 支持 Media Session 锁屏切台与暂停。
 - **沉浸详情页**：封面高斯模糊氛围背景、当前节目名、全周节目单抽屉（昨天 / 今天 / 明天 + 直播中高亮）、iOS 风格滚轮定时关闭（精确到小时与分钟）。
-- **每日自动巡检**：GitHub Actions 定时采集、并发测活并重新构建发布到 GitHub Pages。
+- **电台问题反馈入库**：播放详情页内置「反馈」按钮（无法播放 / 串台 / 卡顿 / 频率有误）；本地预览时直写 `data/feedback.json`，线上部署到 GitHub Pages 时一键提交结构化 Issue 并由 GitHub Actions 自动同步写入 `data/feedback.json`。
+- **每日自动巡检**：GitHub Actions 定时采集、并发测活（`ffprobe` 解码 + HLS 跨域校验）并重新构建发布到 GitHub Pages。
 
 ## 目录结构
 

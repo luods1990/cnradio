@@ -1,0 +1,34 @@
+name: 电台失效或串台反馈
+description: 反馈无法收听、串台或信息有误的电台，系统会自动同步至 data/feedback.json
+title: "[反馈] "
+labels: ["station-feedback"]
+body:
+  - type: input
+    id: station_id
+    attributes:
+      label: 电台 ID
+      placeholder: 例如 qt1303 或 cnr-zgzs
+    validations:
+      required: true
+  - type: input
+    id: station_name
+    attributes:
+      label: 电台名称
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: 问题类型
+      options:
+        - 无法播放
+        - 串台/台名不符
+        - 卡顿断流
+        - 频率/归属有误
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 补充说明与诊断信息
+      placeholder: 可填写实际听到的内容或留空

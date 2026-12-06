@@ -19,6 +19,7 @@ const ICON = {
   heart: '<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.3 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.7 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21Z"/></svg>',
   list: '<svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h11v2H4z"/></svg>',
   clock: '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7Z"/></svg>',
+  flag: '<svg viewBox="0 0 24 24"><path d="M5 3h9l.8 2H20v10h-6.8l-.8-2H7v8H5V3Zm2 2v6h6.6l.8 2H18V7h-4.4l-.8-2H7Z"/></svg>',
   radio: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a2f3a"/><rect x="12" y="24" width="40" height="26" rx="5" fill="#e8553f"/><circle cx="24" cy="37" r="7" fill="#2a2f3a"/><rect x="35" y="32" width="12" height="3" rx="1.5" fill="#fff"/><rect x="35" y="39" width="12" height="3" rx="1.5" fill="#fff"/><path d="M20 24 44 12" stroke="#c9ced8" stroke-width="3" stroke-linecap="round"/></svg>'),
   cnr: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#c82820"/><circle cx="32" cy="32" r="20" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"/><text x="32" y="38" text-anchor="middle" fill="#fff" font-family="-apple-system,PingFang SC,sans-serif" font-size="18" font-weight="700">央广</text></svg>'),
 };
@@ -28,6 +29,7 @@ function setImg(el, s) { el.onerror = () => { el.onerror = null; el.src = fallba
 const qtIdOf = s => (s?.id && /^qt(\d+)$/.test(s.id)) ? s.id.slice(2) : null;
 
 const NAT_CODE = 'national';
+const GITHUB_REPO = 'luods1990/cnradio';
 
 /* ---------- live-program quick matchers (音乐 / 新闻 / 评书) ---------- */
 const QUICK = {
@@ -430,8 +432,71 @@ function updateFull() {
   $('#fProg').classList.toggle('hide', !hasProg);
   $('#fProg').innerHTML = ICON.list + '节目单';
   updateTimerBtn();
-  $('#fState').textContent = { loading: '连接中…', error: '暂时无法播放，可稍后再试或换个台', paused: '', playing: '直播中', idle: '' }[player.state];
+  $('#fReport').innerHTML = ICON.flag + '反馈';
+  $('#fState').textContent = { loading: '连接中…', error: '暂时无法播放 · 点此反馈问题', paused: '', playing: '直播中', idle: '' }[player.state];
   $('#fState').className = 'fstate ' + player.state;
+}
+
+/* ---------- station feedback -> repo sync ---------- */
+let fbReason = '无法播放';
+function openFeedback(show = true) {
+  $('#fbSheet').classList.toggle('hide', !show);
+  if (!show || !S.current) return;
+  const s = S.current;
+  $('#fbStation').textContent = `${s.p ? s.p + ' · ' : ''}${s.n} (${s.id})`;
+  fbReason = '无法播放';
+  $('#fbReasons').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.r === fbReason));
+  $('#fbNote').value = '';
+}
+async function submitFeedback() {
+  const s = S.current; if (!s) return;
+  const payload = {
+    id: s.id,
+    name: s.n,
+    province: s.p || '',
+    reason: fbReason,
+    note: $('#fbNote').value.trim(),
+    url: player.currentUrl || (s.u?.[0] || ''),
+    error: player.lastError || '',
+    reportedAt: new Date().toISOString(),
+  };
+  const saved = LS.get('feedback', []);
+  LS.set('feedback', [payload, ...saved].slice(0, 50));
+
+  // 1. Local dev server mode: directly write into repo data/feedback.json
+  try {
+    const r = await fetch('/api/feedback', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (r.ok) {
+      const j = await r.json();
+      if (j?.ok) {
+        openFeedback(false);
+        toast('已同步写入本地代码仓库 data/feedback.json');
+        return;
+      }
+    }
+  } catch {}
+
+  // 2. GitHub Pages online mode: open pre-filled GitHub Issue -> Action auto-commits to data/feedback.json
+  const title = `[反馈] ${payload.province ? payload.province + ' · ' : ''}${payload.name}（${payload.reason}）`;
+  const body = [
+    `**电台名称**：${payload.name} (\`${payload.id}\`)`,
+    `**所属地区**：${payload.province || '-'}`,
+    `**问题类型**：${payload.reason}`,
+    payload.note ? `**补充说明**：${payload.note}` : '',
+    '',
+    '<!-- 自动同步数据块，请勿修改下方 JSON -->',
+    '```json',
+    JSON.stringify(payload, null, 2),
+    '```',
+  ].filter(Boolean).join('\n');
+  const issueUrl = `https://github.com/${GITHUB_REPO}/issues/new?labels=station-feedback&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  window.open(issueUrl, '_blank', 'noopener');
+  openFeedback(false);
+  toast('已打开代码仓库反馈单，点击提交即可自动入库');
 }
 function mediaSession() {
   if (!('mediaSession' in navigator) || !S.current) return;
@@ -552,6 +617,17 @@ function bind() {
   $('#fFav').onclick = () => S.current && toggleFav(S.current.id);
   $('#fProg').onclick = () => openProg(true);
   $('#fTimer').onclick = () => openTimer(true);
+  $('#fReport').onclick = () => openFeedback(true);
+  $('#fState').onclick = () => { if (player.state === 'error') openFeedback(true); };
+
+  $('#fbClose').onclick = () => openFeedback(false);
+  $('#fbSheet').onclick = e => { if (e.target.id === 'fbSheet') openFeedback(false); };
+  $('#fbReasons').onclick = e => {
+    const b = e.target.closest('button[data-r]'); if (!b) return;
+    fbReason = b.dataset.r;
+    $('#fbReasons').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+  };
+  $('#fbSubmit').onclick = submitFeedback;
 
   $('#progClose').onclick = () => openProg(false);
   $('#progSheet').onclick = e => { if (e.target.id === 'progSheet') openProg(false); };
@@ -573,7 +649,7 @@ function bind() {
     if (e.target.tagName === 'INPUT') return;
     if (e.code === 'Space') { e.preventDefault(); player.toggle(); }
     if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1);
-    if (e.key === 'Escape') { openProg(false); openTimer(false); openFull(false); openProv(false); }
+    if (e.key === 'Escape') { openFeedback(false); openProg(false); openTimer(false); openFull(false); openProv(false); }
   });
 }
 function openFull(show, fromPop) {

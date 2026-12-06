@@ -1,20 +1,26 @@
 // Step 3: publish app data into public/data/.
-//   public/data/index.json        provinces list + national (中央) stations
-//   public/data/p/<adcode>.json   stations of one province (+ national relays with local frequencies)
-// Usage: node tools/build.mjs
+//   - Drops any HLS (.m3u8) URL lacking CORS (would fail in Chrome hls.js)
+//   - Drops any URL whose latest check failed on fresh strict builds (--strict) or exceeded MAX_FAILS
+// Usage: node tools/build.mjs [--strict]
 import fs from 'node:fs';
 import { p, readJSON, writeJSON } from './lib.mjs';
 import { assemble, loadOverrides } from './stations.mjs';
 
-const MAX_FAILS = 3;   // a URL failing this many daily checks in a row is dropped
+const MAX_FAILS = 3;
 
 function main() {
+  const strict = process.argv.includes('--strict');
   const { cfg, stations, national } = assemble();
   const health = readJSON(p('data/health.json'), {});
   const stat = { kept: 0, dropped: [] };
 
   const usable = s => {
-    const urls = s.urls.filter(u => { const h = health[u]; return !!(h && h.lastOk && h.fails < MAX_FAILS); });
+    const urls = s.urls.filter(u => {
+      const h = health[u];
+      if (!h) return false;
+      if (/\.m3u8(\?|$)/i.test(u) && !h.cors) return false; // desktop Chrome hls.js requires CORS
+      return strict ? !!h.ok : !!(h.lastOk && h.fails < MAX_FAILS);
+    });
     urls.sort((a, b) => (health[b]?.ok ? 1 : 0) - (health[a]?.ok ? 1 : 0) || (health[a]?.ms ?? 9e9) - (health[b]?.ms ?? 9e9));
     return urls;
   };
@@ -31,7 +37,7 @@ function main() {
     if (s.fsrc) o.fs = s.fsrc;
     if (s.note) o.note = s.note;
     if (s.audience) o.hot = s.audience;
-    if (u.some(x => health[x] && !health[x].ok)) o.warn = 1;   // failed the latest check, but not yet dropped
+    if (u.some(x => health[x] && !health[x].ok)) o.warn = 1;
     return o;
   };
 
@@ -51,7 +57,7 @@ function main() {
   });
 
   writeJSON(p('public/data/index.json'), { generatedAt: new Date().toISOString(), provinces, national: nat }, false);
-  console.log(`发布 ${stat.kept} 个电台（${cfg.enabledList.join('、')} + 中央台）`);
-  if (stat.dropped.length) console.log(`因直播流不可用未发布 ${stat.dropped.length} 个：`, stat.dropped.join('，'));
+  console.log(`发布 ${stat.kept} 个电台（${cfg.enabledList.length} 个地区 + 中央台）`);
+  if (stat.dropped.length) console.log(`因直播流未通过校验剔除 ${stat.dropped.length} 个：`, stat.dropped.slice(0, 30).join('，') + (stat.dropped.length > 30 ? '…' : ''));
 }
 main();

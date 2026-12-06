@@ -16,6 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: which ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - run: node tools/collect.mjs
       - run: node tools/check.mjs
       - run: node tools/build.mjs
