@@ -1,6 +1,11 @@
-// Audio playback: <audio> + hls.js, with strict multi-URL failover (no unverified fuzzy fallback, preventing station spoofing).
+// Audio playback: <audio> + hls.js, with volume/mute persistence and strict multi-URL failover.
 const CONNECT_MS = 20000;
 const STALL_MS = 14000;
+
+function loadNum(k, def) {
+  try { const v = Number(localStorage.getItem(k)); return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : def; }
+  catch { return def; }
+}
 
 export class Player extends EventTarget {
   constructor() {
@@ -10,6 +15,10 @@ export class Player extends EventTarget {
     this.audio.setAttribute('playsinline', '');
     this.hls = null; this.station = null; this.urls = []; this.idx = 0;
     this.state = 'idle'; this.timer = 0; this.token = 0; this.lastError = '';
+    this._vol = loadNum('cnradio.vol', 0.8);
+    this._muted = false;
+    this._applyVolume();
+
     const a = this.audio;
     a.addEventListener('playing', () => { this.lastError = ''; this._set('playing'); clearTimeout(this.timer); });
     a.addEventListener('waiting', () => { if (this.state === 'playing') this._set('loading'); this._watch(STALL_MS); });
@@ -21,6 +30,34 @@ export class Player extends EventTarget {
 
   get playing() { return this.state === 'playing' || this.state === 'loading'; }
   get currentUrl() { return this.urls[this.idx]; }
+  get volume() { return this._muted ? 0 : this._vol; }
+  get muted() { return this._muted || this._vol === 0; }
+
+  setVolume(v) {
+    const clamped = Math.min(1, Math.max(0, Number(v) || 0));
+    this._vol = clamped;
+    if (clamped > 0 && this._muted) this._muted = false;
+    try { localStorage.setItem('cnradio.vol', String(clamped)); } catch {}
+    this._applyVolume();
+    this.dispatchEvent(new CustomEvent('volume', { detail: this.volume }));
+  }
+
+  toggleMute() {
+    if (this.muted) {
+      this._muted = false;
+      if (this._vol === 0) this._vol = 0.6;
+    } else {
+      this._muted = true;
+    }
+    this._applyVolume();
+    this.dispatchEvent(new CustomEvent('volume', { detail: this.volume }));
+  }
+
+  _applyVolume() {
+    const eff = this._muted ? 0 : this._vol;
+    try { this.audio.muted = eff === 0; } catch {}
+    try { this.audio.volume = eff; } catch {}
+  }
 
   play(station) {
     this.station = station; this.urls = [...station.u]; this.idx = 0; this.lastError = '';
@@ -29,7 +66,7 @@ export class Player extends EventTarget {
 
   toggle() {
     if (!this.station) return;
-    if (this.playing) this.stop(); else this._start();   // live radio: resume = reconnect to the live edge
+    if (this.playing) this.stop(); else this._start();
   }
 
   stop() {
@@ -45,12 +82,11 @@ export class Player extends EventTarget {
   }
 
   _start() {
-    const tok = ++this.token; this._teardown(); this._set('loading'); this._watch(CONNECT_MS);
+    const tok = ++this.token; this._teardown(); this._applyVolume(); this._set('loading'); this._watch(CONNECT_MS);
     const url = this.currentUrl, a = this.audio;
     const isHls = /\.m3u8(\?|$)/i.test(url);
     const nativeHls = a.canPlayType('application/vnd.apple.mpegurl');
     if (isHls && window.Hls?.isSupported()) {
-      // Prefer hls.js where MSE is supported; liveSyncDurationCount: 1 avoids jumping to expiring segment #0 on 3-segment playlists (e.g. RTHK)
       const hls = this.hls = new window.Hls({
         lowLatencyMode: false,
         liveSyncDurationCount: 1,

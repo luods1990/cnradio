@@ -208,7 +208,7 @@ public class MainActivity extends Activity {
         if (webView != null) {
             webView.evaluateJavascript(
                 "(function(){" +
-                "var sheets=['#fbSheet','#progSheet','#timerSheet','#provSheet'];" +
+                "var sheets=['#switchSheet','#fbSheet','#progSheet','#timerSheet','#provSheet'];" +
                 "for(var i=0;i<sheets.length;i++){var el=document.querySelector(sheets[i]);if(el&&!el.classList.contains('hide')){el.classList.add('hide');return 'closed';}}" +
                 "var full=document.querySelector('#full');if(full&&!full.classList.contains('hide')){document.querySelector('#fullClose').click();return 'closed';}" +
                 "return 'none';})()",

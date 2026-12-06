@@ -6,7 +6,7 @@
 <title>全国电台</title>
 <meta name="description" content="在线收听全国调频（FM）和中波（AM）广播电台">
 <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#f5f6f9" media="(prefers-color-scheme: light)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="全国电台">
@@ -17,27 +17,56 @@
 </head>
 <body>
 <header class="top">
-  <button class="prov" id="provBtn" aria-label="选择地区"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span id="provName">选择地区</span><svg class="chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg></button>
-  <div class="search"><svg viewBox="0 0 24 24"><path d="M10 4a6 6 0 1 0 3.7 10.7l4.8 4.8 1.4-1.4-4.8-4.8A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><input id="q" type="search" placeholder="搜索台名、频率、城市" autocomplete="off" enterkeyhint="search"></div>
+  <div class="top-main" id="topMain">
+    <button class="prov" id="provBtn" aria-label="选择地区">
+      <svg class="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+      <span id="provName">选择地区</span>
+      <svg class="chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg>
+    </button>
+    <button class="icon-btn" id="searchOpen" aria-label="搜索电台">
+      <svg viewBox="0 0 24 24"><path d="M10.5 4a6.5 6.5 0 1 0 4.1 11.5l4.4 4.4 1.4-1.4-4.4-4.4A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"/></svg>
+    </button>
+  </div>
+  <div class="top-search hide" id="topSearch">
+    <div class="search">
+      <svg viewBox="0 0 24 24"><path d="M10.5 4a6.5 6.5 0 1 0 4.1 11.5l4.4 4.4 1.4-1.4-4.4-4.4A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"/></svg>
+      <input id="q" type="search" placeholder="搜索台名、频率、城市、正在播节目" autocomplete="off" enterkeyhint="search">
+    </div>
+    <button class="s-cancel" id="searchCancel">取消</button>
+  </div>
 </header>
 
 <nav class="filters">
   <div class="seg" id="tab" role="tablist">
-    <button data-v="all" class="on">全部</button><button data-v="recent">最近收听</button><button data-v="fav">我的收藏</button>
+    <button data-v="all" class="on">全部</button>
+    <button data-v="recent">最近收听</button>
+    <button data-v="fav">我的收藏</button>
+  </div>
+  <div class="pick-wrap" id="pickWrap">
+    <button class="pick-btn" id="pickBtn" aria-haspopup="listbox" aria-expanded="false">
+      <span id="pickLabel">精选</span>
+      <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg>
+    </button>
+    <div class="pick-menu hide" id="pickMenu" role="listbox">
+      <button data-k="" class="on">全部电台</button>
+      <button data-k="music">音乐节目</button>
+      <button data-k="news">新闻资讯</button>
+      <button data-k="pingshu">评书曲艺</button>
+    </div>
   </div>
 </nav>
-<div class="quick" id="quick" aria-label="此刻正在播">
-  <button data-k="music"><span>🎵</span>音乐</button>
-  <button data-k="news"><span>📰</span>新闻</button>
-  <button data-k="pingshu"><span>📖</span>评书</button>
-</div>
+
 <div class="chips" id="cities"></div>
 
 <main id="list" aria-live="polite"></main>
 
 <div class="mini hide" id="mini">
   <button class="mini-body" id="miniOpen"><img id="miniImg" alt=""><div><b id="miniName"></b><small id="miniSub"></small></div></button>
-  <button class="pp" id="miniPP" aria-label="播放/暂停"></button>
+  <div class="mini-ctrl">
+    <button class="skip" id="miniPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6V6zm10 0-8 6 8 6V6z"/></svg></button>
+    <button class="pp" id="miniPP" aria-label="播放/暂停"></button>
+    <button class="skip" id="miniNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6V6zM3 6l8 6-8 6V6z"/></svg></button>
+  </div>
 </div>
 
 <section class="full hide" id="full" aria-label="电台详情">
@@ -45,22 +74,39 @@
   <header class="full-bar">
     <button class="back" id="fullClose" aria-label="返回"><svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
   </header>
-  <div class="full-main">
+  <div class="full-main" id="fullMain">
     <img class="cover" id="fImg" alt="">
     <h2 id="fName"></h2>
     <p class="now" id="fNow"></p>
+
     <div class="ctrl">
-      <button id="fPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
+      <button class="c-circle" id="fFav" aria-label="收藏"></button>
+      <button class="c-skip" id="fPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6V6zm10 0-8 6 8 6V6z"/></svg></button>
       <button class="pp big" id="fPP" aria-label="播放/暂停"></button>
-      <button id="fNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+      <button class="c-skip" id="fNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6V6zM3 6l8 6-8 6V6z"/></svg></button>
+      <button class="c-pill" id="fSwitch" aria-label="换台"><svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h11v2H4z"/></svg><span>换台</span></button>
     </div>
+
+    <div class="vol-row">
+      <button class="vol-btn" id="volMute" aria-label="静音切换"></button>
+      <input class="vol-slider" id="volRange" type="range" min="0" max="100" value="80" aria-label="音量调节">
+    </div>
+
     <div class="ctrl2">
-      <button id="fFav" aria-label="收藏"></button>
       <button id="fProg" aria-label="节目单"></button>
       <button id="fTimer" aria-label="定时关闭"></button>
       <button id="fReport" aria-label="反馈问题"></button>
     </div>
     <p class="fstate" id="fState"></p>
+  </div>
+</section>
+
+<section class="sheet hide" id="switchSheet" aria-label="切换电台">
+  <div class="sheet-card sw-card">
+    <div class="grabber" aria-hidden="true"></div>
+    <header><b id="swTitle">切换电台</b><span class="sw-cnt" id="swCount"></span><button class="x" id="swClose" aria-label="关闭">✕</button></header>
+    <div class="chips sw-chips" id="swCities"></div>
+    <div class="sw-list" id="swList"></div>
   </div>
 </section>
 
@@ -108,10 +154,26 @@
 </section>
 
 <section class="sheet hide" id="provSheet" aria-label="选择地区">
-  <div class="sheet-card">
-    <header><b>选择地区</b><button id="locBtn">📍 定位</button><button class="x" id="provClose" aria-label="关闭">✕</button></header>
-    <div class="grid" id="provGrid"></div>
-    <p class="hint">灰色的省份正在整理数据，即将上线。</p>
+  <div class="sheet-card prov-card">
+    <header><b>选择地区</b><button class="x" id="provClose" aria-label="关闭">✕</button></header>
+    <div class="prov-body">
+      <div class="prov-scroll" id="provScroll">
+        <div class="prov-top">
+          <button class="loc-pill" id="locBtn">📍 定位当前地区</button>
+          <button class="nat-card" id="natCard">
+            <span class="nat-badge">央广</span>
+            <div class="nat-info"><b>中央台</b><small id="natSub">中央广播电视总台 · 16 套频率</small></div>
+            <span class="nat-arr">›</span>
+          </button>
+          <div class="recent-provs hide" id="recentProvWrap">
+            <span class="rp-label">最近常去</span>
+            <div class="rp-list" id="recentProvs"></div>
+          </div>
+        </div>
+        <div id="provGroups"></div>
+      </div>
+      <nav class="az-bar" id="azBar" aria-label="字母索引"></nav>
+    </div>
   </div>
 </section>
 
