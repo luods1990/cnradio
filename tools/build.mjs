@@ -14,7 +14,7 @@ function main() {
   const stat = { kept: 0, dropped: [] };
 
   const usable = s => {
-    const urls = s.urls.filter(u => { const h = health[u]; return !h || (h.lastOk && h.fails < MAX_FAILS); });
+    const urls = s.urls.filter(u => { const h = health[u]; return !!(h && h.lastOk && h.fails < MAX_FAILS); });
     urls.sort((a, b) => (health[b]?.ok ? 1 : 0) - (health[a]?.ok ? 1 : 0) || (health[a]?.ms ?? 9e9) - (health[b]?.ms ?? 9e9));
     return urls;
   };

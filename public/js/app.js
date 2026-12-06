@@ -163,11 +163,19 @@ async function refreshNowPlaying() {
   } catch {}
 }
 
+/** run async fn over items with bounded concurrency (friendly for 34-region nationwide fetches) */
+async function mapPool(items, limit, fn) {
+  let i = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (i < items.length) { const cur = items[i++]; try { await fn(cur); } catch {} }
+  }));
+}
+
 /** live "now playing" across ALL enabled provinces (for national 音乐/新闻/评书 quick finder) */
 async function refreshAllNowPlaying(force = false) {
   if (!force && Date.now() - S.allNpAt < 3 * 60 * 1000) return;
   const provs = S.index.provinces.filter(p => p.enabled && p.qt);
-  await Promise.allSettled(provs.map(p => fetchQtNowPlaying(p.qt)));
+  await mapPool(provs, 6, p => fetchQtNowPlaying(p.qt));
   S.allNpAt = Date.now();
 }
 setInterval(() => { if (S.quick) refreshAllNowPlaying(true).then(() => render()); else refreshNowPlaying(); }, 4 * 60 * 1000);
@@ -283,8 +291,7 @@ function bindImgFallbacks(root) {
 async function allEnabledStations() {
   const all = [...S.national];
   const provs = S.index.provinces.filter(p => p.enabled);
-  const loaded = await Promise.allSettled(provs.map(p => loadProvince(p.code)));
-  for (const r of loaded) if (r.status === 'fulfilled') all.push(...r.value.stations);
+  await mapPool(provs, 8, async p => { const d = await loadProvince(p.code); all.push(...d.stations); });
   const seen = new Set();
   return all.filter(s => !seen.has(s.id) && seen.add(s.id));
 }
@@ -332,7 +339,7 @@ async function render() {
     let list = d.stations;
     if (S.city) list = list.filter(s => s.c === S.city);
     visible = list;
-    const title = S.prov.code === NAT_CODE ? '中央台' : `${S.prov.name}${S.city ? ' · ' + S.city.replace(/(市|土家族苗族自治州)$/, '') : ''}`;
+    const title = S.prov.code === NAT_CODE ? '中央台' : `${S.prov.name}${S.city ? ' · ' + shortCity(S.city) : ''}`;
     html = list.length ? section(title, list) : `<div class="empty">这个地区暂无电台</div>`;
   }
   S.visible = visible;
@@ -344,6 +351,11 @@ async function render() {
   if (ref) ref.onclick = async () => { ref.textContent = '刷新中…'; await refreshAllNowPlaying(true); toast('已更新此刻在播节目'); render(); };
 }
 
+const SHORT_CITY_RE = /(土家族苗族自治州|朝鲜族自治州|藏族羌族自治州|藏族自治州|彝族自治州|白族自治州|傣族景颇族自治州|傣族自治州|哈尼族彝族自治州|壮族苗族自治州|傈僳族自治州|回族自治州|蒙古族藏族自治州|蒙古自治州|哈萨克自治州|柯尔克孜自治州|苗族侗族自治州|布依族苗族自治州|自治州|地区|盟|市)$/;
+const shortCity = c => (c || '').replace(SHORT_CITY_RE, '');
+const NON_PROV = new Set(['北京', '天津', '上海', '重庆', '内蒙古', '广西', '西藏', '宁夏', '新疆', '台湾', '香港', '澳门']);
+const TOP_GROUPS = new Set(['省台', '全岛', '香港电台', '澳广视']);
+
 function renderCities() {
   const box = $('#cities');
   if (S.q || S.quick || S.tab !== 'all' || !S.prov || S.prov.code === NAT_CODE) { box.innerHTML = ''; return; }
@@ -351,12 +363,13 @@ function renderCities() {
   if (!d) { box.innerHTML = ''; return; }
   const cnt = {}; d.stations.forEach(s => { if (s.c) cnt[s.c] = (cnt[s.c] || 0) + 1; });
   const cities = Object.entries(cnt).sort((a, b) => {
-    if (a[0] === '省台' || a[0] === '全岛') return -1;
-    if (b[0] === '省台' || b[0] === '全岛') return 1;
+    const ta = TOP_GROUPS.has(a[0]) ? 1 : 0, tb = TOP_GROUPS.has(b[0]) ? 1 : 0;
+    if (ta !== tb) return tb - ta;
     return b[1] - a[1];
   });
-  const allLabel = S.prov.name === '台湾' ? '全部' : '全省';
-  box.innerHTML = `<button data-c="" class="${S.city ? '' : 'on'}">${allLabel}</button>` + cities.map(([c, n]) => `<button data-c="${esc(c)}" class="${S.city === c ? 'on' : ''}">${esc(c.replace(/(市|土家族苗族自治州)$/, ''))}<i>${n}</i></button>`).join('');
+  if (cities.length < 2) { box.innerHTML = ''; return; }
+  const allLabel = NON_PROV.has(S.prov.name) ? '全部' : '全省';
+  box.innerHTML = `<button data-c="" class="${S.city ? '' : 'on'}">${allLabel}</button>` + cities.map(([c, n]) => `<button data-c="${esc(c)}" class="${S.city === c ? 'on' : ''}">${esc(shortCity(c))}<i>${n}</i></button>`).join('');
 }
 
 /* ---------- player UI ---------- */
@@ -457,6 +470,8 @@ function openProv(show = true) {
   const provBtns = S.index.provinces.map(p =>
     `<button data-code="${p.code}" class="${p.enabled ? '' : 'off'} ${S.prov?.code === p.code ? 'on' : ''}" ${p.enabled ? '' : 'disabled'}>${esc(p.name)}${p.enabled ? `<i>${p.count}</i>` : ''}</button>`).join('');
   $('#provGrid').innerHTML = natBtn + provBtns;
+  const hint = $('#provSheet .hint');
+  if (hint) hint.classList.toggle('hide', S.index.provinces.every(p => p.enabled));
 }
 function setQuick(k) {
   S.quick = S.quick === k ? '' : k;

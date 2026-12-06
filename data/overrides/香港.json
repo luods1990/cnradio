@@ -1,0 +1,44 @@
+{
+ "_说明": "香港特别行政区官方电台（香港电台 RTHK 全系列 + 新城电台三台）+ radio-browser.info 补充。",
+ "extraStations": [
+  {
+   "id": "hk-rthk1", "name": "香港电台第一台", "city": "香港电台", "cat": ["资讯台"], "fm": [92.6],
+   "urls": ["https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8", "https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/master.m3u8"]
+  },
+  {
+   "id": "hk-rthk2", "name": "香港电台第二台", "city": "香港电台", "cat": ["音乐台"], "fm": [94.8],
+   "urls": ["https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/master.m3u8", "https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/master.m3u8"]
+  },
+  {
+   "id": "hk-rthk3", "name": "香港电台第三台", "city": "香港电台", "cat": ["双语台"], "fm": [97.9], "am": [567],
+   "urls": ["https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8", "https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/master.m3u8"]
+  },
+  {
+   "id": "hk-rthk4", "name": "香港电台第四台", "city": "香港电台", "cat": ["音乐台"], "fm": [97.6],
+   "urls": ["https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8", "https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8"]
+  },
+  {
+   "id": "hk-rthk5", "name": "香港电台第五台", "city": "香港电台", "cat": ["曲艺台"], "am": [783],
+   "urls": ["https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8", "https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/master.m3u8"]
+  },
+  {
+   "id": "hk-rthkpth", "name": "香港电台普通话台", "city": "香港电台", "cat": ["综合台"], "fm": [100.9], "am": [621],
+   "urls": ["https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8", "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8"]
+  },
+  {
+   "id": "hk-metro-info", "name": "香港新城知讯台", "city": "新城电台", "cat": ["资讯台"], "fm": [99.7],
+   "urls": ["https://1603884249.rsc.cdn77.org/1603884249/index.m3u8"]
+  },
+  {
+   "id": "hk-metro-fin", "name": "香港新城财经台", "city": "新城电台", "cat": ["经济台"], "fm": [104.0],
+   "urls": ["https://1716664847.rsc.cdn77.org/1716664847/index.m3u8", "https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8"]
+  },
+  {
+   "id": "hk-metro-plus", "name": "香港新城采讯台", "city": "新城电台", "cat": ["综合台"], "am": [1044],
+   "urls": ["https://1946218710.rsc.cdn77.org/1946218710/index.m3u8"]
+  }
+ ],
+ "stations": {},
+ "relays": [],
+ "hide": []
+}

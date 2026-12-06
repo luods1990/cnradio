@@ -1,52 +1,57 @@
 # 全国电台 (cnradio)
 
-简洁的网页版（PWA）全国调频（FM）与中波（AM）广播收听应用。支持添加到 iPhone 主屏幕使用。
+面向全国广播听众的网页版（PWA）调频（FM）与中波（AM）在线收音机应用，支持 iPhone 添加到主屏幕离线壳运行。
 
-## 功能
+## 覆盖范围
 
-- **按省市浏览**：内置全国 31 省框架，首版收录 **中央台 + 湖北 + 广东**（119 个已检测可用的电台），可随时在 `data/config.json` 中开启更多省份或改为 `"all"` 铺开全国。
-- **FM / AM 分波段筛选**：支持按热度、频率、名称排序，以及按台名、频率、城市搜索。
-- **自动换源与播放**：支持 MP3 直播流与 HLS（`.m3u8`），内置 `hls.js` 并在备用流之间自动切换；支持系统锁屏控制（Media Session）。
-- **收藏与最近收听**：本地自动保存。
-- **每日自动巡检**：GitHub Actions 定时检测各直播流可用性，自动降级或隐藏连续失效的源，并重新发布到 GitHub Pages。
+完整覆盖 **中央台 + 全国 34 个省级行政区**：
+- **23 个省**：河北、山西、辽宁、吉林、黑龙江、江苏、浙江、安徽、福建、江西、山东、河南、湖北、湖南、广东、海南、四川、贵州、云南、陕西、甘肃、青海、台湾
+- **5 个自治区**：内蒙古、广西、西藏、宁夏、新疆
+- **4 个直辖市**：北京、天津、上海、重庆
+- **2 个特别行政区**：香港、澳门
+
+所有电台均经真实流拉取测活通过后才会发布到 `public/data/`。
+
+## 核心功能
+
+- **地区独立浏览**：中央台与 34 个省级行政区独立分区；各省自动归类「省台」并完整展示全部有台地市。
+- **此刻在播快捷找台（音乐 / 新闻 / 评书）**：跨全国所有地区实时拉取当前播出节目名，一键找出此刻正在放歌、播新闻或播评书/书场/小说的电台。
+- **多源容灾播放**：
+  - 央广卫星流 + 央广 CDN + 蜻蜓三线 CDN + 香港电台 RTHK / 新城电台 / 澳门澳广视 TDM / 台湾各台官方流 + `radio-browser.info` 备用源；
+  - 播放器支持多路自动秒切、断流重连，以及内置源全部失效时实时向 `radio-browser.info` 兜底寻源；
+  - 支持 Media Session 锁屏切台与暂停。
+- **沉浸详情页**：封面高斯模糊氛围背景、当前节目名、全周节目单抽屉（昨天 / 今天 / 明天 + 直播中高亮）、iOS 风格滚轮定时关闭（精确到小时与分钟）。
+- **每日自动巡检**：GitHub Actions 定时采集、并发测活并重新构建发布到 GitHub Pages。
 
 ## 目录结构
 
 ```
 data/
-  config.json          # 省份列表与已启用省份开关（enabled）
-  national.json        # 中央广播电视总台频率与流
-  overrides/<省>.json  # 人工补充的 FM/AM 频率与央广本地落地频点
-  raw/qtfm.json        # 采集脚本抓取的原始电台目录
-  health.json          # 最近一次直播流健康检测结果
+  config.json          # 全国 34 个省级行政区配置与开关
+  national.json        # 中央广播电视总台频率与多源直播流
+  overrides/<地区>.json # 人工修正的归属地、频率与官方补充流（含港/澳/台）
+  raw/qtfm.json        # 蜻蜓FM 全量采集目录
+  raw/rb.json          # radio-browser.info（CN/TW/HK/MO）HTTPS 采集目录
+  health.json          # 直播流并发测活健康档案
 tools/
-  collect.mjs          # 从蜻蜓FM公开目录采集电台
-  check.mjs            # 并发检测每个直播流的可用性与 CORS
-  build.mjs            # 生成 public/data/ 静态分片数据
-  make_icons.py        # 生成 PWA 图标
-public/                # 静态站点（GitHub Pages 发布目录）
+  collect.mjs          # 双源采集脚本（蜻蜓FM + radio-browser.info）
+  stations.mjs         # 归属地规范化、多源合并与去重逻辑
+  check.mjs            # 并发流测活脚本（含 HLS 分片检测与超时重试）
+  build.mjs            # 仅发布测活通过的电台到 public/data/
+  make_icons.py        # PWA 图标生成脚本
+public/                # 静态站点（零构建依赖，可直接部署到 GitHub Pages）
+  index.html
+  css/app.css
+  js/app.js            # 主界面、地区/地市、节目单、滚轮定时、此刻在播筛选
+  js/player.js         # 音频播放引擎（原生 + hls.js + 多源故障转移 + RB 实时兜底）
+  js/hls.light.min.js  # 本地托管的 hls.js
+  sw.js                # Service Worker 离线壳
+  data/                # 构建产物（index.json + p/<adcode>.json）
 ```
 
-## 本地运行与更新数据
-
-需要 Node.js 20+：
+## 本地命令（Node.js 20+）
 
 ```bash
-# 本地预览
-npm run serve
-# 浏览器打开 http://localhost:8080
-
-# 采集目录 → 检测流可用性 → 重新生成 public/data/
-npm run update
+npm run serve   # 启动本地预览 http://localhost:8080
+npm run update  # 依次执行：采集 → 全量测活 → 构建发布数据
 ```
-
-## 扩展到全国
-
-编辑 [data/config.json](data/config.json)，将 `"enabled"` 改为 `"all"`（或追加更多省份名），再运行：
-
-```bash
-npm run check
-npm run build
-```
-
-如需补充或修正某个省的 FM/AM 频率，在 `data/overrides/<省名>.json` 中按 `湖北.json` 的格式添加即可。
