@@ -80,14 +80,14 @@
     <p class="now" id="fNow"></p>
 
     <div class="ctrl">
-      <button class="c-circle" id="fFav" aria-label="收藏"></button>
+      <button class="c-act" id="fFav" aria-label="收藏"></button>
       <button class="c-skip" id="fPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6V6zm10 0-8 6 8 6V6z"/></svg></button>
       <button class="pp big" id="fPP" aria-label="播放/暂停"></button>
       <button class="c-skip" id="fNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6V6zM3 6l8 6-8 6V6z"/></svg></button>
-      <button class="c-pill" id="fSwitch" aria-label="换台"><svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h11v2H4z"/></svg><span>换台</span></button>
+      <button class="c-act" id="fSwitch" aria-label="换台"><svg viewBox="0 0 24 24"><circle cx="4.5" cy="6.5" r="1.6"/><rect x="8.5" y="5.3" width="12" height="2.4" rx="1.2"/><circle cx="4.5" cy="12" r="1.6"/><rect x="8.5" y="10.8" width="12" height="2.4" rx="1.2"/><circle cx="4.5" cy="17.5" r="1.6"/><rect x="8.5" y="16.3" width="12" height="2.4" rx="1.2"/></svg><span>换台</span></button>
     </div>
 
-    <div class="vol-row">
+    <div class="vol-row" id="volRow">
       <button class="vol-btn" id="volMute" aria-label="静音切换"></button>
       <input class="vol-slider" id="volRange" type="range" min="0" max="100" value="80" aria-label="音量调节">
     </div>

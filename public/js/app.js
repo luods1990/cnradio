@@ -16,7 +16,8 @@ const ICON = {
   play: '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>',
   pause: '<svg viewBox="0 0 24 24"><path d="M6.5 5.5h3.8v13H6.5zm7.2 0h3.8v13h-3.8z"/></svg>',
   load: '<svg viewBox="0 0 24 24" class="spin"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7z"/></svg>',
-  heart: '<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.3 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.7 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21Z"/></svg>',
+  heart: '<svg viewBox="0 0 24 24"><path d="m12 21.35-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>',
+  heartLine: '<svg viewBox="0 0 24 24"><path d="M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3zm-4.4 15.55-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05z"/></svg>',
   list: '<svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h11v2H4z"/></svg>',
   clock: '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7Z"/></svg>',
   flag: '<svg viewBox="0 0 24 24"><path d="M5 3h9l.8 2H20v10h-6.8l-.8-2H7v8H5V3Zm2 2v6h6.6l.8 2H18V7h-4.4l-.8-2H7Z"/></svg>',
@@ -34,6 +35,7 @@ const NAT_CODE = 'national';
 const GITHUB_REPO = 'luods1990/cnradio';
 const REMOTE_DATA_BASE = 'https://luods1990.github.io/cnradio/';
 const IS_APK = location.hostname === 'appassets.androidplatform.net';
+const IS_IOS_WEB = !IS_APK && (/iPad|iPhone|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
 
 /* ---------- Standard Pinyin initial & order for all 34 provincial divisions ---------- */
 const PINYIN_GROUP = {
@@ -547,7 +549,7 @@ function updateFull() {
   $('#fNow').textContent = S.nowplaying[s.id] ? `正在播：${S.nowplaying[s.id]}` : (freqLine(s) || '');
   $('#fPP').innerHTML = ppIcon();
   const fav = S.favs.some(f => f.id === s.id);
-  $('#fFav').innerHTML = ICON.heart;
+  $('#fFav').innerHTML = (fav ? ICON.heart : ICON.heartLine) + '<span>收藏</span>';
   $('#fFav').classList.toggle('on', fav);
   $('#fFav').setAttribute('aria-label', fav ? '取消收藏' : '收藏');
   const hasProg = !!qtIdOf(s);
@@ -701,12 +703,17 @@ function openProv(show = true) {
   $('#azBar').innerHTML = letters.map(l =>
     `<button data-az="${l}" class="${l === curLetter ? 'on' : ''}">${l}</button>`
   ).join('');
+  $('#provScroll').scrollTop = 0;
 }
 
-function jumpAz(letter) {
+let azJumpGuardUntil = 0;
+function jumpAz(letter, smooth = true) {
   const target = document.getElementById('az-' + letter);
-  if (!target) return;
-  $('#provScroll').scrollTo({ top: target.offsetTop - 8, behavior: 'smooth' });
+  const scroller = $('#provScroll');
+  if (!target || !scroller) return;
+  const top = scroller.scrollTop + (target.getBoundingClientRect().top - scroller.getBoundingClientRect().top) - 2;
+  azJumpGuardUntil = Date.now() + (smooth ? 420 : 120);
+  scroller.scrollTo({ top: Math.max(0, top), behavior: smooth ? 'smooth' : 'auto' });
   $('#azBar').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.az === letter));
 }
 
@@ -782,13 +789,22 @@ function bind() {
   $('#provScroll').onclick = e => { const b = e.target.closest('button[data-code]'); if (b) setProv(b.dataset.code); };
   $('#locBtn').onclick = locate;
 
-  // A-Z quick index bar (click + touch drag)
+  // A-Z quick index bar (click + touch drag + scroll spy)
   const az = $('#azBar');
-  az.onclick = e => { const b = e.target.closest('button[data-az]'); if (b) jumpAz(b.dataset.az); };
+  az.onclick = e => { const b = e.target.closest('button[data-az]'); if (b) jumpAz(b.dataset.az, true); };
   az.addEventListener('touchmove', e => {
     const touch = e.touches[0]; if (!touch) return;
     const el = document.elementFromPoint(touch.clientX, touch.clientY)?.closest('button[data-az]');
-    if (el) jumpAz(el.dataset.az);
+    if (el) jumpAz(el.dataset.az, false);
+  }, { passive: true });
+  $('#provScroll').addEventListener('scroll', () => {
+    if (Date.now() < azJumpGuardUntil) return;
+    const scTop = $('#provScroll').getBoundingClientRect().top + 28;
+    let active = '';
+    document.querySelectorAll('#provGroups .az-sec').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= scTop) active = sec.id.slice(3);
+    });
+    if (active) az.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.az === active));
   }, { passive: true });
 
   // Search toggle
@@ -836,9 +852,14 @@ function bind() {
   $('#fNext').onclick = () => step(1);
   $('#fSwitch').onclick = () => openSwitch(true);
 
-  // Volume controls
-  $('#volMute').onclick = () => player.toggleMute();
-  $('#volRange').oninput = e => player.setVolume(Number(e.target.value) / 100);
+  // Volume controls: present on Web & Android APK, removed on iOS Web
+  if (IS_IOS_WEB) {
+    document.body.classList.add('ios-web');
+    $('#volRow')?.remove();
+  } else {
+    $('#volMute').onclick = () => player.toggleMute();
+    $('#volRange').oninput = e => player.setVolume(Number(e.target.value) / 100);
+  }
 
   // Horizontal swipe on cover to switch station
   let sx = 0, sy = 0;
@@ -932,5 +953,7 @@ function openFull(show, fromPop) {
   const first = saved === NAT_CODE ? NAT_CODE : S.index.provinces.find(p => p.code === saved && p.enabled)?.code;
   if (first) setProv(first, true);
   else { $('#list').innerHTML = `<div class="empty">请先选择地区</div>`; openProv(true); }
-  if ('serviceWorker' in navigator && location.protocol === 'https:' && !IS_APK) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol === 'https:' && !IS_APK) {
+    navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {});
+  }
 })();

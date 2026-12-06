@@ -1,6 +1,6 @@
 {
   "name": "cnradio",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "type": "module",
   "description": "全国调频（FM）与中波（AM）网络广播收听 PWA",
