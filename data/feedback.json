@@ -34,5 +34,18 @@
   "mo-tdm-zh",
   "mo-tdm-pt"
  ],
- "reports": []
+ "reports": [
+  {
+   "id": "rbaa42fb46",
+   "name": "宜昌音乐生活广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://liveplay.ycrmt.cn/fm/qct.m3u8",
+   "error": "hls manifestLoadError (https://liveplay.ycrmt.cn/fm/qct.m3u8)",
+   "status": "open",
+   "source": "local-app",
+   "reportedAt": "2026-12-06T06:49:37.877Z"
+  }
+ ]
 }

@@ -515,6 +515,7 @@ function mediaSession() {
 player.addEventListener('state', e => {
   updateMini(); updateFull(); syncRowIndicators();
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = player.playing ? 'playing' : 'paused';
+  try { window.AndroidHost?.setPlaying(player.playing, S.current?.n || ''); } catch {}
   if (e.detail === 'error') toast(`${S.current?.n || ''} 暂时无法播放`);
 });
 

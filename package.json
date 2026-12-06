@@ -10,6 +10,7 @@
     "build": "node tools/build.mjs",
     "update": "node tools/collect.mjs && node tools/check.mjs && node tools/build.mjs",
     "feedback": "node tools/review-feedback.mjs",
+    "apk": "node tools/build-apk.mjs",
     "serve": "node tools/serve.mjs 8080"
   }
 }
