@@ -68,6 +68,7 @@ export class Player extends EventTarget {
 
   get playing() { return this.state === 'playing' || this.state === 'loading'; }
   get currentUrl() { return this.urls[this.idx]; }
+  get hasPausedMedia() { return this.state === 'paused' && this.everPlayed && !!this.audio.getAttribute('src'); }
   get volume() { return this._muted ? 0 : this._vol; }
   get muted() { return this._muted || this._vol === 0; }
 
@@ -110,10 +111,26 @@ export class Player extends EventTarget {
   }
 
   toggle() {
-    if (!this.station) return;
     if (this.playing) this.stop();
-    else if (this.state === 'error') this.play(this.station);
-    else this._start();
+    else this.resume();
+  }
+
+  pause() {
+    if (!this.playing) return;
+    if (!this.everPlayed) { this.stop(); return; }
+    clearTimeout(this.timer);
+    this.audio.pause();
+    this._set('paused');
+  }
+
+  resume() {
+    if (!this.station || this.playing) return;
+    if (this.state === 'error') { this.play(this.station); return; }
+    if (!this.hasPausedMedia) { this._start(); return; }
+
+    this._set('loading');
+    this._watch(NATIVE_START_MS, 'resume timeout');
+    this._playAudio(this.token);
   }
 
   _checkProgress() {
@@ -144,9 +161,11 @@ export class Player extends EventTarget {
   }
 
   stop() {
+    const hadPausedMedia = this.hasPausedMedia;
     this.token++; clearTimeout(this.timer);
     this._teardown();
-    this._set('paused');
+    this.everPlayed = false;
+    this._set('paused', hadPausedMedia);
   }
 
   _teardown() {
@@ -177,18 +196,6 @@ export class Player extends EventTarget {
     const startLimit = baseLimit + (hasBackup ? 0 : 3000);
     this._watch(Math.max(0, startLimit - (Date.now() - this.attemptAt)), 'startup timeout');
 
-    const playAudio = () => {
-      if (tok !== this.token) return;
-      a.play().catch(e => {
-        if (tok !== this.token) return;
-        if (e.name === 'NotAllowedError') {
-          this.stop();
-        } else {
-          this._fail(e.message);
-        }
-      });
-    };
-
     if (isHls && !(nativeHls && appleMobile) && window.Hls?.isSupported()) {
       const hls = this.hls = new window.Hls({
         lowLatencyMode: false,
@@ -198,14 +205,14 @@ export class Player extends EventTarget {
       });
       let medRec = 0;
       hls.on(window.Hls.Events.ERROR, (_, d) => {
-        if (!d?.fatal || tok !== this.token) return;
+        if (!d?.fatal || tok !== this.token || !this.playing) return;
         if (d.type === window.Hls.ErrorTypes.MEDIA_ERROR && medRec++ < 1) {
           try { hls.recoverMediaError(); return; } catch {}
         }
         this._fail('hls ' + d.details);
       });
       // Keep one deadline per attempt. A manifest or fragment alone is not playback.
-      hls.on(window.Hls.Events.MANIFEST_PARSED, playAudio);
+      hls.on(window.Hls.Events.MANIFEST_PARSED, () => this._playAudio(tok));
       hls.loadSource(url); hls.attachMedia(a);
     } else if (useMpeg) {
       try {
@@ -218,13 +225,22 @@ export class Player extends EventTarget {
         this._start(true);
         return;
       }
-      playAudio();
+      this._playAudio(tok);
     } else if (!isHls || nativeHls) {
       a.src = url;
-      playAudio();
+      this._playAudio(tok);
     } else {
       this._fail('hls unsupported');
     }
+  }
+
+  _playAudio(token) {
+    if (token !== this.token || !this.playing) return;
+    this.audio.play().catch(error => {
+      if (token !== this.token || !this.playing) return;
+      if (error.name === 'NotAllowedError') this.stop();
+      else this._fail(error.message);
+    });
   }
 
   _watch(ms, why) {
@@ -247,5 +263,9 @@ export class Player extends EventTarget {
     this.token++; clearTimeout(this.timer); this._teardown(); this._set('error');
   }
 
-  _set(s) { if (this.state === s) return; this.state = s; this.dispatchEvent(new CustomEvent('state', { detail: s })); }
+  _set(state, mediaChanged = false) {
+    if (this.state === state && !mediaChanged) return;
+    this.state = state;
+    this.dispatchEvent(new CustomEvent('state', { detail: state }));
+  }
 }

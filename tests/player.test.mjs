@@ -114,3 +114,33 @@ test('a stalled stream switches sources, while a stop cancels pending work', t =
   assert.equal(player.state, 'paused');
   assert.deepEqual(player.audio.visits, [first, backup]);
 });
+
+test('remote play is idempotent and remote pause retains the media element source', t => {
+  const { player } = setup(t);
+  player.play(station);
+  player.audio.dispatchEvent(new Event('playing'));
+  player.audio.progress(2);
+
+  player.resume();
+  assert.equal(player.state, 'playing');
+  assert.deepEqual(player.audio.visits, [first]);
+
+  player.pause();
+  assert.equal(player.hasPausedMedia, true);
+  assert.equal(player.audio.src, first);
+  t.mock.timers.tick(30000);
+  assert.equal(player.audio.src, first);
+
+  player.resume();
+  player.audio.dispatchEvent(new Event('playing'));
+  assert.equal(player.state, 'playing');
+  assert.deepEqual(player.audio.visits, [first, first]);
+
+  player.pause();
+  const states = [];
+  player.addEventListener('state', e => states.push(e.detail));
+  player.stop();
+  assert.deepEqual(states, ['paused']);
+  assert.equal(player.hasPausedMedia, false);
+  assert.equal(player.audio.src, '');
+});

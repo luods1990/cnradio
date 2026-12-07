@@ -88,6 +88,8 @@ const S = {
   progDay: 0, allNpAt: 0,
 };
 const player = new Player();
+player.audio.hidden = true;
+document.body.append(player.audio);
 
 /* ---------- volume UI ---------- */
 function syncVolumeUI() {
@@ -515,11 +517,12 @@ function syncRowIndicators() {
 
 function play(s) {
   S.current = s;
+  prepareIOSPlayback();
   player.play(s);
   S.recent = [snap(s), ...S.recent.filter(r => r.id !== s.id)].slice(0, 30); LS.set('recent', S.recent);
   LS.set('last', snap(s));
   if (S.tab === 'recent' && !S.q && !S.quick) render(); else syncRowIndicators();
-  updateMini(); updateFull(); mediaSession();
+  updateMini(); updateFull(); syncMediaSession();
   if (qtIdOf(s) && !S.nowplaying[s.id]) loadPlaybill(s).catch(() => {});
 }
 function togglePlayback() {
@@ -628,23 +631,49 @@ async function submitFeedback() {
   toast('已打开代码仓库反馈单，点击提交即可自动入库');
 }
 
-function mediaSession() {
-  if (!('mediaSession' in navigator) || !S.current) return;
-  const s = S.current;
-  navigator.mediaSession.metadata = new MediaMetadata({
-    title: s.n, artist: S.nowplaying[s.id] || freqLine(s) || '全国电台', album: '全国电台',
-    artwork: s.img ? [{ src: s.img, sizes: '400x400' }] : [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
-  });
-  const ms = navigator.mediaSession;
-  ms.setActionHandler('play', togglePlayback);
-  ms.setActionHandler('pause', () => player.stop());
-  ms.setActionHandler('stop', () => player.stop());
-  ms.setActionHandler('previoustrack', () => step(-1));
-  ms.setActionHandler('nexttrack', () => step(1));
+function prepareIOSPlayback() {
+  if (!IS_IOS_WEB) return;
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
+}
+
+function bindMediaSession() {
+  const session = navigator.mediaSession;
+  if (!session) return;
+  const actions = {
+    play: () => {
+      prepareIOSPlayback();
+      if (player.station) player.resume();
+      else if (S.current) play(stationById(S.current.id) || S.current);
+    },
+    pause: () => player.pause(),
+    stop: () => player.stop(),
+    previoustrack: () => step(-1),
+    nexttrack: () => step(1),
+  };
+  for (const [action, handler] of Object.entries(actions)) {
+    try { session.setActionHandler(action, handler); } catch {}
+  }
+}
+
+let mediaStation = null;
+function syncMediaSession() {
+  const session = navigator.mediaSession;
+  if (!session) return;
+  const station = player.playing || player.hasPausedMedia ? player.station : null;
+  if (station !== mediaStation) {
+    mediaStation = station;
+    session.metadata = station && typeof MediaMetadata !== 'undefined' ? new MediaMetadata({
+      title: station.n,
+      artist: [S.nowplaying[station.id] || freqLine(station), '全国电台'].filter(Boolean).join(' · '),
+      album: '全国电台',
+      artwork: [{ src: new URL('icons/icon-512.png', document.baseURI).href, sizes: '512x512', type: 'image/png' }],
+    }) : null;
+  }
+  session.playbackState = player.state === 'playing' ? 'playing' : player.hasPausedMedia ? 'paused' : 'none';
 }
 player.addEventListener('state', e => {
   updateMini(); updateFull(); syncRowIndicators();
-  if ('mediaSession' in navigator) navigator.mediaSession.playbackState = player.playing ? 'playing' : 'paused';
+  syncMediaSession();
   try { window.AndroidHost?.setPlaying(player.playing, S.current?.n || ''); } catch {}
   if (e.detail === 'error') toast(`${S.current?.n || ''} 暂时无法播放`);
 });
@@ -948,16 +977,17 @@ function openFull(show, fromPop) {
 /* ---------- boot ---------- */
 (async function boot() {
   bind();
+  bindMediaSession();
   syncVolumeUI();
   try { S.index = await getDataJSON('data/index.json'); }
   catch { $('#list').innerHTML = `<div class="empty">数据加载失败，请检查网络后刷新</div>`; return; }
   S.national = S.index.national.map(n => ({ ...n, p: '中央台', c: '' }));
-  const last = LS.get('last'); if (last) { S.current = last; updateMini(); mediaSession(); }
+  const last = LS.get('last'); if (last) { S.current = last; updateMini(); }
   const saved = LS.get('prov');
   const first = saved === NAT_CODE ? NAT_CODE : S.index.provinces.find(p => p.code === saved && p.enabled)?.code;
   if (first) setProv(first, true);
   else { $('#list').innerHTML = `<div class="empty">请先选择地区</div>`; openProv(true); }
   if ('serviceWorker' in navigator && location.protocol === 'https:' && !IS_APK) {
-    navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('sw.js', { scope: './' }).then(r => r.update()).catch(() => {});
   }
 })();
