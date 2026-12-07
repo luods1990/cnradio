@@ -7,22 +7,52 @@ import { p, readJSON, writeJSON } from './lib.mjs';
 import { assemble, loadOverrides } from './stations.mjs';
 
 const MAX_FAILS = 3;
+const ROUTE_MAX_AGE = 14 * 24 * 60 * 60 * 1000;
+
+function sourceFamily(url) {
+  const host = new URL(url).hostname;
+  return /^(lhttp(?:-hw)?\.)?(?:qingting\.fm|qtfm\.cn)$/.test(host) ? 'qingting' : host;
+}
 
 function main() {
   const strict = process.argv.includes('--strict');
   const { cfg, stations, national } = assemble();
   const health = readJSON(p('data/health.json'), {});
+  const routeHealth = readJSON(p('data/route-health.json'), {});
+  const routeAge = Date.now() - Date.parse(routeHealth.checkedAt);
+  const route = routeAge >= 0 && routeAge < ROUTE_MAX_AGE ? (routeHealth.streams || {}) : {};
   const stat = { kept: 0, dropped: [] };
 
-  const usable = s => {
-    const urls = s.urls.filter(u => {
-      const h = health[u];
-      if (!h) return false;
-      if (/\.m3u8(\?|$)/i.test(u) && !h.cors) return false; // desktop Chrome hls.js requires CORS
-      return strict ? !!h.ok : !!(h.lastOk && h.fails < MAX_FAILS);
+  const routeRank = url => {
+    const verified = route[url] || {};
+    if (verified.directMs != null && verified.proxyMs != null) return 0;
+    if (verified.directMs != null) return 1;
+    if (verified.proxyMs != null) return 2;
+    return health[url]?.ok ? 3 : 4;
+  };
+
+  const latency = url => route[url]?.directMs ?? route[url]?.proxyMs ?? health[url]?.ms ?? Infinity;
+
+  const usable = station => {
+    const urls = station.urls.filter(url => {
+      const checked = health[url];
+      const verified = route[url];
+      if (verified?.rejected) return false;
+      if (verified?.directMs != null || verified?.proxyMs != null) return true;
+      if (!checked || (/\.m3u8(?:[?#]|$)/i.test(url) && !checked.cors)) return false;
+      return strict ? !!checked.ok : !!(checked.lastOk && checked.fails < MAX_FAILS);
     });
-    urls.sort((a, b) => (health[b]?.ok ? 1 : 0) - (health[a]?.ok ? 1 : 0) || (health[a]?.ms ?? 9e9) - (health[b]?.ms ?? 9e9));
-    return urls;
+    urls.sort((a, b) => routeRank(a) - routeRank(b) || latency(a) - latency(b));
+    if (!station.urls.some(url => route[url])) return urls;
+
+    // Try a currently verified independent source before repeating the same CDN.
+    const families = new Set(), preferred = [], later = [];
+    for (const url of urls) {
+      const family = sourceFamily(url);
+      if (families.has(family) || routeRank(url) === 4) later.push(url);
+      else { families.add(family); preferred.push(url); }
+    }
+    return [...preferred, ...later];
   };
   const pub = s => {
     const u = usable(s);
@@ -37,7 +67,7 @@ function main() {
     if (s.fsrc) o.fs = s.fsrc;
     if (s.note) o.note = s.note;
     if (s.audience) o.hot = s.audience;
-    if (u.some(x => health[x] && !health[x].ok)) o.warn = 1;
+    if (u.some(x => health[x] && !health[x].ok && routeRank(x) === 4)) o.warn = 1;
     return o;
   };
 

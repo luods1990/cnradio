@@ -1,10 +1,11 @@
 {
   "name": "cnradio",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "private": true,
   "type": "module",
   "description": "全国调频（FM）与中波（AM）网络广播收听 PWA",
   "scripts": {
+    "test": "node --test",
     "collect": "node tools/collect.mjs",
     "check": "node tools/check.mjs",
     "build": "node tools/build.mjs",

@@ -522,6 +522,10 @@ function play(s) {
   updateMini(); updateFull(); mediaSession();
   if (qtIdOf(s) && !S.nowplaying[s.id]) loadPlaybill(s).catch(() => {});
 }
+function togglePlayback() {
+  if (player.station) { player.toggle(); return; }
+  if (S.current) play(stationById(S.current.id) || S.current);
+}
 function step(dir) {
   if (!S.current) return;
   let pool = S.visible;
@@ -632,7 +636,7 @@ function mediaSession() {
     artwork: s.img ? [{ src: s.img, sizes: '400x400' }] : [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
   });
   const ms = navigator.mediaSession;
-  ms.setActionHandler('play', () => player.toggle());
+  ms.setActionHandler('play', togglePlayback);
   ms.setActionHandler('pause', () => player.stop());
   ms.setActionHandler('stop', () => player.stop());
   ms.setActionHandler('previoustrack', () => step(-1));
@@ -840,7 +844,7 @@ function bind() {
 
   // Symmetric mini player controls
   $('#miniPrev').onclick = () => step(-1);
-  $('#miniPP').onclick = () => player.toggle();
+  $('#miniPP').onclick = togglePlayback;
   $('#miniNext').onclick = () => step(1);
   $('#miniOpen').onclick = () => openFull(true);
 
@@ -848,7 +852,7 @@ function bind() {
   $('#fullClose').onclick = () => openFull(false);
   $('#fFav').onclick = () => S.current && toggleFav(S.current.id);
   $('#fPrev').onclick = () => step(-1);
-  $('#fPP').onclick = () => player.toggle();
+  $('#fPP').onclick = togglePlayback;
   $('#fNext').onclick = () => step(1);
   $('#fSwitch').onclick = () => openSwitch(true);
 
@@ -926,7 +930,7 @@ function bind() {
   window.addEventListener('popstate', () => { if (!$('#full').classList.contains('hide')) openFull(false, true); });
   document.addEventListener('keydown', e => {
     if (e.target.tagName === 'INPUT') { if (e.key === 'Escape') toggleSearchBar(false); return; }
-    if (e.code === 'Space') { e.preventDefault(); player.toggle(); }
+    if (e.code === 'Space') { e.preventDefault(); togglePlayback(); }
     if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1);
     if (e.key === 'Escape') { openSwitch(false); openFeedback(false); openProg(false); openTimer(false); openFull(false); openProv(false); }
   });
