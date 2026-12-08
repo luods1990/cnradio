@@ -144,3 +144,76 @@ test('remote play is idempotent and remote pause retains the media element sourc
   assert.equal(player.hasPausedMedia, false);
   assert.equal(player.audio.src, '');
 });
+
+test('iOS Safari upgrades Qingting MP3 stations to native HLS ahead of stale MP3 cache', t => {
+  const saved = {
+    'cnradio.lastGoodStream': JSON.stringify([['qt1303', { url: 'https://lhttp.qtfm.cn/live/1303/64k.mp3', at: Date.parse('2026-12-06T23:00:00Z') }]]),
+  };
+  const { player } = setup(t, saved);
+  const origNav = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
+  t.after(() => { if (origNav) Object.defineProperty(globalThis, 'navigator', origNav); });
+  Object.defineProperty(globalThis, 'navigator', {
+    configurable: true,
+    value: { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)', platform: 'iPhone', maxTouchPoints: 5 },
+  });
+  player.audio.hls = 'maybe';
+  const hubei = {
+    id: 'qt1303',
+    n: '湖北之声',
+    u: [
+      'https://lhttp.qtfm.cn/live/1303/64k.mp3',
+      'https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8',
+      'https://lhttp-hw.qtfm.cn/live/1303/64k.mp3',
+    ],
+  };
+  player.play(hubei);
+  assert.deepEqual(player.urls, [
+    'https://ls.qingting.fm/live/1303/64k.m3u8',
+    'https://ls.qtfm.cn/live/1303/64k.m3u8',
+    'https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8',
+    'https://lhttp.qtfm.cn/live/1303/64k.mp3',
+    'https://lhttp-hw.qtfm.cn/live/1303/64k.mp3',
+  ]);
+  assert.equal(player.currentUrl, 'https://ls.qingting.fm/live/1303/64k.m3u8');
+  player.stop();
+});
+
+test('screen-off playback is not torn down by JS watchdog and confirmed streams auto-reconnect', t => {
+  const { player } = setup(t);
+  const doc = new EventTarget();
+  doc.hidden = false;
+  const origDoc = Object.getOwnPropertyDescriptor(globalThis, 'document');
+  t.after(() => {
+    if (origDoc) Object.defineProperty(globalThis, 'document', origDoc);
+    else delete globalThis.document;
+  });
+  Object.defineProperty(globalThis, 'document', { configurable: true, value: doc });
+
+  // Recreate player so it attaches visibilitychange to our test document
+  const p = new Player();
+  p.play(station);
+  p.audio.dispatchEvent(new Event('playing'));
+  p.audio.progress(3);
+
+  // User turns screen OFF -> watchdog must NOT kill healthy background playback even after 60s
+  doc.hidden = true;
+  doc.dispatchEvent(new Event('visibilitychange'));
+  t.mock.timers.tick(60000);
+  assert.equal(p.state, 'playing');
+  assert.equal(p.currentUrl, first);
+  assert.deepEqual(p.audio.visits, [first]);
+
+  // Brief buffering blip in background waits 30s (not 12s) before switching sources
+  p.audio.dispatchEvent(new Event('waiting'));
+  t.mock.timers.tick(20000);
+  assert.equal(p.currentUrl, first);
+  t.mock.timers.tick(10000);
+  assert.equal(p.currentUrl, backup);
+
+  // If the last URL also ends after stream was previously confirmed, it cycles back to reconnect
+  p.audio.dispatchEvent(new Event('ended'));
+  t.mock.timers.tick(1500);
+  assert.equal(p.currentUrl, first);
+  assert.equal(p.playing, true);
+  p.stop();
+});

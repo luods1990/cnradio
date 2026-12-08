@@ -20,7 +20,7 @@ function fixture() {
       addEventListener: (name, callback) => handlers.set(name, callback),
     },
     caches: {
-      keys: async () => ['cnradio-v11', 'cnradio-v12', 'radio2p3-assets'],
+      keys: async () => ['cnradio-v12', 'cnradio-v13', 'radio2p3-assets'],
       delete: async name => deleted.push(name),
       open: async name => {
         opened.push(name);
@@ -37,7 +37,7 @@ test('activation keeps other apps’ same-origin caches', async () => {
   let pending;
   handlers.get('activate')({ waitUntil: work => { pending = work; } });
   await pending;
-  assert.deepEqual(deleted, ['cnradio-v11']);
+  assert.deepEqual(deleted, ['cnradio-v12']);
 });
 
 test('offline requests use only the current CNRadio cache and scope', async () => {
@@ -49,6 +49,6 @@ test('offline requests use only the current CNRadio cache and scope', async () =
   const url = home + 'data/index.json';
   handlers.get('fetch')({ request: new Request(url), respondWith });
   assert.equal(await pending, cached);
-  assert.deepEqual(opened, ['cnradio-v12']);
+  assert.deepEqual(opened, ['cnradio-v13']);
   assert.deepEqual(matched, [url]);
 });
