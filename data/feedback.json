@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 8,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/8",
+   "id": "qt5061",
+   "name": "新会人民广播电台",
+   "province": "广东",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp-hw.qtfm.cn/live/5061/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-09T13:52:17.041Z"
+  },
+  {
    "issueNumber": 7,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/7",
    "id": "qt15318432",
