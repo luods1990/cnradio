@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 9,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/9",
+   "id": "qt1283",
+   "name": "江门旅游之声",
+   "province": "广东",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qingting.fm/live/1283/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-09T13:52:38.514Z"
+  },
+  {
    "issueNumber": 8,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/8",
    "id": "qt5061",
