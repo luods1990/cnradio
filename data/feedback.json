@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 10,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/10",
+   "id": "qt1296",
+   "name": "湖北经典音乐广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qtfm.cn/live/1296/64k.mp3",
+   "error": "The operation is not supported. (https://ytcast.radio.cn/128/radios/40534/index_40534.m3u8?type=1&key=5e2ccd2a01990b89ef2dca93d77c6b54&time=6b195b8e)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-09T13:54:55.026Z"
+  },
+  {
    "issueNumber": 9,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/9",
    "id": "qt1283",
