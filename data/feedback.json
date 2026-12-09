@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 2,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/2",
+   "id": "qt1307",
+   "name": "襄阳之声",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp-hw.qtfm.cn/live/1307/64k.mp3",
+   "error": "startup timeout (https://lhttp-hw.qtfm.cn/live/1307/64k.mp3)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-09T13:47:48.863Z"
+  },
+  {
    "id": "rbaa42fb46",
    "name": "宜昌音乐生活广播",
    "province": "湖北",
