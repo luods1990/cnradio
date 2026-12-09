@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 6,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/6",
+   "id": "qt1270",
+   "name": "深圳先锋898",
+   "province": "广东",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qtfm.cn/live/1270/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-09T13:51:13.010Z"
+  },
+  {
    "issueNumber": 5,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/5",
    "id": "qt4847",
