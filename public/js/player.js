@@ -1,4 +1,4 @@
-// Audio playback: <audio> + hls.js, with volume/mute persistence, iOS native HLS upgrade, and strict multi-URL failover.
+// Audio playback: <audio> + hls.js + MSE MP3 + parallel stream race for <3s startup and iOS screen-off continuity.
 import { attachMpegStream, canStreamMpeg } from './mpeg-stream.js';
 
 const MPEG_START_MS = 6500;
@@ -6,12 +6,15 @@ const NATIVE_START_MS = 12000;
 const HLS_START_MS = 10000;
 const STALL_MS = 12000;
 const BG_STALL_MS = 30000;
+const RACE_TIMEOUT_MS = 2800;
+const RACE_GRACE_MS = 650;
 const MAX_RECONNECTS = 6;
 const RECONNECT_DELAY_MS = 1500;
 const LAST_GOOD_KEY = 'cnradio.lastGoodStream';
 const LAST_GOOD_MAX_AGE = 24 * 60 * 60 * 1000;
-const QINGTING_MP3_ID = /^https:\/\/lhttp(?:-hw)?\.(?:qtfm\.cn|qingting\.fm)\/live\/(\d+)\/\d+k\.mp3(?:\?.*)?$/i;
 const IS_HLS = /\.m3u8(?:[?#]|$)/i;
+const SIGNED_EPHEMERAL = /[?&](?:key|time|auth_key)=/i;
+const RACE_HOSTS = /^https:\/\/(?:ytcast(?:mp3)?\.radio\.cn|lhttp(?:-hw)?\.(?:qtfm\.cn|qingting\.fm)|(?:satellitepull|ngcdn\d+)\.cnr\.cn)\//i;
 
 function isAppleMobile() {
   if (typeof navigator === 'undefined') return false;
@@ -23,24 +26,14 @@ function isPageHidden() {
   return typeof document !== 'undefined' && !!document.hidden;
 }
 
-// On iOS Safari / Home Screen web apps, native AVPlayer HLS (.m3u8) buffers rolling chunks
+// On iOS Safari / Home Screen web apps, native AVPlayer HLS (.m3u8) handles rolling chunks
 // inside mediaserverd and survives screen-off uninterrupted far better than progressive HTTP MP3.
-// Desktop Chrome/Firefox/Android use hls.js (which needs CORS) or MSE MP3, so keep base URLs there.
-function buildPlaybackUrls(rawUrls, preferNativeHls) {
+function orderUrlsForPlatform(rawUrls, preferNativeHls) {
   const base = [...new Set(rawUrls || [])];
   if (!preferNativeHls) return base;
-  const qtIds = [];
-  for (const url of base) {
-    const match = url.match(QINGTING_MP3_ID);
-    if (match && !qtIds.includes(match[1])) qtIds.push(match[1]);
-  }
-  const qtHls = qtIds.flatMap(id => [
-    `https://ls.qingting.fm/live/${id}/64k.m3u8`,
-    `https://ls.qtfm.cn/live/${id}/64k.m3u8`,
-  ]);
-  const otherHls = base.filter(url => IS_HLS.test(url));
+  const hls = base.filter(url => IS_HLS.test(url));
   const nonHls = base.filter(url => !IS_HLS.test(url));
-  return [...new Set([...qtHls, ...otherHls, ...nonHls])];
+  return [...hls, ...nonHls];
 }
 
 function loadLastGood() {
@@ -60,6 +53,30 @@ function loadNum(k, def) {
   catch { return def; }
 }
 
+async function probeStream(url, signal) {
+  const isHls = IS_HLS.test(url);
+  const res = await fetch(url, { signal, cache: 'no-store' });
+  if (!res.ok) return { ok: false, dead: res.status >= 400 };
+  if (isHls) {
+    const text = await res.text();
+    const ok = text.includes('#EXTM3U') && (/#EXTINF|#EXT-X-STREAM-INF/.test(text));
+    return { ok, dead: !ok, isHls: true };
+  }
+  if (!res.body?.getReader) return { ok: true, dead: false, isHls: false };
+  const reader = res.body.getReader();
+  let got = 0;
+  try {
+    while (got < 1024) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      got += value?.length || 0;
+    }
+    return { ok: got >= 512, dead: got === 0, isHls: false };
+  } finally {
+    reader.cancel().catch(() => {});
+  }
+}
+
 export class Player extends EventTarget {
   constructor() {
     super();
@@ -71,6 +88,7 @@ export class Player extends EventTarget {
     this.lastGood = loadLastGood();
     this.everPlayed = false; this.lastTime = 0; this.confirmed = false;
     this.hadConfirmed = false; this.reconnects = 0;
+    this._raceCtrl = null; this._raceTimer = 0; this._raced = false;
     this._vol = loadNum('cnradio.vol', 0.8);
     this._muted = false;
     this._applyVolume();
@@ -78,6 +96,7 @@ export class Player extends EventTarget {
     const a = this.audio;
     a.addEventListener('playing', () => {
       if (!this.playing || a.paused) return;
+      this._abortRace();
       this.everPlayed = true;
       this.lastTime = a.currentTime;
       this._set('playing');
@@ -124,6 +143,15 @@ export class Player extends EventTarget {
     }
   }
 
+  _abortRace() {
+    clearTimeout(this._raceTimer);
+    this._raceTimer = 0;
+    if (this._raceCtrl) {
+      try { this._raceCtrl.abort(); } catch {}
+      this._raceCtrl = null;
+    }
+  }
+
   setVolume(v) {
     const clamped = Math.min(1, Math.max(0, Number(v) || 0));
     this._vol = clamped;
@@ -153,7 +181,7 @@ export class Player extends EventTarget {
   play(station) {
     this.station = station;
     const preferNativeHls = isAppleMobile() && !!this.audio.canPlayType('application/vnd.apple.mpegurl');
-    this.urls = buildPlaybackUrls(station.u, preferNativeHls);
+    this.urls = orderUrlsForPlatform(station.u, preferNativeHls);
     const good = this.lastGood.get(station.id);
     if (good && Date.now() - good.at < LAST_GOOD_MAX_AGE && this.urls.includes(good.url) &&
         (!preferNativeHls || IS_HLS.test(good.url) || !IS_HLS.test(this.urls[0]))) {
@@ -162,8 +190,24 @@ export class Player extends EventTarget {
     this.idx = 0;
     this.reconnects = 0;
     this.hadConfirmed = false;
+    this._raced = false;
     this.lastError = '';
     this._start();
+  }
+
+  // If dynamic Yunting streams finish loading slightly after tap (e.g. from Search/Favorites),
+  // race them immediately while the current attempt is still connecting.
+  injectPriorityUrls(stationId, extraUrls) {
+    if (!extraUrls?.length || !this.playing || this.everPlayed || this.station?.id !== stationId) return;
+    const fresh = extraUrls.filter(u => !this.urls.includes(u));
+    if (!fresh.length) return;
+    const preferNativeHls = isAppleMobile() && !!this.audio.canPlayType('application/vnd.apple.mpegurl');
+    const current = this.currentUrl;
+    const merged = orderUrlsForPlatform([...fresh, ...this.urls], preferNativeHls);
+    this.urls = merged;
+    this.idx = Math.max(0, this.urls.indexOf(current));
+    this._raced = false;
+    this._raceCandidates(this.token);
   }
 
   toggle() {
@@ -175,6 +219,7 @@ export class Player extends EventTarget {
     if (!this.playing) return;
     if (!this.everPlayed) { this.stop(); return; }
     clearTimeout(this.timer);
+    this._abortRace();
     this.audio.pause();
     this._set('paused');
   }
@@ -212,7 +257,7 @@ export class Player extends EventTarget {
 
   _rememberGood() {
     const id = this.station?.id;
-    if (!id || !this.currentUrl) return;
+    if (!id || !this.currentUrl || SIGNED_EPHEMERAL.test(this.currentUrl)) return;
     this.lastGood.delete(id);
     this.lastGood.set(id, { url: this.currentUrl, at: Date.now() });
     while (this.lastGood.size > 60) this.lastGood.delete(this.lastGood.keys().next().value);
@@ -222,6 +267,7 @@ export class Player extends EventTarget {
   stop() {
     const hadPausedMedia = this.hasPausedMedia;
     this.token++; clearTimeout(this.timer);
+    this._abortRace();
     this._teardown(false);
     this.everPlayed = false;
     this.hadConfirmed = false;
@@ -235,6 +281,85 @@ export class Player extends EventTarget {
     if (!keepSession) {
       this.audio.pause();
       if (this.audio.getAttribute('src')) { this.audio.removeAttribute('src'); this.audio.load(); }
+    }
+  }
+
+  _raceCandidates(tok) {
+    if (this._raced || this.urls.length < 2 || typeof fetch !== 'function' || typeof AbortController === 'undefined') return;
+    const indices = [];
+    for (let i = 0; i < this.urls.length && indices.length < 5; i++) {
+      if (RACE_HOSTS.test(this.urls[i])) indices.push(i);
+    }
+    if (indices.length < 2) return;
+
+    this._abortRace();
+    this._raced = true;
+    const ctrl = new AbortController();
+    this._raceCtrl = ctrl;
+    const raceStart = Date.now();
+    const dead = new Set();
+    let switched = false;
+    let pendingWinner = -1;
+    let currentOk = false;
+    let doneCount = 0;
+
+    const switchTo = winIdx => {
+      if (switched || tok !== this.token || !this.playing || this.everPlayed) return;
+      switched = true;
+      this._abortRace();
+      this.idx = winIdx;
+      this._start(false, true);
+    };
+
+    const promoteIfReady = () => {
+      if (switched || pendingWinner < 0 || currentOk || tok !== this.token || !this.playing || this.everPlayed) return;
+      if (dead.has(this.idx) || Date.now() - raceStart >= RACE_GRACE_MS) {
+        switchTo(pendingWinner);
+      } else if (!this._raceTimer) {
+        this._raceTimer = setTimeout(() => {
+          this._raceTimer = 0;
+          if (!switched && !currentOk && pendingWinner >= 0 && tok === this.token && this.playing && !this.everPlayed) {
+            switchTo(pendingWinner);
+          }
+        }, Math.max(50, RACE_GRACE_MS - (Date.now() - raceStart)));
+      }
+    };
+
+    const hardStop = setTimeout(() => ctrl.abort(), RACE_TIMEOUT_MS);
+
+    for (const i of indices) {
+      const url = this.urls[i];
+      probeStream(url, ctrl.signal).then(res => {
+        if (ctrl.signal.aborted || tok !== this.token || !this.playing || this.everPlayed) return;
+        if (res.ok) {
+          if (i === this.idx) {
+            currentOk = true;
+            this._abortRace();
+            return;
+          }
+          // Prefer an HLS winner over an MP3 winner if both arrive quickly.
+          if (pendingWinner < 0 || (res.isHls && !IS_HLS.test(this.urls[pendingWinner]))) {
+            pendingWinner = i;
+          }
+          promoteIfReady();
+        } else if (res.dead) {
+          dead.add(i);
+          if (i === this.idx) promoteIfReady();
+        }
+      }).catch(() => {}).finally(() => {
+        doneCount++;
+        if (doneCount === indices.length) {
+          clearTimeout(hardStop);
+          if (!switched && !currentOk && pendingWinner >= 0 && tok === this.token && this.playing && !this.everPlayed) {
+            switchTo(pendingWinner);
+          } else if (!switched && !currentOk && dead.has(this.idx) && tok === this.token && this.playing && !this.everPlayed) {
+            // Skip past all confirmed-dead URLs immediately instead of waiting 10s per dead URL.
+            const nextAlive = this.urls.findIndex((_, k) => k > this.idx && !dead.has(k));
+            if (nextAlive >= 0) switchTo(nextAlive);
+            else if (dead.size === this.urls.length) this._fail('all streams unavailable');
+          }
+        }
+      });
     }
   }
 
@@ -296,6 +421,8 @@ export class Player extends EventTarget {
     } else {
       this._fail('hls unsupported');
     }
+
+    if (!nativeMpeg && !this._raced) this._raceCandidates(tok);
   }
 
   _playAudio(token) {
@@ -317,6 +444,7 @@ export class Player extends EventTarget {
 
   _fail(why) {
     if (!this.station || !this.playing) return;
+    this._abortRace();
     this.lastError = `${why} (${this.currentUrl || ''})`;
     console.warn('[player]', this.station.n, this.currentUrl, why);
     if (this.lastGood.get(this.station.id)?.url === this.currentUrl) {

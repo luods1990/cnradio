@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
 import test from 'node:test';
 import { Player } from '../public/js/player.js';
+import { md5Hex, matchYuntingStation } from '../public/js/yunting.js';
 
 class AudioFixture extends EventTarget {
   src = '';
@@ -27,11 +29,14 @@ const station = { id: 'one', n: '测试电台', u: [first, backup] };
 
 function setup(t, saved = {}) {
   const storage = new Map(Object.entries(saved));
+  const origFetch = Object.getOwnPropertyDescriptor(globalThis, 'fetch');
+  t.after(() => { if (origFetch) Object.defineProperty(globalThis, 'fetch', origFetch); });
   t.mock.timers.enable({ apis: ['setTimeout', 'Date'], now: new Date('2026-12-07T00:00:00Z') });
   t.mock.method(console, 'warn', () => {});
   Object.defineProperties(globalThis, {
     Audio: { value: AudioFixture, configurable: true },
     window: { value: {}, configurable: true },
+    fetch: { value: undefined, configurable: true },
     localStorage: { configurable: true, value: {
       getItem: key => storage.get(key) ?? null,
       setItem: (key, value) => storage.set(key, value),
@@ -145,7 +150,25 @@ test('remote play is idempotent and remote pause retains the media element sourc
   assert.equal(player.audio.src, '');
 });
 
-test('iOS Safari upgrades Qingting MP3 stations to native HLS ahead of stale MP3 cache', t => {
+test('yunting md5Hex matches Node crypto MD5 and station matcher resolves Hubei aliases', () => {
+  const sample = 'categoryId=0&provinceCode=420000&timestamp=1796798400000&key=f0fc4c668392f9f9a447e48584c214ee';
+  const expected = crypto.createHash('md5').update(sample).digest('hex').toUpperCase();
+  assert.equal(md5Hex(sample), expected);
+  assert.equal(md5Hex(''), 'D41D8CD98F00B204E9800998ECF8427E');
+
+  const ytList = [
+    { title: '武汉音乐广播' },
+    { title: '襄阳交通广播' },
+    { title: '荆州901交通广播' },
+    { title: '孝昌综合广播 FM96.4' },
+  ];
+  assert.equal(matchYuntingStation('武汉经典音乐广播', ytList)?.title, '武汉音乐广播');
+  assert.equal(matchYuntingStation('襄阳交通音乐广播', ytList)?.title, '襄阳交通广播');
+  assert.equal(matchYuntingStation('荆州广播电视台90.1汽车广播', ytList)?.title, '荆州901交通广播');
+  assert.equal(matchYuntingStation('孝昌964电台', ytList)?.title, '孝昌综合广播 FM96.4');
+});
+
+test('iOS Safari prioritizes verified HLS ahead of stale MP3 cache without broken ls.qingting.fm', t => {
   const saved = {
     'cnradio.lastGoodStream': JSON.stringify([['qt1303', { url: 'https://lhttp.qtfm.cn/live/1303/64k.mp3', at: Date.parse('2026-12-06T23:00:00Z') }]]),
   };
@@ -162,19 +185,41 @@ test('iOS Safari upgrades Qingting MP3 stations to native HLS ahead of stale MP3
     n: '湖北之声',
     u: [
       'https://lhttp.qtfm.cn/live/1303/64k.mp3',
+      'https://ytcast.radio.cn/67/radios/11040/index_11040.m3u8?type=1&key=abc&time=123',
       'https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8',
       'https://lhttp-hw.qtfm.cn/live/1303/64k.mp3',
     ],
   };
   player.play(hubei);
   assert.deepEqual(player.urls, [
-    'https://ls.qingting.fm/live/1303/64k.m3u8',
-    'https://ls.qtfm.cn/live/1303/64k.m3u8',
+    'https://ytcast.radio.cn/67/radios/11040/index_11040.m3u8?type=1&key=abc&time=123',
     'https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8',
     'https://lhttp.qtfm.cn/live/1303/64k.mp3',
     'https://lhttp-hw.qtfm.cn/live/1303/64k.mp3',
   ]);
-  assert.equal(player.currentUrl, 'https://ls.qingting.fm/live/1303/64k.m3u8');
+  assert.equal(player.urls.some(u => /ls\.(?:qingting\.fm|qtfm\.cn)/.test(u)), false);
+  player.stop();
+});
+
+test('parallel candidate race skips 0-byte Yunting HLS immediately and promotes live backup', async t => {
+  const { player } = setup(t);
+  const origFetch = Object.getOwnPropertyDescriptor(globalThis, 'fetch');
+  t.after(() => { if (origFetch) Object.defineProperty(globalThis, 'fetch', origFetch); });
+  const emptyHls = 'https://ytcast.radio.cn/63/radios/10529/index_10529.m3u8?type=1&key=a&time=1';
+  const liveHls = 'https://ytcast.radio.cn/129/radios/13624/index_13624.m3u8?type=1&key=b&time=1';
+  Object.defineProperty(globalThis, 'fetch', {
+    configurable: true,
+    value: async url => {
+      if (url === emptyHls) return new Response('', { status: 200 });
+      if (url === liveHls) return new Response('#EXTM3U\n#EXTINF:10,\nseg1.aac\n', { status: 200 });
+      return new Response('', { status: 404 });
+    },
+  });
+  player.audio.hls = 'maybe';
+  player.play({ id: 'qt-test', n: '竞速测试台', u: [emptyHls, liveHls] });
+  await new Promise(r => setImmediate(r));
+  await new Promise(r => setImmediate(r));
+  assert.equal(player.currentUrl, liveHls);
   player.stop();
 });
 

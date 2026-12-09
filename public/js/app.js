@@ -1,4 +1,5 @@
 import { Player } from './player.js';
+import { prefetchYunting, enrichStationUrls, yuntingUrlsFor } from './yunting.js';
 
 /* ---------- tiny helpers ---------- */
 const $ = s => document.querySelector(s);
@@ -515,10 +516,24 @@ function syncRowIndicators() {
   });
 }
 
+function provCodeOf(s) {
+  if (s?.p === '中央台') return NAT_CODE;
+  const byName = s?.p && S.index?.provinces?.find(p => p.name === s.p)?.code;
+  return byName || S.prov?.code || '';
+}
+
 function play(s) {
   S.current = s;
   prepareIOSPlayback();
-  player.play(s);
+  const pCode = provCodeOf(s);
+  const enriched = { ...s, u: enrichStationUrls(s, pCode) };
+  player.play(enriched);
+  if (pCode && !yuntingUrlsFor(s, pCode).length) {
+    prefetchYunting(pCode).then(() => {
+      const fresh = yuntingUrlsFor(s, pCode);
+      if (fresh.length) player.injectPriorityUrls(s.id, fresh);
+    }).catch(() => {});
+  }
   S.recent = [snap(s), ...S.recent.filter(r => r.id !== s.id)].slice(0, 30); LS.set('recent', S.recent);
   LS.set('last', snap(s));
   if (S.tab === 'recent' && !S.q && !S.quick) render(); else syncRowIndicators();
@@ -799,6 +814,7 @@ async function setProv(code, silent) {
   openProv(false);
   if (S.tab !== 'all') setTab('all');
   else { await render(); renderCities(); }
+  prefetchYunting(code);
   refreshNowPlaying();
   if (!silent) window.scrollTo({ top: 0 });
 }
