@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 3,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/3",
+   "id": "qt20500204",
+   "name": "云梦综合广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qingting.fm/live/20500204/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-09T13:48:53.749Z"
+  },
+  {
    "issueNumber": 2,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/2",
    "id": "qt1307",
