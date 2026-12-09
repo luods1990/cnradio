@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 5,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/5",
+   "id": "qt4847",
+   "name": "投资传媒（股市广播）",
+   "province": "广东",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp-hw.qtfm.cn/live/4847/64k.mp3",
+   "error": "startup timeout (https://lhttp.qtfm.cn/live/4847/64k.mp3)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-09T13:50:57.966Z"
+  },
+  {
    "issueNumber": 4,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/4",
    "id": "qt20500227",
