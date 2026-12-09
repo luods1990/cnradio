@@ -34,6 +34,7 @@ const qtIdOf = s => (s?.id && /^qt(\d+)$/.test(s.id)) ? s.id.slice(2) : null;
 
 const NAT_CODE = 'national';
 const GITHUB_REPO = 'luods1990/cnradio';
+const FEEDBACK_API = 'https://cnradio-feedback.cnradio-luods.workers.dev/api/feedback';
 const REMOTE_DATA_BASE = 'https://luods1990.github.io/cnradio/';
 const IS_APK = location.hostname === 'appassets.androidplatform.net';
 const IS_IOS_WEB = !IS_APK && (/iPad|iPhone|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
@@ -595,8 +596,10 @@ function openFeedback(show = true) {
   $('#fbReasons').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.r === fbReason));
   $('#fbNote').value = '';
 }
+let fbSubmitting = false;
 async function submitFeedback() {
-  const s = S.current; if (!s) return;
+  const s = S.current; if (!s || fbSubmitting) return;
+  const btn = $('#fbSubmit');
   const payload = {
     id: s.id,
     name: s.n,
@@ -610,40 +613,36 @@ async function submitFeedback() {
   const saved = LS.get('feedback', []);
   LS.set('feedback', [payload, ...saved].slice(0, 50));
 
-  if (!IS_APK) {
-    try {
-      const r = await fetch('/api/feedback', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
-      if (r.ok) {
-        const j = await r.json();
-        if (j?.ok) {
+  fbSubmitting = true;
+  if (btn) { btn.disabled = true; btn.textContent = '提交中…'; }
+  const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  const endpoints = isLocal ? ['/api/feedback', FEEDBACK_API] : [FEEDBACK_API];
+
+  try {
+    for (const ep of endpoints) {
+      try {
+        const r = await fetch(ep, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const j = await r.json().catch(() => null);
+        if (r.ok && j?.ok) {
           openFeedback(false);
-          toast('已同步写入本地代码仓库 data/feedback.json');
+          toast(ep === '/api/feedback' ? '反馈已提交并写入本地仓库档案' : '反馈已提交，已自动同步到电台仓库');
           return;
         }
-      }
-    } catch {}
+        if (r.status === 429) {
+          toast(j?.error || '提交过于频繁，请稍后再试');
+          return;
+        }
+      } catch {}
+    }
+    toast('网络异常，反馈已暂存本机，请稍后重试');
+  } finally {
+    fbSubmitting = false;
+    if (btn) { btn.disabled = false; btn.textContent = '提交反馈'; }
   }
-
-  const title = `[反馈] ${payload.province ? payload.province + ' · ' : ''}${payload.name}（${payload.reason}）`;
-  const body = [
-    `**电台名称**：${payload.name} (\`${payload.id}\`)`,
-    `**所属地区**：${payload.province || '-'}`,
-    `**问题类型**：${payload.reason}`,
-    payload.note ? `**补充说明**：${payload.note}` : '',
-    '',
-    '<!-- 自动同步数据块，请勿修改下方 JSON -->',
-    '```json',
-    JSON.stringify(payload, null, 2),
-    '```',
-  ].filter(Boolean).join('\n');
-  const issueUrl = `https://github.com/${GITHUB_REPO}/issues/new?labels=station-feedback&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
-  window.open(issueUrl, '_blank', 'noopener');
-  openFeedback(false);
-  toast('已打开代码仓库反馈单，点击提交即可自动入库');
 }
 
 function prepareIOSPlayback() {

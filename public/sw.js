@@ -1,6 +1,6 @@
 // Network-first, with CNRadio's own offline fallback on the shared Pages origin.
 const CACHE_PREFIX = 'cnradio-';
-const V = CACHE_PREFIX + 'v14';
+const V = CACHE_PREFIX + 'v15';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/player.js', 'js/yunting.js', 'js/mpeg-stream.js', 'js/hls.light.min.js', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-512.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => {
