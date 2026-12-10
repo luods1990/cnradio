@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 17,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/17",
+   "id": "qt1301",
+   "name": "黄冈新闻综合广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp-hw.qtfm.cn/live/1301/64k.mp3",
+   "error": "The operation is not supported. (https://ytcastmp3.radio.cn/88/stream_11948.mp3?type=1&key=514ebbadab8be0c5973eeae0cf7229b0&time=6b1a8704)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-10T11:16:59.338Z"
+  },
+  {
    "issueNumber": 15,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/15",
    "id": "qt20211562",
