@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 11,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/11",
+   "id": "qt3964",
+   "name": "黄石交通广播",
+   "province": "湖北",
+   "reason": "卡顿断流",
+   "note": "",
+   "url": "https://lhttp.qtfm.cn/live/3964/64k.mp3",
+   "error": "The operation was aborted. (https://lhttp-hw.qtfm.cn/live/3964/64k.mp3)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-10T11:11:55.664Z"
+  },
+  {
    "issueNumber": 10,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/10",
    "id": "qt1296",
