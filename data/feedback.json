@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 14,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/14",
+   "id": "qt5022064",
+   "name": "孝感新闻综合广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qingting.fm/live/5022064/64k.mp3",
+   "error": "The operation is not supported. (https://ytcastmp3.radio.cn/88/stream_21039.mp3?type=1&key=7b3d1c12ecce666acf466434ce57dbca&time=6b1a8704)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-10T11:16:22.387Z"
+  },
+  {
    "issueNumber": 13,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/13",
    "id": "qt20567",
