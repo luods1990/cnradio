@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 12,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/12",
+   "id": "qt1295",
+   "name": "湖北经济广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qtfm.cn/live/1295/64k.mp3",
+   "error": "The operation is not supported. (https://ytcast.radio.cn/129/radios/220532/index_220532.m3u8?type=1&key=88dc9ef28c9f8ce8370059ca197a31a2&time=6b1a8704)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-10T11:15:51.652Z"
+  },
+  {
    "issueNumber": 11,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/11",
    "id": "qt3964",
