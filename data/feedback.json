@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 13,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/13",
+   "id": "qt20567",
+   "name": "宜昌音乐广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qingting.fm/live/20567/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-10T11:16:06.840Z"
+  },
+  {
    "issueNumber": 12,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/12",
    "id": "qt1295",
