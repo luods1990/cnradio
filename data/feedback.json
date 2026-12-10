@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 15,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/15",
+   "id": "qt20211562",
+   "name": "仙桃人民广播电台",
+   "province": "湖北",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://ytcast.radio.cn/84/radios/11029/index_11029.m3u8?type=1&key=0b9c2b6b2b2245d2aa798ef87d4d253f&time=6b1a8704",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-10T11:16:44.987Z"
+  },
+  {
    "issueNumber": 14,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/14",
    "id": "qt5022064",
