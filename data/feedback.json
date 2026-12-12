@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 19,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/19",
+   "id": "qt20211692",
+   "name": "重庆嘉陵之声FM88.7",
+   "province": "重庆",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp-hw.qtfm.cn/live/20211692/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-12T03:32:07.636Z"
+  },
+  {
    "issueNumber": 18,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/18",
    "id": "qt20500108",
