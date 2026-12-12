@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://lhttp-hw.qtfm.cn" crossorigin>
 <meta name="description" content="在线收听全国调频（FM）和中波（AM）广播电台">
 <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f5f6f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="全国电台">
@@ -19,59 +19,23 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="css/app.css">
 </head>
-<body>
-<header class="top">
-  <div class="top-main" id="topMain">
-    <button class="prov" id="provBtn" aria-label="选择地区">
-      <svg class="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
-      <span id="provName">选择地区</span>
-      <svg class="chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg>
-    </button>
-    <button class="icon-btn" id="searchOpen" aria-label="搜索电台">
-      <svg viewBox="0 0 24 24"><path d="M10.5 4a6.5 6.5 0 1 0 4.1 11.5l4.4 4.4 1.4-1.4-4.4-4.4A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"/></svg>
-    </button>
-  </div>
-  <div class="top-search hide" id="topSearch">
-    <div class="search">
-      <svg viewBox="0 0 24 24"><path d="M10.5 4a6.5 6.5 0 1 0 4.1 11.5l4.4 4.4 1.4-1.4-4.4-4.4A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"/></svg>
-      <input id="q" type="search" placeholder="搜索台名、频率、城市、正在播节目" autocomplete="off" enterkeyhint="search">
-    </div>
-    <button class="s-cancel" id="searchCancel">取消</button>
-  </div>
-</header>
-
-<nav class="filters">
-  <div class="seg" id="tab" role="tablist">
-    <button data-v="all" class="on">全部</button>
-    <button data-v="recent">最近收听</button>
-    <button data-v="fav">我的收藏</button>
-  </div>
-  <div class="pick-wrap" id="pickWrap">
-    <button class="pick-btn" id="pickBtn" aria-haspopup="listbox" aria-expanded="false">
-      <span id="pickLabel">精选</span>
-      <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5z"/></svg>
-    </button>
-    <div class="pick-menu hide" id="pickMenu" role="listbox">
-      <button data-k="" class="on">全部电台</button>
-      <button data-k="music">音乐节目</button>
-      <button data-k="news">新闻资讯</button>
-      <button data-k="pingshu">评书曲艺</button>
-    </div>
-  </div>
-</nav>
-
-<div class="chips" id="cities"></div>
-
-<main id="list" aria-live="polite"></main>
-
+<body class="phone">
+<header id="header"></header>
+<div id="picker" class="hide"></div>
+<main id="list" class="content" aria-live="polite"></main>
 <div class="mini hide" id="mini">
-  <button class="mini-body" id="miniOpen"><img id="miniImg" alt=""><div><b id="miniName"></b><small id="miniSub"></small></div></button>
+  <button class="mini-body" id="miniOpen"><img id="miniImg" alt=""><span id="clockBadge" hidden aria-hidden="true"></span><div><b id="miniName"></b><small id="miniSub"></small></div></button>
   <div class="mini-ctrl">
     <button class="skip" id="miniPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6V6zm10 0-8 6 8 6V6z"/></svg></button>
     <button class="pp" id="miniPP" aria-label="播放/暂停"></button>
     <button class="skip" id="miniNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6V6zM3 6l8 6-8 6V6z"/></svg></button>
   </div>
 </div>
+
+<nav id="foot" aria-label="主导航"></nav>
+<div id="fly"></div>
+<div id="alphaBubble" hidden aria-hidden="true"></div>
+<div id="undo" role="status" hidden>已清空最近收听<button data-act="undo">撤销</button></div>
 
 <section class="full hide" id="full" aria-label="电台详情">
   <div class="full-bg" aria-hidden="true"><img id="fBg" alt=""></div>
@@ -154,30 +118,6 @@
     <input class="fb-note" id="fbNote" type="text" maxlength="200" placeholder="补充说明（选填，例如实际播的是哪个台）">
     <p class="fb-hint">无需登录，点击提交即可直接自动同步到电台维护档案。</p>
     <button class="t-ok fb-sub" id="fbSubmit">提交反馈</button>
-  </div>
-</section>
-
-<section class="sheet hide" id="provSheet" aria-label="选择地区">
-  <div class="sheet-card prov-card">
-    <header><b>选择地区</b><button class="x" id="provClose" aria-label="关闭">✕</button></header>
-    <div class="prov-body">
-      <div class="prov-scroll" id="provScroll">
-        <div class="prov-top">
-          <button class="loc-pill" id="locBtn">📍 定位当前地区</button>
-          <button class="nat-card" id="natCard">
-            <span class="nat-badge">央广</span>
-            <div class="nat-info"><b>中央台</b><small id="natSub">中央广播电视总台 · 16 套频率</small></div>
-            <span class="nat-arr">›</span>
-          </button>
-          <div class="recent-provs hide" id="recentProvWrap">
-            <span class="rp-label">最近常去</span>
-            <div class="rp-list" id="recentProvs"></div>
-          </div>
-        </div>
-        <div id="provGroups"></div>
-      </div>
-      <nav class="az-bar" id="azBar" aria-label="字母索引"></nav>
-    </div>
   </div>
 </section>
 
