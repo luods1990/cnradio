@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 22,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/22",
+   "id": "qt15318405",
+   "name": "重庆南川97.0",
+   "province": "重庆",
+   "reason": "无法播放",
+   "note": "",
+   "url": "https://lhttp.qtfm.cn/live/15318405/64k.mp3",
+   "error": "The operation is not supported. (https://ytcast.radio.cn/65/radios/13467/index_13467.m3u8?type=1&key=5788841134e66f94dc3f2fd441d35a79&time=6b1cc01d)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-12T03:32:42.588Z"
+  },
+  {
    "issueNumber": 21,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/21",
    "id": "qt15318480",
