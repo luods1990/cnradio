@@ -36,6 +36,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 23,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/23",
+   "id": "qt5022063",
+   "name": "孝感交通音乐广播",
+   "province": "湖北",
+   "reason": "卡顿断流",
+   "note": "",
+   "url": "https://ytcast.radio.cn/88/radios/11028/index_11028.m3u8?type=1&key=6a1e52504c4c66067e8d3a877d1f6dc1&time=6b1dec16",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-13T00:53:08.885Z"
+  },
+  {
    "issueNumber": 22,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/22",
    "id": "qt15318405",
