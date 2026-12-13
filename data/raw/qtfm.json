@@ -1,6 +1,6 @@
 {
  "source": "rapi.qingting.fm",
- "fetchedAt": "2026-12-12T10:35:35.175Z",
+ "fetchedAt": "2026-12-13T08:42:08.147Z",
  "count": 1078,
  "channels": [
   {
@@ -13,7 +13,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1641437453117_JxQnTn1vv.jpeg",
-   "audience": 162980
+   "audience": 162447
   },
   {
    "id": 267,
@@ -25,7 +25,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1641437907698_k0NNOUP54.jpeg",
-   "audience": 102255
+   "audience": 102370
   },
   {
    "id": 269,
@@ -37,7 +37,7 @@
     "曲艺台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1641437758835_67As1roa7.jpeg",
-   "audience": 111511
+   "audience": 111427
   },
   {
    "id": 270,
@@ -49,7 +49,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0202/20150202170847551.jpg",
-   "audience": 1604916
+   "audience": 1606081
   },
   {
    "id": 273,
@@ -61,7 +61,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0909/20140909125130474.jpg",
-   "audience": 636818
+   "audience": 636067
   },
   {
    "id": 274,
@@ -73,7 +73,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0909/20140909123511693.jpg",
-   "audience": 429895
+   "audience": 428782
   },
   {
    "id": 275,
@@ -85,7 +85,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1606449636209_K8-0Zavn2.png",
-   "audience": 102492
+   "audience": 102645
   },
   {
    "id": 276,
@@ -97,7 +97,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1641438475219_mv9SoJP78.jpeg",
-   "audience": 970975
+   "audience": 970941
   },
   {
    "id": 332,
@@ -109,7 +109,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0424/20170424025444.jpeg",
-   "audience": 165925
+   "audience": 166563
   },
   {
    "id": 333,
@@ -121,7 +121,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631520087008_cMpTFBNNx.jpeg",
-   "audience": 803678
+   "audience": 804556
   },
   {
    "id": 336,
@@ -133,7 +133,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0227/20190227023249.png",
-   "audience": 1343811
+   "audience": 1343859
   },
   {
    "id": 339,
@@ -145,7 +145,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0514/2015051417385422.jpg",
-   "audience": 2260020
+   "audience": 2261821
   },
   {
    "id": 345,
@@ -157,7 +157,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0313/20150313190104234.jpg",
-   "audience": 97478
+   "audience": 97533
   },
   {
    "id": 468,
@@ -169,7 +169,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0519/20210519030711.jpeg",
-   "audience": 274731
+   "audience": 274835
   },
   {
    "id": 469,
@@ -181,7 +181,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0402/20200402042931.png",
-   "audience": 1091021
+   "audience": 1089618
   },
   {
    "id": 470,
@@ -193,7 +193,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0729/20220729092142.jpeg",
-   "audience": 93617
+   "audience": 93437
   },
   {
    "id": 471,
@@ -205,7 +205,7 @@
     "体育台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1567411393720_vdCUW70Lt.jpeg",
-   "audience": 224786
+   "audience": 226197
   },
   {
    "id": 647,
@@ -217,7 +217,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1130/20221130104320.jpeg",
-   "audience": 77709
+   "audience": 78041
   },
   {
    "id": 837,
@@ -229,7 +229,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0306/20190306114349.png",
-   "audience": 31659
+   "audience": 31908
   },
   {
    "id": 838,
@@ -241,7 +241,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0103/20180103014457.jpeg",
-   "audience": 179828
+   "audience": 180139
   },
   {
    "id": 839,
@@ -253,7 +253,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1210/20151210172937967.jpg",
-   "audience": 446755
+   "audience": 446957
   },
   {
    "id": 1084,
@@ -265,7 +265,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0905/20240905042419.jpeg",
-   "audience": 27879
+   "audience": 27891
   },
   {
    "id": 1085,
@@ -277,7 +277,7 @@
     "体育台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1572602808032_aLDLW2SXN.jpeg",
-   "audience": 475690
+   "audience": 471433
   },
   {
    "id": 1086,
@@ -289,7 +289,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1211/20241211043454.png",
-   "audience": 51347
+   "audience": 51235
   },
   {
    "id": 1089,
@@ -301,7 +301,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1216/20241216100713.jpeg",
-   "audience": 41925
+   "audience": 41891
   },
   {
    "id": 1099,
@@ -313,7 +313,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0516/20240516065010.png",
-   "audience": 334096
+   "audience": 332541
   },
   {
    "id": 1101,
@@ -325,7 +325,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1210/20151210093625327.jpg",
-   "audience": 197005
+   "audience": 196238
   },
   {
    "id": 1102,
@@ -337,7 +337,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1001/20231001080532.jpeg",
-   "audience": 138621
+   "audience": 138183
   },
   {
    "id": 1103,
@@ -349,7 +349,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405084504.jpeg",
-   "audience": 70922
+   "audience": 71343
   },
   {
    "id": 1110,
@@ -361,7 +361,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0304/20210304115049.jpeg",
-   "audience": 31716
+   "audience": 31562
   },
   {
    "id": 1111,
@@ -373,7 +373,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0301/20180301060158.png",
-   "audience": 46457
+   "audience": 46708
   },
   {
    "id": 1115,
@@ -385,7 +385,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0124/20190124025029.jpeg",
-   "audience": 2399
+   "audience": 2455
   },
   {
    "id": 1121,
@@ -397,7 +397,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1121.jpg",
-   "audience": 77883
+   "audience": 77818
   },
   {
    "id": 1122,
@@ -409,7 +409,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0416/20180416092749.jpeg",
-   "audience": 6120
+   "audience": 6109
   },
   {
    "id": 1133,
@@ -421,7 +421,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0829/20140829044142919.png",
-   "audience": 623003
+   "audience": 622941
   },
   {
    "id": 1135,
@@ -433,7 +433,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0511/20160511132905582.png",
-   "audience": 224635
+   "audience": 225369
   },
   {
    "id": 1136,
@@ -445,7 +445,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0827/20190827023015.jpeg",
-   "audience": 43940
+   "audience": 43939
   },
   {
    "id": 1138,
@@ -457,7 +457,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0609/20170609033140.png",
-   "audience": 54109
+   "audience": 54343
   },
   {
    "id": 1140,
@@ -469,7 +469,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0422/20260422021039.jpeg",
-   "audience": 65186
+   "audience": 65268
   },
   {
    "id": 1142,
@@ -481,7 +481,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0919/20160919041852.jpeg",
-   "audience": 13653
+   "audience": 13658
   },
   {
    "id": 1143,
@@ -493,7 +493,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2014/1231/20141231090833885.jpg",
-   "audience": 24961
+   "audience": 25011
   },
   {
    "id": 1144,
@@ -505,7 +505,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0406/20210406123718.jpeg",
-   "audience": 6907
+   "audience": 6942
   },
   {
    "id": 1145,
@@ -517,7 +517,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0815/20160815092443.png",
-   "audience": 10834
+   "audience": 10716
   },
   {
    "id": 1146,
@@ -529,7 +529,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1146.jpg",
-   "audience": 19598
+   "audience": 19579
   },
   {
    "id": 1149,
@@ -541,7 +541,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1755502328935_Ny9SBPCf8.jpeg",
-   "audience": 27831
+   "audience": 27880
   },
   {
    "id": 1152,
@@ -553,7 +553,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0422/20260422021123.jpeg",
-   "audience": 52803
+   "audience": 53027
   },
   {
    "id": 1153,
@@ -565,7 +565,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0217/20160217104038691.png",
-   "audience": 5100
+   "audience": 5097
   },
   {
    "id": 1154,
@@ -577,7 +577,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1610074180745_jNazsOAR9.jpeg",
-   "audience": 66507
+   "audience": 66444
   },
   {
    "id": 1155,
@@ -589,7 +589,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1755502130376_0E-E9kcn1.jpeg",
-   "audience": 18114
+   "audience": 18189
   },
   {
    "id": 1156,
@@ -601,7 +601,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1755502236317_FelPaWiEW.jpeg",
-   "audience": 33205
+   "audience": 33045
   },
   {
    "id": 1157,
@@ -613,7 +613,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1755502167156_iZbQW2dYk.jpeg",
-   "audience": 9549
+   "audience": 9600
   },
   {
    "id": 1158,
@@ -625,7 +625,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0324/20180324042947.jpeg",
-   "audience": 3373
+   "audience": 3368
   },
   {
    "id": 1160,
@@ -637,7 +637,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0905/20230905081127.jpeg",
-   "audience": 27250
+   "audience": 27371
   },
   {
    "id": 1161,
@@ -649,7 +649,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0411/20200411114604.png",
-   "audience": 6072
+   "audience": 5969
   },
   {
    "id": 1163,
@@ -661,7 +661,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405112241.jpeg",
-   "audience": 279437
+   "audience": 278300
   },
   {
    "id": 1185,
@@ -673,7 +673,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0806/20240806043234.jpeg",
-   "audience": 12845
+   "audience": 12876
   },
   {
    "id": 1186,
@@ -685,7 +685,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0214/20180214113747.jpeg",
-   "audience": 20236
+   "audience": 20331
   },
   {
    "id": 1188,
@@ -697,7 +697,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0324/20200324033903.jpeg",
-   "audience": 9430
+   "audience": 9311
   },
   {
    "id": 1189,
@@ -709,7 +709,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0615/20150615164801261.jpg",
-   "audience": 7441
+   "audience": 7473
   },
   {
    "id": 1190,
@@ -721,7 +721,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0722/20220722093154.jpeg",
-   "audience": 16172
+   "audience": 16188
   },
   {
    "id": 1191,
@@ -733,7 +733,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0722/20220722092852.jpeg",
-   "audience": 54885
+   "audience": 54947
   },
   {
    "id": 1211,
@@ -745,7 +745,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405021046.jpeg",
-   "audience": 114465
+   "audience": 114948
   },
   {
    "id": 1212,
@@ -757,7 +757,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0302/20230302125220.jpeg",
-   "audience": 23562
+   "audience": 23784
   },
   {
    "id": 1213,
@@ -769,7 +769,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1110/20171110060558.jpeg",
-   "audience": 236280
+   "audience": 236627
   },
   {
    "id": 1214,
@@ -781,7 +781,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0630/20220630054859.jpeg",
-   "audience": 24682
+   "audience": 24579
   },
   {
    "id": 1220,
@@ -793,7 +793,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405083235.png",
-   "audience": 433434
+   "audience": 433383
   },
   {
    "id": 1221,
@@ -805,7 +805,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0403/2015040314494225.jpg",
-   "audience": 46281
+   "audience": 46158
   },
   {
    "id": 1222,
@@ -817,7 +817,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0322/20160322180737316.png",
-   "audience": 7238
+   "audience": 7175
   },
   {
    "id": 1223,
@@ -829,7 +829,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0905/20220905030909.jpeg",
-   "audience": 192991
+   "audience": 191104
   },
   {
    "id": 1225,
@@ -841,7 +841,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1114/20191114040729.jpeg",
-   "audience": 28507
+   "audience": 28523
   },
   {
    "id": 1226,
@@ -853,7 +853,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0217/20220217121421.jpeg",
-   "audience": 39865
+   "audience": 40031
   },
   {
    "id": 1227,
@@ -865,7 +865,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0712/20120712100438693.jpg",
-   "audience": 101069
+   "audience": 101400
   },
   {
    "id": 1228,
@@ -877,7 +877,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1624939185271_YdwHoSGJ6.png",
-   "audience": 17506
+   "audience": 17443
   },
   {
    "id": 1229,
@@ -889,7 +889,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0526/20210526102723.png",
-   "audience": 6964
+   "audience": 7023
   },
   {
    "id": 1233,
@@ -901,7 +901,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1010/20201010124730.png",
-   "audience": 1791
+   "audience": 1808
   },
   {
    "id": 1254,
@@ -913,7 +913,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0919/20210919103138.jpeg",
-   "audience": 402787
+   "audience": 403115
   },
   {
    "id": 1257,
@@ -925,7 +925,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1792637780864_xCLnQ2I1b.jpeg",
-   "audience": 30154
+   "audience": 29962
   },
   {
    "id": 1259,
@@ -937,7 +937,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0209/20150209212831195.jpg",
-   "audience": 2359818
+   "audience": 2363379
   },
   {
    "id": 1260,
@@ -949,7 +949,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1564454286057_EAoJdKLRT.jpeg",
-   "audience": 649705
+   "audience": 648970
   },
   {
    "id": 1262,
@@ -961,7 +961,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0311/20250311045956.png",
-   "audience": 951287
+   "audience": 951561
   },
   {
    "id": 1263,
@@ -973,7 +973,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0929/20200929113150.jpeg",
-   "audience": 135875
+   "audience": 136153
   },
   {
    "id": 1270,
@@ -985,7 +985,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1572602894027_Jv8W5VjLR.jpeg",
-   "audience": 1084055
+   "audience": 1083975
   },
   {
    "id": 1271,
@@ -997,7 +997,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0330/20140330113445384.jpg",
-   "audience": 169213
+   "audience": 168341
   },
   {
    "id": 1272,
@@ -1009,7 +1009,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1207/20151207195702947.jpg",
-   "audience": 198057
+   "audience": 197279
   },
   {
    "id": 1273,
@@ -1021,7 +1021,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0201/20180201045806.jpeg",
-   "audience": 31678
+   "audience": 31559
   },
   {
    "id": 1274,
@@ -1033,7 +1033,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0815/20220815031908.png",
-   "audience": 16723
+   "audience": 16559
   },
   {
    "id": 1275,
@@ -1045,7 +1045,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1229/20221229110525.jpeg",
-   "audience": 13700
+   "audience": 13636
   },
   {
    "id": 1277,
@@ -1057,7 +1057,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0417/20200417071307.png",
-   "audience": 105614
+   "audience": 106002
   },
   {
    "id": 1278,
@@ -1069,7 +1069,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0811/20170811095134.jpeg",
-   "audience": 342410
+   "audience": 342890
   },
   {
    "id": 1282,
@@ -1081,7 +1081,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0902/20110902063048724.jpg",
-   "audience": 77147
+   "audience": 77465
   },
   {
    "id": 1283,
@@ -1093,7 +1093,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1283.jpg",
-   "audience": 83764
+   "audience": 83462
   },
   {
    "id": 1284,
@@ -1105,7 +1105,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0807/20190807055844.png",
-   "audience": 7366
+   "audience": 7428
   },
   {
    "id": 1286,
@@ -1117,7 +1117,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0323/20150323103813782.jpg",
-   "audience": 895552
+   "audience": 894051
   },
   {
    "id": 1291,
@@ -1129,7 +1129,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1291.jpg",
-   "audience": 166977
+   "audience": 166895
   },
   {
    "id": 1295,
@@ -1141,7 +1141,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0112/20150112153655847.png",
-   "audience": 10220
+   "audience": 10334
   },
   {
    "id": 1296,
@@ -1153,7 +1153,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0316/20180316022139.jpeg",
-   "audience": 58589
+   "audience": 58514
   },
   {
    "id": 1297,
@@ -1165,7 +1165,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0501/20170501063612.jpeg",
-   "audience": 146821
+   "audience": 146968
   },
   {
    "id": 1301,
@@ -1177,7 +1177,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1208/20151208122815541.jpg",
-   "audience": 4705
+   "audience": 4799
   },
   {
    "id": 1303,
@@ -1189,7 +1189,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631607042423_APvC7PZWG.jpeg",
-   "audience": 548406
+   "audience": 548726
   },
   {
    "id": 1307,
@@ -1201,7 +1201,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1008/20181008085254.png",
-   "audience": 51373
+   "audience": 51203
   },
   {
    "id": 1308,
@@ -1213,7 +1213,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1617351277703_d5H0ioSOL.jpeg",
-   "audience": 119197
+   "audience": 118892
   },
   {
    "id": 1312,
@@ -1225,7 +1225,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1312.jpg",
-   "audience": 13039
+   "audience": 13162
   },
   {
    "id": 1498,
@@ -1237,7 +1237,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0328/20250328111702.jpeg",
-   "audience": 112900
+   "audience": 112894
   },
   {
    "id": 1500,
@@ -1249,7 +1249,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1207/20221207063716.jpeg",
-   "audience": 71176
+   "audience": 71381
   },
   {
    "id": 1502,
@@ -1261,7 +1261,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0606/20240606020132.jpeg",
-   "audience": 155231
+   "audience": 154860
   },
   {
    "id": 1600,
@@ -1273,7 +1273,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0715/20160715150648227.png",
-   "audience": 318036
+   "audience": 318685
   },
   {
    "id": 1601,
@@ -1297,7 +1297,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631506829495_G_Sfqktqx.jpeg",
-   "audience": 116620
+   "audience": 117244
   },
   {
    "id": 1603,
@@ -1309,7 +1309,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0423/20260423045410.jpeg",
-   "audience": 44656
+   "audience": 44246
   },
   {
    "id": 1610,
@@ -1321,7 +1321,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1116/20151116155201700.jpg",
-   "audience": 52987
+   "audience": 53009
   },
   {
    "id": 1611,
@@ -1333,7 +1333,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1117/20151117101033240.jpg",
-   "audience": 11913
+   "audience": 11757
   },
   {
    "id": 1612,
@@ -1345,7 +1345,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0528/20150528101127365.jpg",
-   "audience": 69683
+   "audience": 69529
   },
   {
    "id": 1644,
@@ -1357,7 +1357,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0616/20140616053545367.jpg",
-   "audience": 2894717
+   "audience": 2893044
   },
   {
    "id": 1645,
@@ -1369,7 +1369,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1110/20171110050727.jpeg",
-   "audience": 34140
+   "audience": 34194
   },
   {
    "id": 1646,
@@ -1381,7 +1381,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0411/20170411011252.jpeg",
-   "audience": 1024810
+   "audience": 1025713
   },
   {
    "id": 1649,
@@ -1393,7 +1393,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1223/20151223210921313.jpg",
-   "audience": 1734773
+   "audience": 1733056
   },
   {
    "id": 1650,
@@ -1405,7 +1405,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0302/20170302085703.jpeg",
-   "audience": 25363
+   "audience": 25380
   },
   {
    "id": 1651,
@@ -1417,7 +1417,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0703/20120703040517929.jpg",
-   "audience": 53474
+   "audience": 53742
   },
   {
    "id": 1652,
@@ -1429,7 +1429,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0408/20200408050918.jpeg",
-   "audience": 140800
+   "audience": 140781
   },
   {
    "id": 1654,
@@ -1441,7 +1441,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1009/20181009063315.jpeg",
-   "audience": 22460
+   "audience": 22429
   },
   {
    "id": 1655,
@@ -1453,7 +1453,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0225/20250225102521.jpeg",
-   "audience": 30774
+   "audience": 30573
   },
   {
    "id": 1657,
@@ -1465,7 +1465,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0114/20190114100035.jpeg",
-   "audience": 18678
+   "audience": 18690
   },
   {
    "id": 1659,
@@ -1477,7 +1477,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0922/20170922044515.jpeg",
-   "audience": 28231
+   "audience": 28515
   },
   {
    "id": 1660,
@@ -1489,7 +1489,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0518/20180518082634.jpeg",
-   "audience": 10255
+   "audience": 10414
   },
   {
    "id": 1665,
@@ -1501,7 +1501,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1616046817671_NvOcEhIBs.jpeg",
-   "audience": 63485
+   "audience": 63284
   },
   {
    "id": 1667,
@@ -1513,7 +1513,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0331/20200331035111.jpeg",
-   "audience": 956419
+   "audience": 957184
   },
   {
    "id": 1668,
@@ -1525,7 +1525,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0816/20120816114101877.jpg",
-   "audience": 502779
+   "audience": 503917
   },
   {
    "id": 1669,
@@ -1537,7 +1537,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1669.jpg",
-   "audience": 293808
+   "audience": 294260
   },
   {
    "id": 1670,
@@ -1549,7 +1549,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0829/20180829032931.png",
-   "audience": 44893
+   "audience": 45361
   },
   {
    "id": 1671,
@@ -1561,7 +1561,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0806/20200806032624.jpeg",
-   "audience": 52033
+   "audience": 52271
   },
   {
    "id": 1672,
@@ -1573,7 +1573,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0816/20120816032527380.jpg",
-   "audience": 202182
+   "audience": 201796
   },
   {
    "id": 1673,
@@ -1585,7 +1585,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0112/20210112095009.jpeg",
-   "audience": 320430
+   "audience": 320632
   },
   {
    "id": 1674,
@@ -1597,7 +1597,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0721/20200721085832.png",
-   "audience": 27623
+   "audience": 27699
   },
   {
    "id": 1676,
@@ -1609,7 +1609,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0125/20210125040657.jpeg",
-   "audience": 285013
+   "audience": 286281
   },
   {
    "id": 1677,
@@ -1621,7 +1621,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0330/20210330084513.jpeg",
-   "audience": 17786
+   "audience": 17683
   },
   {
    "id": 1678,
@@ -1633,7 +1633,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0417/20200417022435.png",
-   "audience": 35613
+   "audience": 35651
   },
   {
    "id": 1679,
@@ -1645,7 +1645,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0122/20160122120805394.jpg",
-   "audience": 37774
+   "audience": 37804
   },
   {
    "id": 1680,
@@ -1657,7 +1657,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0517/20210517055236.jpeg",
-   "audience": 28322
+   "audience": 28668
   },
   {
    "id": 1682,
@@ -1669,7 +1669,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0527/20220527030514.jpeg",
-   "audience": 18400
+   "audience": 18377
   },
   {
    "id": 1683,
@@ -1681,7 +1681,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1575860171495_jUB_-mOhG.jpeg",
-   "audience": 10944
+   "audience": 10922
   },
   {
    "id": 1684,
@@ -1693,7 +1693,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0511/20200511042222.png",
-   "audience": 18565
+   "audience": 18665
   },
   {
    "id": 1686,
@@ -1705,7 +1705,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0619/20150619095510432.jpg",
-   "audience": 15827
+   "audience": 15726
   },
   {
    "id": 1687,
@@ -1717,7 +1717,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0330/20150330162635349.jpg",
-   "audience": 7868
+   "audience": 7753
   },
   {
    "id": 1688,
@@ -1729,7 +1729,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0810/20150810185329986.jpg",
-   "audience": 9088
+   "audience": 9001
   },
   {
    "id": 1689,
@@ -1741,7 +1741,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1559293010068_PxLud1rdP.png",
-   "audience": 6799
+   "audience": 6700
   },
   {
    "id": 1731,
@@ -1753,7 +1753,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0521/20160521095045577.png",
-   "audience": 287190
+   "audience": 286196
   },
   {
    "id": 1732,
@@ -1765,7 +1765,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1209/20161209033121.jpeg",
-   "audience": 61163
+   "audience": 61398
   },
   {
    "id": 1733,
@@ -1777,7 +1777,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0506/20210506024016.png",
-   "audience": 27583
+   "audience": 27854
   },
   {
    "id": 1736,
@@ -1789,7 +1789,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0716/20200716110451.jpeg",
-   "audience": 41114
+   "audience": 41152
   },
   {
    "id": 1737,
@@ -1801,7 +1801,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0926/20110926092639528.jpg",
-   "audience": 83746
+   "audience": 83549
   },
   {
    "id": 1738,
@@ -1813,7 +1813,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1738.jpg",
-   "audience": 70558
+   "audience": 70330
   },
   {
    "id": 1739,
@@ -1825,7 +1825,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1207/20221207073949.png",
-   "audience": 150429
+   "audience": 150181
   },
   {
    "id": 1742,
@@ -1837,7 +1837,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0616/20210616111758.jpeg",
-   "audience": 15035
+   "audience": 14994
   },
   {
    "id": 1743,
@@ -1849,7 +1849,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0919/20170919095002.jpeg",
-   "audience": 2658
+   "audience": 2681
   },
   {
    "id": 1744,
@@ -1861,7 +1861,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0806/20200806093145.jpeg",
-   "audience": 9533
+   "audience": 9448
   },
   {
    "id": 1753,
@@ -1873,7 +1873,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1753.jpg",
-   "audience": 149563
+   "audience": 149750
   },
   {
    "id": 1754,
@@ -1885,7 +1885,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0326/20150326113522239.jpg",
-   "audience": 88086
+   "audience": 88204
   },
   {
    "id": 1756,
@@ -1897,7 +1897,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0707/20240707103601.jpeg",
-   "audience": 129662
+   "audience": 129910
   },
   {
    "id": 1757,
@@ -1909,7 +1909,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0926/20110926093729137.jpg",
-   "audience": 6414
+   "audience": 6415
   },
   {
    "id": 1758,
@@ -1921,7 +1921,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0528/20220528105727.jpeg",
-   "audience": 54516
+   "audience": 54783
   },
   {
    "id": 1759,
@@ -1933,7 +1933,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0428/20210428032428.jpeg",
-   "audience": 5930
+   "audience": 5848
   },
   {
    "id": 1760,
@@ -1945,7 +1945,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0105/20160105162323155.jpg",
-   "audience": 14062
+   "audience": 14426
   },
   {
    "id": 1762,
@@ -1957,7 +1957,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0426/20170426123414.jpeg",
-   "audience": 23457
+   "audience": 23471
   },
   {
    "id": 1773,
@@ -1969,7 +1969,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0127/20260127052946.jpeg",
-   "audience": 10314
+   "audience": 10365
   },
   {
    "id": 1802,
@@ -1981,7 +1981,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1218/20181218111110.jpeg",
-   "audience": 87228
+   "audience": 87502
   },
   {
    "id": 1804,
@@ -1993,7 +1993,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0109/20190109101558.jpeg",
-   "audience": 38855
+   "audience": 39101
   },
   {
    "id": 1809,
@@ -2005,7 +2005,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0926/20110926094712575.jpg",
-   "audience": 79142
+   "audience": 78930
   },
   {
    "id": 1811,
@@ -2017,7 +2017,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0712/20220712044858.jpeg",
-   "audience": 18152
+   "audience": 18274
   },
   {
    "id": 1819,
@@ -2029,7 +2029,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0528/20180528120913.jpeg",
-   "audience": 77551
+   "audience": 77518
   },
   {
    "id": 1823,
@@ -2041,7 +2041,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0319/20150319122107523.jpg",
-   "audience": 52237
+   "audience": 51288
   },
   {
    "id": 1831,
@@ -2053,7 +2053,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0730/20210730064142.jpeg",
-   "audience": 24573
+   "audience": 24609
   },
   {
    "id": 1840,
@@ -2065,7 +2065,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1125/20151125112804631.jpg",
-   "audience": 41564
+   "audience": 41726
   },
   {
    "id": 1861,
@@ -2077,7 +2077,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0111/20230111111839.png",
-   "audience": 60714
+   "audience": 60679
   },
   {
    "id": 1862,
@@ -2089,7 +2089,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0911/20260911055309.jpeg",
-   "audience": 3499
+   "audience": 3469
   },
   {
    "id": 1882,
@@ -2101,7 +2101,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0926/20110926100552676.jpg",
-   "audience": 19224
+   "audience": 19163
   },
   {
    "id": 1883,
@@ -2113,7 +2113,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0324/20150324134139396.jpg",
-   "audience": 72304
+   "audience": 72270
   },
   {
    "id": 1884,
@@ -2125,7 +2125,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0305/20200305053951.jpeg",
-   "audience": 97942
+   "audience": 97790
   },
   {
    "id": 1886,
@@ -2137,7 +2137,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0623/20160623160646692.png",
-   "audience": 50724
+   "audience": 50203
   },
   {
    "id": 1888,
@@ -2149,7 +2149,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0926/20110926100350125.jpg",
-   "audience": 20470
+   "audience": 20571
   },
   {
    "id": 1889,
@@ -2161,7 +2161,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0415/20250415093518.jpeg",
-   "audience": 167863
+   "audience": 168122
   },
   {
    "id": 1890,
@@ -2173,7 +2173,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0318/20260318050548.jpeg",
-   "audience": 61498
+   "audience": 62531
   },
   {
    "id": 1891,
@@ -2185,7 +2185,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0514/20210514110750.jpeg",
-   "audience": 5575
+   "audience": 5563
   },
   {
    "id": 1892,
@@ -2197,7 +2197,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0112/20150112174857747.jpg",
-   "audience": 31749
+   "audience": 31717
   },
   {
    "id": 1893,
@@ -2209,7 +2209,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0711/20190711040510.png",
-   "audience": 2565
+   "audience": 2545
   },
   {
    "id": 1895,
@@ -2221,7 +2221,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1630045878967_TSWL79UZa.png",
-   "audience": 3704
+   "audience": 3823
   },
   {
    "id": 1896,
@@ -2233,7 +2233,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1120/20241120084356.png",
-   "audience": 61838
+   "audience": 61803
   },
   {
    "id": 1897,
@@ -2245,7 +2245,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1120/20241120085105.jpeg",
-   "audience": 8111
+   "audience": 8075
   },
   {
    "id": 1898,
@@ -2257,7 +2257,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1120/20241120084436.png",
-   "audience": 6824
+   "audience": 6892
   },
   {
    "id": 1899,
@@ -2269,7 +2269,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1120/20241120084033.jpeg",
-   "audience": 42048
+   "audience": 42599
   },
   {
    "id": 1902,
@@ -2281,7 +2281,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0217/20200217122305.png",
-   "audience": 154566
+   "audience": 154506
   },
   {
    "id": 1903,
@@ -2293,7 +2293,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0926/20110926113202671.jpg",
-   "audience": 5526
+   "audience": 5414
   },
   {
    "id": 1908,
@@ -2305,7 +2305,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1908.jpg",
-   "audience": 22583
+   "audience": 22705
   },
   {
    "id": 1909,
@@ -2317,7 +2317,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1655973859679_JuEdN2LUM.png",
-   "audience": 61504
+   "audience": 61654
   },
   {
    "id": 1910,
@@ -2329,7 +2329,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1910.jpg",
-   "audience": 364871
+   "audience": 365133
   },
   {
    "id": 1918,
@@ -2341,7 +2341,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1225/20181225105550.jpeg",
-   "audience": 42142
+   "audience": 42032
   },
   {
    "id": 1919,
@@ -2353,7 +2353,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0311/20150311154831773.jpg",
-   "audience": 24729
+   "audience": 24605
   },
   {
    "id": 1920,
@@ -2365,7 +2365,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0211/20180211050246.png",
-   "audience": 11080
+   "audience": 11046
   },
   {
    "id": 1923,
@@ -2377,7 +2377,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1122/20211122085801.jpeg",
-   "audience": 117257
+   "audience": 117330
   },
   {
    "id": 1926,
@@ -2389,7 +2389,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0404/20200404114731.jpeg",
-   "audience": 108832
+   "audience": 109303
   },
   {
    "id": 1927,
@@ -2401,7 +2401,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0408/20180408081824.jpeg",
-   "audience": 5639
+   "audience": 5682
   },
   {
    "id": 1928,
@@ -2413,7 +2413,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0302/20150302154215601.png",
-   "audience": 99291
+   "audience": 98585
   },
   {
    "id": 1929,
@@ -2425,7 +2425,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0325/20200325122958.jpeg",
-   "audience": 16193
+   "audience": 16310
   },
   {
    "id": 1933,
@@ -2437,7 +2437,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2011/0926/20110926113757107.jpg",
-   "audience": 2979
+   "audience": 2917
   },
   {
    "id": 1934,
@@ -2449,7 +2449,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0508/20200508091546.jpeg",
-   "audience": 32055
+   "audience": 31955
   },
   {
    "id": 1936,
@@ -2461,7 +2461,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405095837.png",
-   "audience": 165005
+   "audience": 165352
   },
   {
    "id": 1937,
@@ -2473,7 +2473,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1227/20161227094524.jpeg",
-   "audience": 27433
+   "audience": 27547
   },
   {
    "id": 1938,
@@ -2485,7 +2485,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1938.jpg",
-   "audience": 3407
+   "audience": 3324
   },
   {
    "id": 1940,
@@ -2497,7 +2497,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/1940.jpg",
-   "audience": 5139
+   "audience": 5155
   },
   {
    "id": 1947,
@@ -2509,7 +2509,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0209/20150209212414954.jpg",
-   "audience": 99084
+   "audience": 99355
   },
   {
    "id": 1948,
@@ -2521,7 +2521,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0209/20230209013623.jpeg",
-   "audience": 51401
+   "audience": 51455
   },
   {
    "id": 1949,
@@ -2533,7 +2533,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0311/20200311053004.png",
-   "audience": 120430
+   "audience": 121384
   },
   {
    "id": 1950,
@@ -2545,7 +2545,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0108/20180108015724.png",
-   "audience": 21459
+   "audience": 21400
   },
   {
    "id": 1951,
@@ -2557,7 +2557,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0103/20230103030203.jpeg",
-   "audience": 29507
+   "audience": 29585
   },
   {
    "id": 1952,
@@ -2569,7 +2569,7 @@
     "曲艺台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0607/20220607105040.jpeg",
-   "audience": 41197
+   "audience": 41284
   },
   {
    "id": 1960,
@@ -2581,7 +2581,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0112/20220112024349.jpeg",
-   "audience": 7267
+   "audience": 7272
   },
   {
    "id": 1961,
@@ -2593,7 +2593,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0604/20250604044418.jpeg",
-   "audience": 8132
+   "audience": 8060
   },
   {
    "id": 1965,
@@ -2605,7 +2605,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1202/20231202034254.jpeg",
-   "audience": 77026
+   "audience": 77126
   },
   {
    "id": 1966,
@@ -2617,7 +2617,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0704/2017070410523115.jpg",
-   "audience": 5421
+   "audience": 5435
   },
   {
    "id": 1968,
@@ -2629,7 +2629,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0817/20120817042544747.jpg",
-   "audience": 23293
+   "audience": 23178
   },
   {
    "id": 1969,
@@ -2641,7 +2641,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0817/20120817043121225.jpg",
-   "audience": 6101
+   "audience": 6129
   },
   {
    "id": 1970,
@@ -2653,7 +2653,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1710835317734_QroSGniJC.png",
-   "audience": 13156
+   "audience": 13087
   },
   {
    "id": 1971,
@@ -2665,7 +2665,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1710835270651_OjqXCW0Ca.png",
-   "audience": 3070
+   "audience": 3125
   },
   {
    "id": 1975,
@@ -2677,7 +2677,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0718/20220718054728.png",
-   "audience": 18816
+   "audience": 18745
   },
   {
    "id": 2123,
@@ -2689,7 +2689,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0529/20230529103404.png",
-   "audience": 10884
+   "audience": 10892
   },
   {
    "id": 2138,
@@ -2701,7 +2701,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1118/20201118103623.png",
-   "audience": 36466
+   "audience": 36755
   },
   {
    "id": 2422,
@@ -2713,7 +2713,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1626751388466_KvpcMf7ST.jpeg",
-   "audience": 10417
+   "audience": 10428
   },
   {
    "id": 2775,
@@ -2725,7 +2725,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0714/20210714033025.jpeg",
-   "audience": 6679
+   "audience": 6642
   },
   {
    "id": 2776,
@@ -2737,7 +2737,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0909/20140909051527129.jpg",
-   "audience": 15888
+   "audience": 15903
   },
   {
    "id": 2777,
@@ -2749,7 +2749,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0920/20170920101106.png",
-   "audience": 120531
+   "audience": 120643
   },
   {
    "id": 2778,
@@ -2761,7 +2761,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1129/20181129110232711.jpg",
-   "audience": 16580
+   "audience": 16646
   },
   {
    "id": 2779,
@@ -2773,7 +2773,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1228/20171228081057.jpeg",
-   "audience": 68526
+   "audience": 68454
   },
   {
    "id": 2780,
@@ -2785,7 +2785,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1656575961599_wbP13ZNMY.png",
-   "audience": 33710
+   "audience": 33595
   },
   {
    "id": 2782,
@@ -2797,7 +2797,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0427/20150427150729661.png",
-   "audience": 103736
+   "audience": 103652
   },
   {
    "id": 2789,
@@ -2809,7 +2809,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1615173075735_jYI2VngmU.jpeg",
-   "audience": 21714
+   "audience": 21631
   },
   {
    "id": 2791,
@@ -2821,7 +2821,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1008/20211008121015.jpeg",
-   "audience": 43732
+   "audience": 43849
   },
   {
    "id": 2792,
@@ -2833,7 +2833,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1008/20211008121121.jpeg",
-   "audience": 53645
+   "audience": 53631
   },
   {
    "id": 2794,
@@ -2845,7 +2845,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2011/1115/20111115042031501.jpg",
-   "audience": 10118
+   "audience": 10121
   },
   {
    "id": 2796,
@@ -2857,7 +2857,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0119/20230119022544.jpeg",
-   "audience": 13784
+   "audience": 13975
   },
   {
    "id": 2798,
@@ -2869,7 +2869,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/2798.jpg",
-   "audience": 20195
+   "audience": 20131
   },
   {
    "id": 2799,
@@ -2881,7 +2881,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/2799.jpg",
-   "audience": 17117
+   "audience": 17178
   },
   {
    "id": 2801,
@@ -2893,7 +2893,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1125/20221125113151.jpeg",
-   "audience": 31963
+   "audience": 32212
   },
   {
    "id": 2803,
@@ -2905,7 +2905,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1207/20221207091708.jpeg",
-   "audience": 460765
+   "audience": 459906
   },
   {
    "id": 2804,
@@ -2917,7 +2917,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/2804.jpg",
-   "audience": 10972
+   "audience": 11024
   },
   {
    "id": 2805,
@@ -2929,7 +2929,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0102/20180102065447.jpeg",
-   "audience": 12420
+   "audience": 12337
   },
   {
    "id": 2806,
@@ -2941,7 +2941,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631607649319_Vd7ueakoB.jpeg",
-   "audience": 312588
+   "audience": 312946
   },
   {
    "id": 2807,
@@ -2953,7 +2953,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1103/20161103123044.jpeg",
-   "audience": 44452
+   "audience": 44560
   },
   {
    "id": 2808,
@@ -2965,7 +2965,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0620/20220620102227.jpeg",
-   "audience": 180675
+   "audience": 180516
   },
   {
    "id": 2809,
@@ -2977,7 +2977,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0609/20200609015130.jpeg",
-   "audience": 4111
+   "audience": 4003
   },
   {
    "id": 2810,
@@ -2989,7 +2989,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2014/1231/20141231103753859.jpg",
-   "audience": 36866
+   "audience": 37195
   },
   {
    "id": 2811,
@@ -3001,7 +3001,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0304/20240304043350.png",
-   "audience": 20215
+   "audience": 20165
   },
   {
    "id": 2812,
@@ -3013,7 +3013,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1666692694501_iYdneUYRr.jpeg",
-   "audience": 140650
+   "audience": 140117
   },
   {
    "id": 3937,
@@ -3025,7 +3025,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0820/20190820110956.jpeg",
-   "audience": 21608
+   "audience": 21286
   },
   {
    "id": 3939,
@@ -3037,7 +3037,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405122429.jpeg",
-   "audience": 65452
+   "audience": 65964
   },
   {
    "id": 3941,
@@ -3049,7 +3049,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1126/20181126103417.jpeg",
-   "audience": 11777
+   "audience": 11904
   },
   {
    "id": 3948,
@@ -3061,7 +3061,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0223/20200223113101.png",
-   "audience": 40970
+   "audience": 40895
   },
   {
    "id": 3950,
@@ -3073,7 +3073,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0713/20210713031222.jpeg",
-   "audience": 67029
+   "audience": 67063
   },
   {
    "id": 3951,
@@ -3085,7 +3085,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1126/20201126011538.jpeg",
-   "audience": 6500
+   "audience": 6307
   },
   {
    "id": 3954,
@@ -3097,7 +3097,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0317/20150317142857824.jpg",
-   "audience": 10053
+   "audience": 10188
   },
   {
    "id": 3964,
@@ -3109,7 +3109,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2011/1202/20111202030156207.png",
-   "audience": 18362
+   "audience": 18502
   },
   {
    "id": 3967,
@@ -3121,7 +3121,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0322/20210322092941.jpeg",
-   "audience": 27910
+   "audience": 28282
   },
   {
    "id": 3971,
@@ -3133,7 +3133,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0112/20180112113313.png",
-   "audience": 8027
+   "audience": 8034
   },
   {
    "id": 3976,
@@ -3145,7 +3145,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0630/2015063010030464.jpg",
-   "audience": 16187
+   "audience": 16304
   },
   {
    "id": 3977,
@@ -3157,7 +3157,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/3977.jpg",
-   "audience": 28207
+   "audience": 28016
   },
   {
    "id": 3978,
@@ -3169,7 +3169,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0419/20170419085948.png",
-   "audience": 237370
+   "audience": 237303
   },
   {
    "id": 3982,
@@ -3181,7 +3181,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0819/20160819110908.jpeg",
-   "audience": 7339
+   "audience": 7376
   },
   {
    "id": 3984,
@@ -3193,7 +3193,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0809/20120809031540810.jpg",
-   "audience": 15474
+   "audience": 15387
   },
   {
    "id": 3985,
@@ -3205,7 +3205,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0809/20120809023827782.jpg",
-   "audience": 3865
+   "audience": 3984
   },
   {
    "id": 3992,
@@ -3217,7 +3217,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0729/20210729053950.jpeg",
-   "audience": 179601
+   "audience": 180787
   },
   {
    "id": 3993,
@@ -3229,7 +3229,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0328/20180328033351.jpeg",
-   "audience": 40171
+   "audience": 40445
   },
   {
    "id": 3994,
@@ -3241,7 +3241,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2025/1027/20251027044012.png",
-   "audience": 10124
+   "audience": 10128
   },
   {
    "id": 3995,
@@ -3253,7 +3253,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0928/20170928054640.jpeg",
-   "audience": 459688
+   "audience": 460878
   },
   {
    "id": 3997,
@@ -3265,7 +3265,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1216/20241216092705.jpeg",
-   "audience": 89273
+   "audience": 89208
   },
   {
    "id": 4005,
@@ -3277,7 +3277,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1767579862064_tW1BVo7HG.jpeg",
-   "audience": 2077
+   "audience": 2136
   },
   {
    "id": 4008,
@@ -3289,7 +3289,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1230/20211230070056.jpeg",
-   "audience": 6196
+   "audience": 6182
   },
   {
    "id": 4014,
@@ -3301,7 +3301,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0704/20160704120048197.png",
-   "audience": 21925
+   "audience": 22107
   },
   {
    "id": 4017,
@@ -3313,7 +3313,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0102/20240102111825.png",
-   "audience": 23662
+   "audience": 23862
   },
   {
    "id": 4018,
@@ -3325,7 +3325,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1020/20161020044258.png",
-   "audience": 43231
+   "audience": 42967
   },
   {
    "id": 4020,
@@ -3337,7 +3337,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405080511.jpeg",
-   "audience": 4489
+   "audience": 4421
   },
   {
    "id": 4022,
@@ -3349,7 +3349,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1207/20221207084749.png",
-   "audience": 6730
+   "audience": 6791
   },
   {
    "id": 4024,
@@ -3361,7 +3361,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0508/20180508011612.jpeg",
-   "audience": 9186
+   "audience": 9185
   },
   {
    "id": 4026,
@@ -3373,7 +3373,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0315/20240315020104.jpeg",
-   "audience": 22331
+   "audience": 22393
   },
   {
    "id": 4027,
@@ -3385,7 +3385,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2011/1205/20111205125620382.jpg",
-   "audience": 2052
+   "audience": 2141
   },
   {
    "id": 4030,
@@ -3397,7 +3397,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405120206.png",
-   "audience": 8389
+   "audience": 8473
   },
   {
    "id": 4033,
@@ -3409,7 +3409,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0827/20260827083338.png",
-   "audience": 11010
+   "audience": 11102
   },
   {
    "id": 4036,
@@ -3421,7 +3421,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0204/20150204083403759.jpg",
-   "audience": 4005
+   "audience": 4075
   },
   {
    "id": 4054,
@@ -3433,7 +3433,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631519000891__6ukgTMjU.jpeg",
-   "audience": 599547
+   "audience": 597953
   },
   {
    "id": 4237,
@@ -3445,7 +3445,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0322/20210322094257.jpeg",
-   "audience": 65397
+   "audience": 65616
   },
   {
    "id": 4518,
@@ -3457,7 +3457,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631507628107_SNMv8U_Ue.jpeg",
-   "audience": 491998
+   "audience": 491905
   },
   {
    "id": 4519,
@@ -3469,7 +3469,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0217/20260217124842.png",
-   "audience": 183627
+   "audience": 184247
   },
   {
    "id": 4521,
@@ -3481,7 +3481,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0107/20210107013644.png",
-   "audience": 367215
+   "audience": 367488
   },
   {
    "id": 4522,
@@ -3493,7 +3493,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405120311.jpeg",
-   "audience": 692144
+   "audience": 692576
   },
   {
    "id": 4524,
@@ -3505,7 +3505,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631606706374_5N7WkixsO.jpeg",
-   "audience": 16486
+   "audience": 16541
   },
   {
    "id": 4567,
@@ -3517,7 +3517,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1110/20221110023637.jpeg",
-   "audience": 4213
+   "audience": 4282
   },
   {
    "id": 4569,
@@ -3529,7 +3529,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0112/20240112052314.jpeg",
-   "audience": 6061
+   "audience": 6046
   },
   {
    "id": 4577,
@@ -3541,7 +3541,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405093021.jpeg",
-   "audience": 5204
+   "audience": 5221
   },
   {
    "id": 4581,
@@ -3553,7 +3553,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1101/20221101031936.jpeg",
-   "audience": 30216
+   "audience": 30181
   },
   {
    "id": 4586,
@@ -3565,7 +3565,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0721/20260721105013.jpeg",
-   "audience": 9697
+   "audience": 9807
   },
   {
    "id": 4587,
@@ -3577,7 +3577,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0508/20150508141128775.png",
-   "audience": 3865
+   "audience": 3866
   },
   {
    "id": 4588,
@@ -3589,7 +3589,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0507/20200507093620.jpeg",
-   "audience": 3670
+   "audience": 3617
   },
   {
    "id": 4589,
@@ -3601,7 +3601,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0508/20150508142352461.png",
-   "audience": 13931
+   "audience": 13909
   },
   {
    "id": 4594,
@@ -3613,7 +3613,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0906/20120906035229820.jpg",
-   "audience": 33665
+   "audience": 33899
   },
   {
    "id": 4595,
@@ -3625,7 +3625,7 @@
     "曲艺台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0427/20150427150246450.jpg",
-   "audience": 156100
+   "audience": 155927
   },
   {
    "id": 4596,
@@ -3637,7 +3637,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0427/20150427150434900.jpg",
-   "audience": 21445
+   "audience": 21401
   },
   {
    "id": 4601,
@@ -3649,7 +3649,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0730/20210730055726.jpeg",
-   "audience": 15122
+   "audience": 15275
   },
   {
    "id": 4605,
@@ -3661,7 +3661,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/4605.jpg",
-   "audience": 7724
+   "audience": 7848
   },
   {
    "id": 4665,
@@ -3673,7 +3673,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0101/20180101120944.jpeg",
-   "audience": 21985
+   "audience": 21819
   },
   {
    "id": 4804,
@@ -3685,7 +3685,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1016/20201016121634.png",
-   "audience": 3857839
+   "audience": 3851398
   },
   {
    "id": 4847,
@@ -3697,7 +3697,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1606978988505_KEOyj7yxs.jpeg",
-   "audience": 1120979
+   "audience": 1117801
   },
   {
    "id": 4848,
@@ -3709,7 +3709,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631608611268_yOwdpDG9p.jpeg",
-   "audience": 696449
+   "audience": 697365
   },
   {
    "id": 4850,
@@ -3721,7 +3721,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0305/20180305020802.jpeg",
-   "audience": 86769
+   "audience": 85651
   },
   {
    "id": 4854,
@@ -3733,7 +3733,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0717/20170717160155673.jpg",
-   "audience": 8091
+   "audience": 8120
   },
   {
    "id": 4864,
@@ -3745,7 +3745,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0417/20180417111459.jpeg",
-   "audience": 7667
+   "audience": 7669
   },
   {
    "id": 4865,
@@ -3757,7 +3757,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2025/1023/20251023045250.jpeg",
-   "audience": 8381
+   "audience": 8503
   },
   {
    "id": 4866,
@@ -3769,7 +3769,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0408/20200408094917.jpeg",
-   "audience": 177824
+   "audience": 177401
   },
   {
    "id": 4867,
@@ -3781,7 +3781,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0517/20170517052356.jpeg",
-   "audience": 18479
+   "audience": 18624
   },
   {
    "id": 4868,
@@ -3793,7 +3793,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1031/20181031103406.jpeg",
-   "audience": 15682
+   "audience": 15645
   },
   {
    "id": 4871,
@@ -3805,7 +3805,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0606/20180606123850.jpeg",
-   "audience": 12096
+   "audience": 12058
   },
   {
    "id": 4873,
@@ -3817,7 +3817,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631506916079_0-KbsSKet.jpeg",
-   "audience": 55029
+   "audience": 55206
   },
   {
    "id": 4875,
@@ -3829,7 +3829,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0225/20150225111148873.png",
-   "audience": 200920
+   "audience": 201955
   },
   {
    "id": 4877,
@@ -3841,7 +3841,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1744072514714_to76co5We.jpeg",
-   "audience": 23556
+   "audience": 23400
   },
   {
    "id": 4878,
@@ -3853,7 +3853,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0326/20180326122700.png",
-   "audience": 12475
+   "audience": 12462
   },
   {
    "id": 4879,
@@ -3865,7 +3865,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0415/20160415120156858.png",
-   "audience": 54975
+   "audience": 54772
   },
   {
    "id": 4885,
@@ -3877,7 +3877,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0410/20200410094502.jpeg",
-   "audience": 21361
+   "audience": 21308
   },
   {
    "id": 4886,
@@ -3889,7 +3889,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0321/20170321042352.jpeg",
-   "audience": 376161
+   "audience": 375664
   },
   {
    "id": 4891,
@@ -3901,7 +3901,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0313/20180313120303.png",
-   "audience": 37578
+   "audience": 37667
   },
   {
    "id": 4892,
@@ -3913,7 +3913,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0407/20200407041648.jpeg",
-   "audience": 76433
+   "audience": 76554
   },
   {
    "id": 4897,
@@ -3925,7 +3925,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1216/20151216141201263.jpg",
-   "audience": 35256
+   "audience": 35290
   },
   {
    "id": 4899,
@@ -3937,7 +3937,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405081248.jpeg",
-   "audience": 3023
+   "audience": 2959
   },
   {
    "id": 4900,
@@ -3949,7 +3949,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0223/20170223061817.jpeg",
-   "audience": 236782
+   "audience": 237312
   },
   {
    "id": 4901,
@@ -3961,7 +3961,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1230/20211230074250.jpeg",
-   "audience": 7134
+   "audience": 7285
   },
   {
    "id": 4904,
@@ -3973,7 +3973,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/4904.jpg",
-   "audience": 9412
+   "audience": 9347
   },
   {
    "id": 4905,
@@ -3985,7 +3985,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1214/20211214105037.png",
-   "audience": 7198
+   "audience": 7189
   },
   {
    "id": 4906,
@@ -3997,7 +3997,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0704/20250704020203.png",
-   "audience": 340053
+   "audience": 341291
   },
   {
    "id": 4911,
@@ -4009,7 +4009,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0126/20240126040225.png",
-   "audience": 23504
+   "audience": 23608
   },
   {
    "id": 4913,
@@ -4021,7 +4021,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0522/20240522100611.png",
-   "audience": 4795
+   "audience": 4679
   },
   {
    "id": 4915,
@@ -4033,7 +4033,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg",
-   "audience": 1417133
+   "audience": 1418531
   },
   {
    "id": 4916,
@@ -4045,7 +4045,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405123733.png",
-   "audience": 10891
+   "audience": 10672
   },
   {
    "id": 4917,
@@ -4057,7 +4057,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0824/20220824093601.png",
-   "audience": 4312
+   "audience": 4271
   },
   {
    "id": 4919,
@@ -4069,7 +4069,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0209/20230209105349.jpeg",
-   "audience": 171846
+   "audience": 171927
   },
   {
    "id": 4921,
@@ -4081,7 +4081,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0429/20250429053701.jpeg",
-   "audience": 33139
+   "audience": 33077
   },
   {
    "id": 4922,
@@ -4093,7 +4093,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0611/20120611051726586.jpg",
-   "audience": 89454
+   "audience": 89823
   },
   {
    "id": 4923,
@@ -4105,7 +4105,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0415/20230415115800.png",
-   "audience": 28965
+   "audience": 28816
   },
   {
    "id": 4924,
@@ -4117,7 +4117,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0329/20240329101019.jpeg",
-   "audience": 28039
+   "audience": 28188
   },
   {
    "id": 4930,
@@ -4129,7 +4129,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0602/20210602055905.jpeg",
-   "audience": 30314
+   "audience": 30346
   },
   {
    "id": 4932,
@@ -4141,7 +4141,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/4932.jpg",
-   "audience": 196307
+   "audience": 196270
   },
   {
    "id": 4936,
@@ -4153,7 +4153,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1015/20181015061008.png",
-   "audience": 82618
+   "audience": 82449
   },
   {
    "id": 4937,
@@ -4165,7 +4165,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0606/20140606062037891.jpg",
-   "audience": 37938
+   "audience": 37976
   },
   {
    "id": 4938,
@@ -4177,7 +4177,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0518/20170518065929.jpeg",
-   "audience": 908228
+   "audience": 905239
   },
   {
    "id": 4942,
@@ -4189,7 +4189,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0504/20230504054309.png",
-   "audience": 12730
+   "audience": 12847
   },
   {
    "id": 4944,
@@ -4201,7 +4201,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1225/20231225094225.jpeg",
-   "audience": 1680316
+   "audience": 1681436
   },
   {
    "id": 4945,
@@ -4213,7 +4213,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0117/20170117092340.jpeg",
-   "audience": 320912
+   "audience": 321229
   },
   {
    "id": 4952,
@@ -4225,7 +4225,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0607/20230607014518.jpeg",
-   "audience": 7016
+   "audience": 7014
   },
   {
    "id": 4953,
@@ -4237,7 +4237,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0724/20120724112902255.jpg",
-   "audience": 611881
+   "audience": 611006
   },
   {
    "id": 4955,
@@ -4249,7 +4249,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0412/20160412212622806.png",
-   "audience": 414897
+   "audience": 413761
   },
   {
    "id": 4956,
@@ -4261,7 +4261,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0726/20180726010222.png",
-   "audience": 29199
+   "audience": 29424
   },
   {
    "id": 4963,
@@ -4273,7 +4273,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1223/20151223210750357.jpg",
-   "audience": 209904
+   "audience": 209866
   },
   {
    "id": 4967,
@@ -4285,7 +4285,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0821/20120821104235396.jpg",
-   "audience": 396974
+   "audience": 395407
   },
   {
    "id": 4968,
@@ -4297,7 +4297,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0330/20140330112742795.jpg",
-   "audience": 260510
+   "audience": 260927
   },
   {
    "id": 4969,
@@ -4309,7 +4309,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1638179327711_IlklMh2sV.jpeg",
-   "audience": 33210
+   "audience": 33258
   },
   {
    "id": 4970,
@@ -4321,7 +4321,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1205/20211205040132.png",
-   "audience": 28978
+   "audience": 29233
   },
   {
    "id": 4972,
@@ -4333,7 +4333,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2012/0821/20120821035528889.jpg",
-   "audience": 72738
+   "audience": 73062
   },
   {
    "id": 4973,
@@ -4345,7 +4345,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1231/20211231014716.jpeg",
-   "audience": 659241
+   "audience": 659200
   },
   {
    "id": 4974,
@@ -4357,7 +4357,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1024/20161024070619.jpeg",
-   "audience": 122413
+   "audience": 122479
   },
   {
    "id": 4976,
@@ -4369,7 +4369,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0118/20180118040752.jpeg",
-   "audience": 30768
+   "audience": 30986
   },
   {
    "id": 4979,
@@ -4381,7 +4381,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0809/20210809021518.png",
-   "audience": 10089
+   "audience": 10118
   },
   {
    "id": 4984,
@@ -4393,7 +4393,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1208/20221208081944.jpeg",
-   "audience": 18286
+   "audience": 18354
   },
   {
    "id": 4987,
@@ -4405,7 +4405,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0814/20150814153555247.jpg",
-   "audience": 77639
+   "audience": 77932
   },
   {
    "id": 4998,
@@ -4417,7 +4417,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/4998.jpg",
-   "audience": 2912
+   "audience": 2872
   },
   {
    "id": 5000,
@@ -4429,7 +4429,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0907/20150907174509839.jpg",
-   "audience": 38571
+   "audience": 38602
   },
   {
    "id": 5004,
@@ -4441,7 +4441,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0408/20150408150002849.jpg",
-   "audience": 8407
+   "audience": 8476
   },
   {
    "id": 5005,
@@ -4453,7 +4453,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0117/20180117112523.png",
-   "audience": 5244
+   "audience": 5197
   },
   {
    "id": 5008,
@@ -4465,7 +4465,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1756690067399_lT9FZIriR.jpeg",
-   "audience": 13203
+   "audience": 13318
   },
   {
    "id": 5009,
@@ -4477,7 +4477,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405122326.jpeg",
-   "audience": 36554
+   "audience": 36874
   },
   {
    "id": 5013,
@@ -4489,7 +4489,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0103/20180103050334.jpeg",
-   "audience": 18462
+   "audience": 18508
   },
   {
    "id": 5016,
@@ -4501,7 +4501,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0810/20210810093440.jpeg",
-   "audience": 12116
+   "audience": 11966
   },
   {
    "id": 5022,
@@ -4513,7 +4513,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0828/20180828101519.jpeg",
-   "audience": 4453
+   "audience": 4488
   },
   {
    "id": 5023,
@@ -4525,7 +4525,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1020/20211020103242.jpeg",
-   "audience": 4059
+   "audience": 3999
   },
   {
    "id": 5025,
@@ -4537,7 +4537,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0809/20180809013603.jpeg",
-   "audience": 18484
+   "audience": 18392
   },
   {
    "id": 5026,
@@ -4549,7 +4549,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0922/20200922115239.png",
-   "audience": 17171
+   "audience": 17148
   },
   {
    "id": 5027,
@@ -4561,7 +4561,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0710/20180710115339.jpeg",
-   "audience": 29405
+   "audience": 29786
   },
   {
    "id": 5028,
@@ -4573,7 +4573,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0116/20150116164937118.png",
-   "audience": 6001
+   "audience": 5969
   },
   {
    "id": 5029,
@@ -4585,7 +4585,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0304/20250304102443.png",
-   "audience": 55228
+   "audience": 55132
   },
   {
    "id": 5037,
@@ -4597,7 +4597,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0911/20200911112102.jpeg",
-   "audience": 97079
+   "audience": 97184
   },
   {
    "id": 5042,
@@ -4609,7 +4609,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/5042.jpg",
-   "audience": 3269
+   "audience": 3358
   },
   {
    "id": 5043,
@@ -4621,7 +4621,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0427/20220427064638.png",
-   "audience": 3950
+   "audience": 3981
   },
   {
    "id": 5045,
@@ -4633,7 +4633,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0610/20200610042315.jpeg",
-   "audience": 6263
+   "audience": 6240
   },
   {
    "id": 5046,
@@ -4645,7 +4645,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0122/20210122033304.jpeg",
-   "audience": 2521
+   "audience": 2458
   },
   {
    "id": 5052,
@@ -4657,7 +4657,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1689237317741_ssnuc4EFB.png",
-   "audience": 18375
+   "audience": 18474
   },
   {
    "id": 5053,
@@ -4669,7 +4669,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1689237486257_cAzBAhuYR.png",
-   "audience": 7127
+   "audience": 7185
   },
   {
    "id": 5054,
@@ -4681,7 +4681,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1689237604713_KblxSErAD.png",
-   "audience": 4456
+   "audience": 4499
   },
   {
    "id": 5055,
@@ -4693,7 +4693,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631521619025_c20oEOWrc.jpeg",
-   "audience": 27887
+   "audience": 28206
   },
   {
    "id": 5056,
@@ -4705,7 +4705,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0305/20190305093341.jpeg",
-   "audience": 24486
+   "audience": 24484
   },
   {
    "id": 5057,
@@ -4717,7 +4717,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1617257566515_u992tgyrr.png",
-   "audience": 5679
+   "audience": 5644
   },
   {
    "id": 5061,
@@ -4729,7 +4729,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0722/20250722115635.png",
-   "audience": 95358
+   "audience": 95338
   },
   {
    "id": 5062,
@@ -4741,7 +4741,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/5062.jpg",
-   "audience": 3296
+   "audience": 3310
   },
   {
    "id": 5063,
@@ -4753,7 +4753,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0121/20190121110053.jpeg",
-   "audience": 2607
+   "audience": 2689
   },
   {
    "id": 5067,
@@ -4765,7 +4765,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0213/20150213155941313.png",
-   "audience": 8570
+   "audience": 8378
   },
   {
    "id": 5068,
@@ -4777,7 +4777,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0213/20150213160006689.png",
-   "audience": 1880
+   "audience": 1886
   },
   {
    "id": 5072,
@@ -4789,7 +4789,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0421/20150421191442115.jpg",
-   "audience": 202565
+   "audience": 202950
   },
   {
    "id": 5079,
@@ -4801,7 +4801,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0731/20170731164526169.png",
-   "audience": 4296
+   "audience": 4240
   },
   {
    "id": 5082,
@@ -4813,7 +4813,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0324/20150324151336749.jpg",
-   "audience": 3674
+   "audience": 3737
   },
   {
    "id": 5083,
@@ -4825,7 +4825,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0402/20180402033429.png",
-   "audience": 26539
+   "audience": 26856
   },
   {
    "id": 20003,
@@ -4837,7 +4837,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0731/20230731015613.png",
-   "audience": 84851
+   "audience": 84750
   },
   {
    "id": 20005,
@@ -4849,7 +4849,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2012/1130/20121130040049741.jpg",
-   "audience": 2789
+   "audience": 2802
   },
   {
    "id": 20006,
@@ -4861,7 +4861,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2014/1128/20141128165025728.png",
-   "audience": 121022
+   "audience": 120191
   },
   {
    "id": 20007,
@@ -4873,7 +4873,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1025/20181025115102.jpeg",
-   "audience": 343539
+   "audience": 343765
   },
   {
    "id": 20010,
@@ -4885,7 +4885,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0102/20180102115350.jpeg",
-   "audience": 17379
+   "audience": 17261
   },
   {
    "id": 20012,
@@ -4897,7 +4897,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1214/20161214124757.jpeg",
-   "audience": 68320
+   "audience": 68325
   },
   {
    "id": 20013,
@@ -4909,7 +4909,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631521144242_HWTDZPFeW.jpeg",
-   "audience": 29497
+   "audience": 29744
   },
   {
    "id": 20014,
@@ -4921,7 +4921,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631521451361_iEP4i0OjW.jpeg",
-   "audience": 18282
+   "audience": 18199
   },
   {
    "id": 20015,
@@ -4933,7 +4933,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1119/20151119171655413.jpg",
-   "audience": 42842
+   "audience": 42823
   },
   {
    "id": 20018,
@@ -4945,7 +4945,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0227/20210227050320.jpeg",
-   "audience": 123130
+   "audience": 122852
   },
   {
    "id": 20019,
@@ -4957,7 +4957,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2013/channel_logo/20019.jpg",
-   "audience": 92029
+   "audience": 91713
   },
   {
    "id": 20021,
@@ -4969,7 +4969,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0102/20250102010706.png",
-   "audience": 78582
+   "audience": 78396
   },
   {
    "id": 20024,
@@ -4981,7 +4981,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0715/20240715040320.jpeg",
-   "audience": 819078
+   "audience": 815953
   },
   {
    "id": 20025,
@@ -4993,7 +4993,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/0115/20130115025523671.jpg",
-   "audience": 482888
+   "audience": 480329
   },
   {
    "id": 20026,
@@ -5005,7 +5005,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0518/20190518042423.jpeg",
-   "audience": 11552
+   "audience": 11475
   },
   {
    "id": 20033,
@@ -5017,7 +5017,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0802/20160802094045.jpeg",
-   "audience": 29501
+   "audience": 29338
   },
   {
    "id": 20057,
@@ -5029,7 +5029,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1015/20181015104033.png",
-   "audience": 69069
+   "audience": 69169
   },
   {
    "id": 20063,
@@ -5041,7 +5041,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1106/20171106043636.jpeg",
-   "audience": 23279
+   "audience": 23189
   },
   {
    "id": 20065,
@@ -5053,7 +5053,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0413/20170413011051.jpeg",
-   "audience": 2493
+   "audience": 2457
   },
   {
    "id": 20067,
@@ -5065,7 +5065,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0310/20200310111901.jpeg",
-   "audience": 28700
+   "audience": 28640
   },
   {
    "id": 20071,
@@ -5077,7 +5077,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0712/20220712122151.jpeg",
-   "audience": 39055
+   "audience": 39009
   },
   {
    "id": 20077,
@@ -5089,7 +5089,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0513/20220513092737.jpeg",
-   "audience": 92615
+   "audience": 92546
   },
   {
    "id": 20083,
@@ -5101,7 +5101,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1694752887690_rypUKhx3C.jpeg",
-   "audience": 709790
+   "audience": 710349
   },
   {
    "id": 20087,
@@ -5113,7 +5113,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1230/20211230074612.jpeg",
-   "audience": 20186
+   "audience": 19897
   },
   {
    "id": 20091,
@@ -5125,7 +5125,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0804/20140804044043484.jpg",
-   "audience": 10123
+   "audience": 10149
   },
   {
    "id": 20093,
@@ -5137,7 +5137,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0130/20190130101740781.jpg",
-   "audience": 3716
+   "audience": 3734
   },
   {
    "id": 20133,
@@ -5149,7 +5149,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0712/20180712111206.jpeg",
-   "audience": 24078
+   "audience": 24178
   },
   {
    "id": 20142,
@@ -5161,7 +5161,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0728/20140728034448253.jpg",
-   "audience": 22205
+   "audience": 22311
   },
   {
    "id": 20144,
@@ -5173,7 +5173,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0823/20220823111830.jpeg",
-   "audience": 4375
+   "audience": 4490
   },
   {
    "id": 20148,
@@ -5185,7 +5185,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0501/20170501094224.jpeg",
-   "audience": 3271
+   "audience": 3155
   },
   {
    "id": 20150,
@@ -5197,7 +5197,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0221/20240221101456.jpeg",
-   "audience": 3050
+   "audience": 3101
   },
   {
    "id": 20154,
@@ -5209,7 +5209,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405093243.jpeg",
-   "audience": 7033
+   "audience": 6886
   },
   {
    "id": 20160,
@@ -5221,7 +5221,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0612/20200612100339.jpeg",
-   "audience": 19568
+   "audience": 19401
   },
   {
    "id": 20168,
@@ -5233,7 +5233,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0609/20260609092321.jpeg",
-   "audience": 12779
+   "audience": 12606
   },
   {
    "id": 20176,
@@ -5245,7 +5245,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0928/20220928050416.jpeg",
-   "audience": 103597
+   "audience": 104072
   },
   {
    "id": 20178,
@@ -5257,7 +5257,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0130/20190130101528481.jpg",
-   "audience": 4803
+   "audience": 4741
   },
   {
    "id": 20180,
@@ -5269,7 +5269,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1027/20171027043450.png",
-   "audience": 2167
+   "audience": 2267
   },
   {
    "id": 20182,
@@ -5281,7 +5281,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0313/20170313111107.jpeg",
-   "audience": 3084
+   "audience": 3081
   },
   {
    "id": 20192,
@@ -5293,7 +5293,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0411/20170411122342.gif",
-   "audience": 73072
+   "audience": 73255
   },
   {
    "id": 20194,
@@ -5305,7 +5305,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0519/20230519102904.png",
-   "audience": 167497
+   "audience": 167464
   },
   {
    "id": 20198,
@@ -5317,7 +5317,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0617/2015061718015278.jpg",
-   "audience": 79314
+   "audience": 79422
   },
   {
    "id": 20200,
@@ -5329,7 +5329,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1125/20151125214015766.jpg",
-   "audience": 135849
+   "audience": 135954
   },
   {
    "id": 20204,
@@ -5341,7 +5341,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0301/20160301154016348.png",
-   "audience": 11959
+   "audience": 12080
   },
   {
    "id": 20206,
@@ -5353,7 +5353,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0113/20230113093442.jpeg",
-   "audience": 4039
+   "audience": 4006
   },
   {
    "id": 20234,
@@ -5365,7 +5365,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1104/20151104112112387.jpg",
-   "audience": 69993
+   "audience": 70830
   },
   {
    "id": 20236,
@@ -5377,7 +5377,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0113/20170113053011.jpeg",
-   "audience": 213741
+   "audience": 214255
   },
   {
    "id": 20238,
@@ -5389,7 +5389,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0817/20210817030731.jpeg",
-   "audience": 36763
+   "audience": 36981
   },
   {
    "id": 20240,
@@ -5401,7 +5401,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1616046643828__L8tR-IeB.jpeg",
-   "audience": 110167
+   "audience": 109509
   },
   {
    "id": 20266,
@@ -5413,7 +5413,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0406/20200406074531.jpeg",
-   "audience": 22175
+   "audience": 22111
   },
   {
    "id": 20314,
@@ -5425,7 +5425,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0614/20180614034822.jpeg",
-   "audience": 1234
+   "audience": 1242
   },
   {
    "id": 20320,
@@ -5437,7 +5437,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1206/20161206025606.jpeg",
-   "audience": 11585
+   "audience": 11663
   },
   {
    "id": 20324,
@@ -5449,7 +5449,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0806/20250806094845.png",
-   "audience": 15670
+   "audience": 15628
   },
   {
    "id": 20326,
@@ -5461,7 +5461,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0328/20250328034052.jpeg",
-   "audience": 4188
+   "audience": 4206
   },
   {
    "id": 20330,
@@ -5473,7 +5473,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0208/20230208102820.jpeg",
-   "audience": 7127
+   "audience": 7211
   },
   {
    "id": 20332,
@@ -5485,7 +5485,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0707/20170707091632.png",
-   "audience": 6124
+   "audience": 6160
   },
   {
    "id": 20338,
@@ -5497,7 +5497,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1130/20181130051716.jpeg",
-   "audience": 11951
+   "audience": 12051
   },
   {
    "id": 20342,
@@ -5509,7 +5509,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1212/20161212033610.jpeg",
-   "audience": 11843
+   "audience": 11881
   },
   {
    "id": 20348,
@@ -5521,7 +5521,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0327/2015032716520180.jpg",
-   "audience": 3181
+   "audience": 3232
   },
   {
    "id": 20350,
@@ -5533,7 +5533,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0413/20170413110818.jpeg",
-   "audience": 10979
+   "audience": 11110
   },
   {
    "id": 20352,
@@ -5545,7 +5545,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1026/20181026124803.jpeg",
-   "audience": 14811
+   "audience": 14896
   },
   {
    "id": 20358,
@@ -5557,7 +5557,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0410/20200410112502.png",
-   "audience": 26081
+   "audience": 26341
   },
   {
    "id": 20440,
@@ -5569,7 +5569,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1019/20151019105321817.jpg",
-   "audience": 21835
+   "audience": 21907
   },
   {
    "id": 20442,
@@ -5581,7 +5581,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0725/20230725094329.jpeg",
-   "audience": 2024
+   "audience": 1995
   },
   {
    "id": 20444,
@@ -5593,7 +5593,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0725/20230725094351.jpeg",
-   "audience": 5018
+   "audience": 4989
   },
   {
    "id": 20450,
@@ -5605,7 +5605,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0102/20180102120634.jpeg",
-   "audience": 38444
+   "audience": 38222
   },
   {
    "id": 20460,
@@ -5617,7 +5617,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0427/20170427044815.jpeg",
-   "audience": 25067
+   "audience": 25166
   },
   {
    "id": 20470,
@@ -5629,7 +5629,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0404/20200404115850.jpeg",
-   "audience": 107490
+   "audience": 107676
   },
   {
    "id": 20485,
@@ -5641,7 +5641,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0125/20160125094414474.jpg",
-   "audience": 110385
+   "audience": 110619
   },
   {
    "id": 20487,
@@ -5653,7 +5653,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0128/20140128050241985.jpg",
-   "audience": 31433
+   "audience": 31351
   },
   {
    "id": 20489,
@@ -5665,7 +5665,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0329/20170329110426942.jpg",
-   "audience": 4027
+   "audience": 4014
   },
   {
    "id": 20491,
@@ -5677,7 +5677,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0810/20170810105456.jpeg",
-   "audience": 149757
+   "audience": 149346
   },
   {
    "id": 20501,
@@ -5689,7 +5689,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0404/20200404115229.jpeg",
-   "audience": 81612
+   "audience": 81851
   },
   {
    "id": 20505,
@@ -5701,7 +5701,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0407/20160407161033520.png",
-   "audience": 3202
+   "audience": 3284
   },
   {
    "id": 20507,
@@ -5713,7 +5713,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2013/0702/20130702104433318.jpg",
-   "audience": 1633
+   "audience": 1766
   },
   {
    "id": 20519,
@@ -5725,7 +5725,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0609/20170609060433.png",
-   "audience": 6552
+   "audience": 6620
   },
   {
    "id": 20525,
@@ -5737,7 +5737,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0316/20170316074250.jpeg",
-   "audience": 3202
+   "audience": 3254
   },
   {
    "id": 20529,
@@ -5749,7 +5749,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0215/20160215175914291.blob",
-   "audience": 4643
+   "audience": 4611
   },
   {
    "id": 20533,
@@ -5761,7 +5761,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0526/20170526124711.jpeg",
-   "audience": 9816
+   "audience": 9990
   },
   {
    "id": 20537,
@@ -5773,7 +5773,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0526/20170526121601.jpeg",
-   "audience": 18371
+   "audience": 18427
   },
   {
    "id": 20563,
@@ -5785,7 +5785,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0308/20180308105236.jpeg",
-   "audience": 12021
+   "audience": 12195
   },
   {
    "id": 20565,
@@ -5797,7 +5797,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0318/20180318102659.jpeg",
-   "audience": 3745
+   "audience": 3643
   },
   {
    "id": 20567,
@@ -5809,7 +5809,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0209/20180209124958.jpeg",
-   "audience": 7304
+   "audience": 7255
   },
   {
    "id": 20571,
@@ -5821,7 +5821,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0502/20180502114422.jpeg",
-   "audience": 6854
+   "audience": 6939
   },
   {
    "id": 20579,
@@ -5833,7 +5833,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0511/20230511020703.jpeg",
-   "audience": 12931
+   "audience": 12974
   },
   {
    "id": 20617,
@@ -5845,7 +5845,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0729/20220729042835.jpeg",
-   "audience": 18525
+   "audience": 18595
   },
   {
    "id": 20639,
@@ -5857,7 +5857,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0526/20160526014748502.png",
-   "audience": 302479
+   "audience": 302640
   },
   {
    "id": 20669,
@@ -5869,7 +5869,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0318/20150318175130358.jpg",
-   "audience": 16461
+   "audience": 16473
   },
   {
    "id": 20671,
@@ -5881,7 +5881,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0829/20180829040638.jpeg",
-   "audience": 4140
+   "audience": 4162
   },
   {
    "id": 20673,
@@ -5893,7 +5893,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0225/20260225101623.jpeg",
-   "audience": 2636
+   "audience": 2634
   },
   {
    "id": 20697,
@@ -5905,7 +5905,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0123/20170123055120.jpeg",
-   "audience": 14514
+   "audience": 14606
   },
   {
    "id": 20701,
@@ -5917,7 +5917,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0318/20160318170945811.jpg",
-   "audience": 15848
+   "audience": 15831
   },
   {
    "id": 20709,
@@ -5929,7 +5929,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1120/20201120042943.jpeg",
-   "audience": 10025
+   "audience": 10092
   },
   {
    "id": 20715,
@@ -5941,7 +5941,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1126/20151126161058946.jpg",
-   "audience": 14315
+   "audience": 14455
   },
   {
    "id": 20719,
@@ -5953,7 +5953,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1126/20151126092914139.jpg",
-   "audience": 21815
+   "audience": 21935
   },
   {
    "id": 20741,
@@ -5965,7 +5965,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0108/20260108081959.jpeg",
-   "audience": 12940
+   "audience": 12825
   },
   {
    "id": 20767,
@@ -5977,7 +5977,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1207/20221207084510.png",
-   "audience": 28718
+   "audience": 28854
   },
   {
    "id": 20805,
@@ -5989,7 +5989,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0802/20180802105556.jpeg",
-   "audience": 10299
+   "audience": 10303
   },
   {
    "id": 20807,
@@ -6001,7 +6001,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0403/20250403104212.png",
-   "audience": 27201
+   "audience": 27458
   },
   {
    "id": 20835,
@@ -6013,7 +6013,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0602/20200602105415.jpeg",
-   "audience": 13080
+   "audience": 12987
   },
   {
    "id": 20839,
@@ -6025,7 +6025,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0607/20230607101739.png",
-   "audience": 9877
+   "audience": 9879
   },
   {
    "id": 20847,
@@ -6037,7 +6037,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0324/20230324082154.jpeg",
-   "audience": 116530
+   "audience": 116624
   },
   {
    "id": 20849,
@@ -6049,7 +6049,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0222/20190222114250.png",
-   "audience": 40705
+   "audience": 40572
   },
   {
    "id": 20853,
@@ -6061,7 +6061,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0320/20240320042724.jpeg",
-   "audience": 5425
+   "audience": 5375
   },
   {
    "id": 20855,
@@ -6073,7 +6073,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0116/2015011617413414.jpg",
-   "audience": 32088
+   "audience": 32344
   },
   {
    "id": 20859,
@@ -6085,7 +6085,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0116/20150116173855454.jpg",
-   "audience": 15375
+   "audience": 15469
   },
   {
    "id": 20861,
@@ -6097,7 +6097,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0519/20160519115810372.png",
-   "audience": 12389
+   "audience": 12325
   },
   {
    "id": 20867,
@@ -6109,7 +6109,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0419/20170419120221.jpeg",
-   "audience": 5389
+   "audience": 5408
   },
   {
    "id": 20973,
@@ -6121,7 +6121,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0324/20150324134256614.jpg",
-   "audience": 8614
+   "audience": 8810
   },
   {
    "id": 20987,
@@ -6133,7 +6133,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0320/20230320091434.jpeg",
-   "audience": 6685
+   "audience": 6597
   },
   {
    "id": 20989,
@@ -6145,7 +6145,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0514/20150514095348499.jpg",
-   "audience": 3001
+   "audience": 2911
   },
   {
    "id": 21001,
@@ -6157,7 +6157,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0118/20220118090331.png",
-   "audience": 5903
+   "audience": 5833
   },
   {
    "id": 21025,
@@ -6169,7 +6169,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0718/20220718043924.jpeg",
-   "audience": 6055
+   "audience": 6049
   },
   {
    "id": 21027,
@@ -6181,7 +6181,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0320/20240320043934.jpeg",
-   "audience": 2720
+   "audience": 2678
   },
   {
    "id": 21043,
@@ -6193,7 +6193,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1016/20201016104442.jpeg",
-   "audience": 7044
+   "audience": 7024
   },
   {
    "id": 21181,
@@ -6205,7 +6205,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1586223548888_-TREJ7DGr.jpeg",
-   "audience": 49277
+   "audience": 49764
   },
   {
    "id": 21213,
@@ -6217,7 +6217,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0324/20260324082923.png",
-   "audience": 1486
+   "audience": 1453
   },
   {
    "id": 21231,
@@ -6229,7 +6229,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0707/20220707100958.png",
-   "audience": 8202
+   "audience": 8219
   },
   {
    "id": 21243,
@@ -6241,7 +6241,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0304/20160304212659684.png",
-   "audience": 58095
+   "audience": 58112
   },
   {
    "id": 21249,
@@ -6253,7 +6253,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0222/20160222160532121.png",
-   "audience": 15311
+   "audience": 15332
   },
   {
    "id": 21265,
@@ -6265,7 +6265,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0304/20220304093510.png",
-   "audience": 2881
+   "audience": 2878
   },
   {
    "id": 21269,
@@ -6277,7 +6277,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405120158.jpeg",
-   "audience": 3033
+   "audience": 3029
   },
   {
    "id": 21275,
@@ -6289,7 +6289,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0325/20150325173305589.jpg",
-   "audience": 40326
+   "audience": 40141
   },
   {
    "id": 21277,
@@ -6301,7 +6301,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0213/20170213091803.jpeg",
-   "audience": 32689
+   "audience": 32712
   },
   {
    "id": 21303,
@@ -6313,7 +6313,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0116/20150116153050333.jpg",
-   "audience": 13482
+   "audience": 13334
   },
   {
    "id": 21305,
@@ -6325,7 +6325,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0503/20180503040303.jpeg",
-   "audience": 2012
+   "audience": 2063
   },
   {
    "id": 21309,
@@ -6337,7 +6337,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0329/2016032916315790.png",
-   "audience": 2832
+   "audience": 2760
   },
   {
    "id": 21327,
@@ -6349,7 +6349,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0321/20220321045124.jpeg",
-   "audience": 3925
+   "audience": 3978
   },
   {
    "id": 21341,
@@ -6361,7 +6361,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1120/20171120105953269.jpg",
-   "audience": 6608
+   "audience": 6658
   },
   {
    "id": 21355,
@@ -6373,7 +6373,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0407/20200407102320.jpeg",
-   "audience": 14222
+   "audience": 14343
   },
   {
    "id": 21357,
@@ -6385,7 +6385,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0711/20220711064013.png",
-   "audience": 11318
+   "audience": 11266
   },
   {
    "id": 5021381,
@@ -6397,7 +6397,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0115/20220115043946.gif",
-   "audience": 265240
+   "audience": 264308
   },
   {
    "id": 5021395,
@@ -6409,7 +6409,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0304/20210304025600.jpeg",
-   "audience": 4526
+   "audience": 4594
   },
   {
    "id": 5021401,
@@ -6421,7 +6421,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1607572147372_Ef85HtXRR.jpeg",
-   "audience": 23443
+   "audience": 23843
   },
   {
    "id": 5021453,
@@ -6433,7 +6433,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0301/20160301150036648.png",
-   "audience": 1820
+   "audience": 1886
   },
   {
    "id": 5021461,
@@ -6445,7 +6445,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0711/20250711093915.jpeg",
-   "audience": 15906
+   "audience": 15731
   },
   {
    "id": 5021507,
@@ -6457,7 +6457,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0213/20150213151934431.png",
-   "audience": 9017
+   "audience": 8998
   },
   {
    "id": 5021523,
@@ -6469,7 +6469,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0907/20170907082917.jpeg",
-   "audience": 68612
+   "audience": 68712
   },
   {
    "id": 5021533,
@@ -6481,7 +6481,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0308/20170308043545.jpeg",
-   "audience": 48853
+   "audience": 48859
   },
   {
    "id": 5021543,
@@ -6493,7 +6493,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0324/20260324072153.png",
-   "audience": 51924
+   "audience": 51898
   },
   {
    "id": 5021545,
@@ -6505,7 +6505,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1207/20221207064610.jpeg",
-   "audience": 13220
+   "audience": 13555
   },
   {
    "id": 5021555,
@@ -6517,7 +6517,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0119/20220119111432.gif",
-   "audience": 92906
+   "audience": 93471
   },
   {
    "id": 5021557,
@@ -6529,7 +6529,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0210/20150210161151593.jpg",
-   "audience": 13486
+   "audience": 13640
   },
   {
    "id": 5021559,
@@ -6541,7 +6541,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0210/20150210161235657.jpg",
-   "audience": 13741
+   "audience": 13909
   },
   {
    "id": 5021565,
@@ -6553,7 +6553,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0210/2015021016132358.jpg",
-   "audience": 5820
+   "audience": 5701
   },
   {
    "id": 5021599,
@@ -6565,7 +6565,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0116/20230116095655.jpeg",
-   "audience": 1609
+   "audience": 1768
   },
   {
    "id": 5021637,
@@ -6577,7 +6577,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0406/20220406105245.png",
-   "audience": 2362
+   "audience": 2417
   },
   {
    "id": 5021665,
@@ -6589,7 +6589,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0328/20230328033535.jpeg",
-   "audience": 3847
+   "audience": 3837
   },
   {
    "id": 5021709,
@@ -6601,7 +6601,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0204/20150204082928368.jpg",
-   "audience": 3068
+   "audience": 3011
   },
   {
    "id": 5021731,
@@ -6613,7 +6613,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1646704521892_S6BveH3ib.jpeg",
-   "audience": 7925
+   "audience": 7976
   },
   {
    "id": 5021739,
@@ -6625,7 +6625,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0116/2015011616515998.jpg",
-   "audience": 16600
+   "audience": 16606
   },
   {
    "id": 5021761,
@@ -6637,7 +6637,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1214/20181214100233.jpeg",
-   "audience": 2375
+   "audience": 2428
   },
   {
    "id": 5021791,
@@ -6649,7 +6649,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1201/20171201035006.jpeg",
-   "audience": 12351
+   "audience": 12385
   },
   {
    "id": 5021801,
@@ -6661,7 +6661,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0701/20200701120521.jpeg",
-   "audience": 21764
+   "audience": 21869
   },
   {
    "id": 5021803,
@@ -6673,7 +6673,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0619/20150619103352832.jpg",
-   "audience": 20139
+   "audience": 20149
   },
   {
    "id": 5021849,
@@ -6685,7 +6685,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0313/20150313085840808.jpg",
-   "audience": 2016
+   "audience": 1948
   },
   {
    "id": 5021850,
@@ -6697,7 +6697,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0324/2015032412092042.jpg",
-   "audience": 18511
+   "audience": 18408
   },
   {
    "id": 5021851,
@@ -6709,7 +6709,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0903/20240903033015.png",
-   "audience": 5828
+   "audience": 5825
   },
   {
    "id": 5021857,
@@ -6721,7 +6721,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0616/20140616111926683.jpg",
-   "audience": 24740
+   "audience": 24914
   },
   {
    "id": 5021860,
@@ -6733,7 +6733,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0702/20190702100408.png",
-   "audience": 14956
+   "audience": 14764
   },
   {
    "id": 5021861,
@@ -6745,7 +6745,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0127/20220127063946.jpeg",
-   "audience": 10495
+   "audience": 10533
   },
   {
    "id": 5021862,
@@ -6757,7 +6757,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0216/20220216053035.jpeg",
-   "audience": 6932
+   "audience": 6890
   },
   {
    "id": 5021866,
@@ -6769,7 +6769,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0609/20240609122340.jpeg",
-   "audience": 3343
+   "audience": 3398
   },
   {
    "id": 5021868,
@@ -6781,7 +6781,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0831/20230831085934.jpeg",
-   "audience": 3106
+   "audience": 3031
   },
   {
    "id": 5021869,
@@ -6793,7 +6793,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0521/20180521032552.png",
-   "audience": 7364
+   "audience": 7276
   },
   {
    "id": 5021874,
@@ -6805,7 +6805,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0526/20200526032012.jpeg",
-   "audience": 16789
+   "audience": 16821
   },
   {
    "id": 5021877,
@@ -6817,7 +6817,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0402/20250402015922.png",
-   "audience": 11226
+   "audience": 11259
   },
   {
    "id": 5021901,
@@ -6829,7 +6829,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0213/201502131524050.png",
-   "audience": 3774
+   "audience": 3817
   },
   {
    "id": 5021902,
@@ -6841,7 +6841,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0228/20230228093513.jpeg",
-   "audience": 11809
+   "audience": 12176
   },
   {
    "id": 5021905,
@@ -6853,7 +6853,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0213/20150213163921469.png",
-   "audience": 1536
+   "audience": 1492
   },
   {
    "id": 5021907,
@@ -6865,7 +6865,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1790668876650_P7ORSs7tV.jpeg",
-   "audience": 12206
+   "audience": 12243
   },
   {
    "id": 5021908,
@@ -6877,7 +6877,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0123/20260123110528.jpeg",
-   "audience": 2638
+   "audience": 2625
   },
   {
    "id": 5021910,
@@ -6889,7 +6889,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0724/20140724105944738.jpg",
-   "audience": 19172
+   "audience": 19119
   },
   {
    "id": 5021912,
@@ -6901,7 +6901,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0712/20220712122112.jpeg",
-   "audience": 50572
+   "audience": 50239
   },
   {
    "id": 5021914,
@@ -6913,7 +6913,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0121/20260121091136.png",
-   "audience": 4503
+   "audience": 4442
   },
   {
    "id": 5021918,
@@ -6925,7 +6925,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0730/20140730120433890.png",
-   "audience": 3530
+   "audience": 3624
   },
   {
    "id": 5021919,
@@ -6937,7 +6937,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0721/20160721151657940.jpg",
-   "audience": 2838
+   "audience": 2897
   },
   {
    "id": 5021924,
@@ -6949,7 +6949,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1607572325534_fuN3XZZ21.jpeg",
-   "audience": 1460
+   "audience": 1451
   },
   {
    "id": 5021932,
@@ -6961,7 +6961,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0110/20220110031538.jpeg",
-   "audience": 5743
+   "audience": 5706
   },
   {
    "id": 5021933,
@@ -6973,7 +6973,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0620/20230620034323.jpeg",
-   "audience": 2926
+   "audience": 2920
   },
   {
    "id": 5021940,
@@ -6985,7 +6985,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1221/20221221041352.gif",
-   "audience": 27532
+   "audience": 27860
   },
   {
    "id": 5021942,
@@ -6997,7 +6997,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0714/20230714084034.jpeg",
-   "audience": 16803
+   "audience": 16684
   },
   {
    "id": 5021959,
@@ -7009,7 +7009,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0615/20210615093023.jpeg",
-   "audience": 2951
+   "audience": 3029
   },
   {
    "id": 5021970,
@@ -7021,7 +7021,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0511/20220511104134.png",
-   "audience": 1687
+   "audience": 1683
   },
   {
    "id": 5021975,
@@ -7033,7 +7033,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0303/20220303105426.jpeg",
-   "audience": 4724
+   "audience": 4775
   },
   {
    "id": 5021977,
@@ -7045,7 +7045,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0907/20230907081250.jpeg",
-   "audience": 7736
+   "audience": 7815
   },
   {
    "id": 5021979,
@@ -7057,7 +7057,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631607388641_kpUXTjIhF.jpeg",
-   "audience": 1993
+   "audience": 1909
   },
   {
    "id": 5021991,
@@ -7069,7 +7069,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2014/0916/20140916114510599.png",
-   "audience": 1600
+   "audience": 1672
   },
   {
    "id": 5021993,
@@ -7081,7 +7081,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0410/20180410095357.jpeg",
-   "audience": 6372
+   "audience": 6422
   },
   {
    "id": 5022004,
@@ -7093,7 +7093,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0224/2016022412102243.png",
-   "audience": 4730
+   "audience": 4743
   },
   {
    "id": 5022015,
@@ -7105,7 +7105,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0309/20170309042216.jpeg",
-   "audience": 11530
+   "audience": 11426
   },
   {
    "id": 5022018,
@@ -7117,7 +7117,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0104/20150104160017643.jpg",
-   "audience": 80356
+   "audience": 80307
   },
   {
    "id": 5022022,
@@ -7129,7 +7129,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0521/20240521111937.jpeg",
-   "audience": 1855
+   "audience": 1898
   },
   {
    "id": 5022025,
@@ -7141,7 +7141,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1767173909067_0tEDQHmmx.jpeg",
-   "audience": 3529
+   "audience": 3648
   },
   {
    "id": 5022030,
@@ -7153,7 +7153,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0928/20170928082850.png",
-   "audience": 110778
+   "audience": 110347
   },
   {
    "id": 5022031,
@@ -7165,7 +7165,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1017/20171017081632.png",
-   "audience": 8563
+   "audience": 8533
   },
   {
    "id": 5022033,
@@ -7177,7 +7177,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0428/20220428050759.jpeg",
-   "audience": 3432
+   "audience": 3377
   },
   {
    "id": 5022035,
@@ -7189,7 +7189,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0918/20200918051535.png",
-   "audience": 2585
+   "audience": 2630
   },
   {
    "id": 5022036,
@@ -7201,7 +7201,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1217/20241217033706.jpeg",
-   "audience": 7023
+   "audience": 7206
   },
   {
    "id": 5022038,
@@ -7213,7 +7213,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0726/20240726111933.png",
-   "audience": 27829
+   "audience": 27897
   },
   {
    "id": 5022040,
@@ -7225,7 +7225,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0805/20210805104727.jpeg",
-   "audience": 11572
+   "audience": 11434
   },
   {
    "id": 5022045,
@@ -7237,7 +7237,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0309/20150309162741684.jpg",
-   "audience": 7819
+   "audience": 7821
   },
   {
    "id": 5022050,
@@ -7249,7 +7249,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0504/20230504113714.jpeg",
-   "audience": 10571
+   "audience": 10410
   },
   {
    "id": 5022055,
@@ -7261,7 +7261,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1013/20221013040947.jpeg",
-   "audience": 7650
+   "audience": 7483
   },
   {
    "id": 5022061,
@@ -7273,7 +7273,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0701/20170701083425.jpeg",
-   "audience": 10388
+   "audience": 10389
   },
   {
    "id": 5022062,
@@ -7285,7 +7285,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0313/20190313010126.jpeg",
-   "audience": 137604
+   "audience": 137803
   },
   {
    "id": 5022063,
@@ -7297,7 +7297,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0330/20160330172255421.png",
-   "audience": 9270
+   "audience": 9273
   },
   {
    "id": 5022064,
@@ -7309,7 +7309,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0922/20150922153913649.jpg",
-   "audience": 6355
+   "audience": 6292
   },
   {
    "id": 5022065,
@@ -7321,7 +7321,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1785214231623_VqsNJodox.png",
-   "audience": 2520
+   "audience": 2484
   },
   {
    "id": 5022069,
@@ -7333,7 +7333,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1126/20201126063658.png",
-   "audience": 2327
+   "audience": 2253
   },
   {
    "id": 5022070,
@@ -7345,7 +7345,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0723/20200723122506.png",
-   "audience": 3013
+   "audience": 3043
   },
   {
    "id": 5022071,
@@ -7357,7 +7357,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0202/20150202233102122.jpeg",
-   "audience": 7355
+   "audience": 7284
   },
   {
    "id": 5022074,
@@ -7369,7 +7369,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0807/20170807103138.jpeg",
-   "audience": 19850
+   "audience": 19632
   },
   {
    "id": 5022076,
@@ -7381,7 +7381,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0321/20250321034134.jpeg",
-   "audience": 11930
+   "audience": 11972
   },
   {
    "id": 5022077,
@@ -7393,7 +7393,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0708/20260708113205.jpeg",
-   "audience": 3083
+   "audience": 3107
   },
   {
    "id": 5022079,
@@ -7405,7 +7405,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1645424645187_PFhb4xRgZ.png",
-   "audience": 81567
+   "audience": 81256
   },
   {
    "id": 5022089,
@@ -7417,7 +7417,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1216/20211216042230.jpeg",
-   "audience": 3968
+   "audience": 4033
   },
   {
    "id": 5022092,
@@ -7429,7 +7429,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0812/20210812091859.jpeg",
-   "audience": 5339
+   "audience": 5337
   },
   {
    "id": 5022095,
@@ -7441,7 +7441,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0119/20200119123125.jpeg",
-   "audience": 11012
+   "audience": 11095
   },
   {
    "id": 5022096,
@@ -7453,7 +7453,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0318/20150318164025982.jpg",
-   "audience": 10045
+   "audience": 10038
   },
   {
    "id": 5022097,
@@ -7465,7 +7465,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1738740297455_vTxiUq_5b.jpeg",
-   "audience": 2156
+   "audience": 2075
   },
   {
    "id": 5022100,
@@ -7478,7 +7478,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1215/20151215113728367.jpg",
-   "audience": 4671
+   "audience": 4673
   },
   {
    "id": 5022104,
@@ -7490,7 +7490,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0312/20150312125106523.jpg",
-   "audience": 18975
+   "audience": 18861
   },
   {
    "id": 5022107,
@@ -7502,7 +7502,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0411/20210411040015.jpeg",
-   "audience": 144444
+   "audience": 143076
   },
   {
    "id": 5022108,
@@ -7514,7 +7514,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0423/20200423113447.jpeg",
-   "audience": 4374
+   "audience": 4379
   },
   {
    "id": 5022110,
@@ -7526,7 +7526,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0814/20150814154132400.jpg",
-   "audience": 19039
+   "audience": 19109
   },
   {
    "id": 5022118,
@@ -7538,7 +7538,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0412/20210412083321.jpeg",
-   "audience": 17002
+   "audience": 17019
   },
   {
    "id": 5022119,
@@ -7550,7 +7550,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0929/20260929113753.jpeg",
-   "audience": 4465
+   "audience": 4542
   },
   {
    "id": 5022134,
@@ -7574,7 +7574,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2014/1218/20141218112637435.jpg",
-   "audience": 2887
+   "audience": 2905
   },
   {
    "id": 5022138,
@@ -7586,7 +7586,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0525/20160525094822506.png",
-   "audience": 15052
+   "audience": 14989
   },
   {
    "id": 5022142,
@@ -7598,7 +7598,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2014/1225/20141225043558306.jpg",
-   "audience": 12479
+   "audience": 12280
   },
   {
    "id": 5022143,
@@ -7610,7 +7610,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0719/20190719040709.jpeg",
-   "audience": 17129
+   "audience": 17279
   },
   {
    "id": 5022144,
@@ -7622,7 +7622,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0206/20260206035557.jpeg",
-   "audience": 9054
+   "audience": 8877
   },
   {
    "id": 5022186,
@@ -7634,7 +7634,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1711002633466_1QXW97mLd.png",
-   "audience": 25267
+   "audience": 25230
   },
   {
    "id": 5022198,
@@ -7646,7 +7646,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0508/20210508054125.jpeg",
-   "audience": 2277
+   "audience": 2242
   },
   {
    "id": 5022200,
@@ -7658,7 +7658,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0103/20210103074840.jpeg",
-   "audience": 2543
+   "audience": 2539
   },
   {
    "id": 5022203,
@@ -7670,7 +7670,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1777537307457_-8ge4BBCc.jpeg",
-   "audience": 6365
+   "audience": 6266
   },
   {
    "id": 5022252,
@@ -7682,7 +7682,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0119/20150119113955846.jpg",
-   "audience": 2957
+   "audience": 2896
   },
   {
    "id": 5022262,
@@ -7694,7 +7694,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0827/20200827025934.png",
-   "audience": 8371
+   "audience": 8350
   },
   {
    "id": 5022263,
@@ -7706,7 +7706,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1014/20161014111400.jpeg",
-   "audience": 23263
+   "audience": 23087
   },
   {
    "id": 5022264,
@@ -7718,7 +7718,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1013/20171013012759.jpeg",
-   "audience": 16517
+   "audience": 16499
   },
   {
    "id": 5022280,
@@ -7730,7 +7730,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0203/20150203134742359.png",
-   "audience": 2648
+   "audience": 2601
   },
   {
    "id": 5022282,
@@ -7742,7 +7742,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0210/20150210150114984.png",
-   "audience": 15479
+   "audience": 15380
   },
   {
    "id": 5022283,
@@ -7754,7 +7754,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0601/20170601022024.jpeg",
-   "audience": 12509
+   "audience": 12565
   },
   {
    "id": 5022285,
@@ -7766,7 +7766,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0306/20260306111753.jpeg",
-   "audience": 3595
+   "audience": 3601
   },
   {
    "id": 5022287,
@@ -7778,7 +7778,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1638151057254_TEEbRkn-A.png",
-   "audience": 7008
+   "audience": 6942
   },
   {
    "id": 5022308,
@@ -7790,7 +7790,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0206/20150206120225287.jpg",
-   "audience": 9807
+   "audience": 9725
   },
   {
    "id": 5022311,
@@ -7802,7 +7802,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1114/20191114043143.jpeg",
-   "audience": 1566
+   "audience": 1618
   },
   {
    "id": 5022333,
@@ -7814,7 +7814,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0103/20200103091453.jpeg",
-   "audience": 3388
+   "audience": 3450
   },
   {
    "id": 5022338,
@@ -7826,7 +7826,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1601174358400_IFKY2op0y.jpeg",
-   "audience": 22407
+   "audience": 22394
   },
   {
    "id": 5022340,
@@ -7838,7 +7838,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0111/20170111071028.jpeg",
-   "audience": 3020
+   "audience": 3150
   },
   {
    "id": 5022341,
@@ -7850,7 +7850,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0220/20160220010936305.png",
-   "audience": 53368
+   "audience": 53202
   },
   {
    "id": 5022342,
@@ -7862,7 +7862,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0306/2015030610033219.jpg",
-   "audience": 1405
+   "audience": 1338
   },
   {
    "id": 5022354,
@@ -7874,7 +7874,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0407/20230407034024.png",
-   "audience": 20158
+   "audience": 20219
   },
   {
    "id": 5022355,
@@ -7886,7 +7886,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0814/20260814101516.jpeg",
-   "audience": 4844
+   "audience": 4843
   },
   {
    "id": 5022360,
@@ -7898,7 +7898,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405045001.jpeg",
-   "audience": 132468
+   "audience": 133902
   },
   {
    "id": 5022373,
@@ -7910,7 +7910,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0701/20150701154716192.png",
-   "audience": 4179
+   "audience": 4065
   },
   {
    "id": 5022379,
@@ -7922,7 +7922,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0411/20210411040157.jpeg",
-   "audience": 12547
+   "audience": 12450
   },
   {
    "id": 5022380,
@@ -7934,7 +7934,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0415/20150415120541899.png",
-   "audience": 4230
+   "audience": 4223
   },
   {
    "id": 5022382,
@@ -7946,7 +7946,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0307/20240307084737.jpeg",
-   "audience": 17648
+   "audience": 17665
   },
   {
    "id": 5022383,
@@ -7958,7 +7958,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0902/20210902100809.png",
-   "audience": 1095
+   "audience": 1188
   },
   {
    "id": 5022385,
@@ -7970,7 +7970,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0323/20220323055655.jpeg",
-   "audience": 21877
+   "audience": 22078
   },
   {
    "id": 5022388,
@@ -7982,7 +7982,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0401/20150401235051698.jpg",
-   "audience": 4752
+   "audience": 4821
   },
   {
    "id": 5022389,
@@ -7994,7 +7994,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0401/20150401170512148.jpg",
-   "audience": 16658
+   "audience": 16627
   },
   {
    "id": 5022391,
@@ -8006,7 +8006,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1007/20201007035220.jpeg",
-   "audience": 22170
+   "audience": 22183
   },
   {
    "id": 5022392,
@@ -8018,7 +8018,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0614/20160614171920332.png",
-   "audience": 33954
+   "audience": 33705
   },
   {
    "id": 5022394,
@@ -8030,7 +8030,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0129/20220129042627.jpeg",
-   "audience": 13652
+   "audience": 13807
   },
   {
    "id": 5022396,
@@ -8042,7 +8042,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0813/20210813101026.jpeg",
-   "audience": 28486
+   "audience": 28554
   },
   {
    "id": 5022397,
@@ -8054,7 +8054,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0519/20260519083433.jpeg",
-   "audience": 29058
+   "audience": 29124
   },
   {
    "id": 5022399,
@@ -8066,7 +8066,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1793331744386_gfxAGMsVz.jpeg",
-   "audience": 18751
+   "audience": 18614
   },
   {
    "id": 5022400,
@@ -8078,7 +8078,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1793325494679_HCyfycOeO.jpeg",
-   "audience": 104271
+   "audience": 103605
   },
   {
    "id": 5022403,
@@ -8090,7 +8090,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1018/20241018105820.jpeg",
-   "audience": 4198
+   "audience": 4250
   },
   {
    "id": 5022405,
@@ -8102,7 +8102,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0712/20220712122011.jpeg",
-   "audience": 29287
+   "audience": 29053
   },
   {
    "id": 5022406,
@@ -8114,7 +8114,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0416/20150416105211738.png",
-   "audience": 4381
+   "audience": 4361
   },
   {
    "id": 5022407,
@@ -8126,7 +8126,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1221/20181221034004.png",
-   "audience": 3964
+   "audience": 3993
   },
   {
    "id": 5022409,
@@ -8138,7 +8138,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1758039910217_r7fokyUa0.jpeg",
-   "audience": 3795
+   "audience": 3735
   },
   {
    "id": 5022410,
@@ -8150,7 +8150,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1012/20231012110350.jpeg",
-   "audience": 61634
+   "audience": 61250
   },
   {
    "id": 5022417,
@@ -8162,7 +8162,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0420/20150420170602367.png",
-   "audience": 2285
+   "audience": 2324
   },
   {
    "id": 5022420,
@@ -8174,7 +8174,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0721/20150721222315578.jpg",
-   "audience": 3691
+   "audience": 3672
   },
   {
    "id": 5022421,
@@ -8186,7 +8186,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0825/20150825112748568.jpg",
-   "audience": 5451
+   "audience": 5505
   },
   {
    "id": 5022434,
@@ -8198,7 +8198,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0407/20230407033639.png",
-   "audience": 40881
+   "audience": 41018
   },
   {
    "id": 5022437,
@@ -8210,7 +8210,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0429/20150429103944863.jpg",
-   "audience": 5410
+   "audience": 5440
   },
   {
    "id": 5022438,
@@ -8222,7 +8222,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0430/20150430135043536.jpg",
-   "audience": 3682
+   "audience": 3714
   },
   {
    "id": 5022439,
@@ -8234,7 +8234,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0430/20150430050915573.jpg",
-   "audience": 32935
+   "audience": 32985
   },
   {
    "id": 5022440,
@@ -8246,7 +8246,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0504/20150504110332498.jpg",
-   "audience": 37403
+   "audience": 37529
   },
   {
    "id": 5022442,
@@ -8258,7 +8258,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0722/20160722005013961.png",
-   "audience": 111124
+   "audience": 111305
   },
   {
    "id": 5022443,
@@ -8270,7 +8270,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0302/20230302114448.jpeg",
-   "audience": 15760
+   "audience": 15704
   },
   {
    "id": 5022446,
@@ -8282,7 +8282,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0730/20150730170512634.jpg",
-   "audience": 4178
+   "audience": 4212
   },
   {
    "id": 5022447,
@@ -8294,7 +8294,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0501/20220501023241.png",
-   "audience": 19650
+   "audience": 19834
   },
   {
    "id": 5022452,
@@ -8306,7 +8306,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0513/20150513163337451.jpg",
-   "audience": 2816
+   "audience": 2783
   },
   {
    "id": 5022457,
@@ -8318,7 +8318,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0908/20200908112334.jpeg",
-   "audience": 1859
+   "audience": 1869
   },
   {
    "id": 5022463,
@@ -8330,7 +8330,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1631607929123_cINLQNmLy.jpeg",
-   "audience": 44794
+   "audience": 44755
   },
   {
    "id": 5022465,
@@ -8342,7 +8342,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0207/20230207111711.jpeg",
-   "audience": 5559
+   "audience": 5648
   },
   {
    "id": 5022470,
@@ -8354,7 +8354,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0320/20240320095039.jpeg",
-   "audience": 64235
+   "audience": 63942
   },
   {
    "id": 5022473,
@@ -8366,7 +8366,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0212/20200212021052.jpeg",
-   "audience": 27191
+   "audience": 27091
   },
   {
    "id": 5022474,
@@ -8378,7 +8378,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0923/20220923095354.png",
-   "audience": 43760
+   "audience": 44005
   },
   {
    "id": 5022479,
@@ -8390,7 +8390,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0601/20150601103823392.jpg",
-   "audience": 3822
+   "audience": 3706
   },
   {
    "id": 5022482,
@@ -8402,7 +8402,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0601/20150601133611417.jpg",
-   "audience": 7898
+   "audience": 7987
   },
   {
    "id": 5022484,
@@ -8414,7 +8414,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0609/201506091034228.jpg",
-   "audience": 2163
+   "audience": 2124
   },
   {
    "id": 5022488,
@@ -8426,7 +8426,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1016/20181016033024.jpeg",
-   "audience": 69895
+   "audience": 70104
   },
   {
    "id": 5022491,
@@ -8438,7 +8438,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0818/20150818110223254.png",
-   "audience": 992
+   "audience": 983
   },
   {
    "id": 5022498,
@@ -8450,7 +8450,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1758784890208_OHBd7firT.png",
-   "audience": 1729
+   "audience": 1744
   },
   {
    "id": 5022506,
@@ -8462,7 +8462,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0702/20170702112137.jpeg",
-   "audience": 1820
+   "audience": 1763
   },
   {
    "id": 5022511,
@@ -8474,7 +8474,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0425/20160425145725344.png",
-   "audience": 43952
+   "audience": 43923
   },
   {
    "id": 5022520,
@@ -8486,7 +8486,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0717/20240717033906.jpeg",
-   "audience": 24508
+   "audience": 24473
   },
   {
    "id": 5022521,
@@ -8498,7 +8498,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0725/20150725202533809.jpg",
-   "audience": 5383
+   "audience": 5339
   },
   {
    "id": 5022526,
@@ -8510,7 +8510,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1205/20161205032117.png",
-   "audience": 1043
+   "audience": 1059
   },
   {
    "id": 5022527,
@@ -8522,7 +8522,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0727/2015072716240951.jpg",
-   "audience": 35708
+   "audience": 35544
   },
   {
    "id": 5022531,
@@ -8534,7 +8534,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0418/20220418051322.png",
-   "audience": 1898
+   "audience": 1924
   },
   {
    "id": 5022535,
@@ -8546,7 +8546,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0801/20150801173409638.jpg",
-   "audience": 9723
+   "audience": 9778
   },
   {
    "id": 5022537,
@@ -8558,7 +8558,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0701/20260701033858.jpeg",
-   "audience": 86236
+   "audience": 86599
   },
   {
    "id": 5022538,
@@ -8570,7 +8570,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0803/20150803141405960.jpg",
-   "audience": 5089
+   "audience": 5104
   },
   {
    "id": 5022548,
@@ -8582,7 +8582,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0630/20170630091937.jpeg",
-   "audience": 816
+   "audience": 889
   },
   {
    "id": 5022551,
@@ -8594,7 +8594,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0824/20150824162437870.jpg",
-   "audience": 8747
+   "audience": 8801
   },
   {
    "id": 5022555,
@@ -8606,7 +8606,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0813/20150813163319767.jpg",
-   "audience": 3756
+   "audience": 3762
   },
   {
    "id": 5022556,
@@ -8618,7 +8618,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0813/20150813152737976.jpg",
-   "audience": 7231
+   "audience": 7146
   },
   {
    "id": 5022557,
@@ -8630,7 +8630,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0912/20180912062044.jpeg",
-   "audience": 3891
+   "audience": 3823
   },
   {
    "id": 5022563,
@@ -8642,7 +8642,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1638151030773_-sGi5puL2.png",
-   "audience": 5310
+   "audience": 5374
   },
   {
    "id": 5022570,
@@ -8654,7 +8654,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0626/20190626105029.jpeg",
-   "audience": 22757
+   "audience": 22880
   },
   {
    "id": 5022571,
@@ -8666,7 +8666,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1710834874831_4OrXyksqS.png",
-   "audience": 6332
+   "audience": 6292
   },
   {
    "id": 5022580,
@@ -8678,7 +8678,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0319/20170319100642.jpeg",
-   "audience": 4364
+   "audience": 4368
   },
   {
    "id": 5022581,
@@ -8690,7 +8690,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1125/20191125084630.jpeg",
-   "audience": 8291
+   "audience": 8192
   },
   {
    "id": 5022603,
@@ -8702,7 +8702,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0909/20150909160339469.png",
-   "audience": 89097
+   "audience": 89549
   },
   {
    "id": 5022604,
@@ -8714,7 +8714,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0725/20160725110957.png",
-   "audience": 2441
+   "audience": 2451
   },
   {
    "id": 5022610,
@@ -8726,7 +8726,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0409/20170409014557.jpeg",
-   "audience": 12182
+   "audience": 12220
   },
   {
    "id": 5022611,
@@ -8738,7 +8738,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0408/20220408083327.jpeg",
-   "audience": 8914
+   "audience": 8975
   },
   {
    "id": 5022622,
@@ -8750,7 +8750,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0521/20200521042916.jpeg",
-   "audience": 31488
+   "audience": 31715
   },
   {
    "id": 5022624,
@@ -8762,7 +8762,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0103/20230103024706.png",
-   "audience": 2366
+   "audience": 2385
   },
   {
    "id": 5022636,
@@ -8774,7 +8774,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0912/20230912105104.jpeg",
-   "audience": 7222
+   "audience": 7341
   },
   {
    "id": 5022640,
@@ -8786,7 +8786,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0318/20260318093203.jpeg",
-   "audience": 3361
+   "audience": 3329
   },
   {
    "id": 5022643,
@@ -8798,7 +8798,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/1209/20261209052515.png",
-   "audience": 3681
+   "audience": 3766
   },
   {
    "id": 5022646,
@@ -8810,7 +8810,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1009/20231009034915.jpeg",
-   "audience": 1472
+   "audience": 1427
   },
   {
    "id": 5022648,
@@ -8822,7 +8822,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0316/20210316120042.jpeg",
-   "audience": 1827
+   "audience": 1916
   },
   {
    "id": 5022650,
@@ -8834,7 +8834,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/0930/20150930105907142.jpg",
-   "audience": 4449
+   "audience": 4539
   },
   {
    "id": 5022653,
@@ -8846,7 +8846,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0915/20200915022057.png",
-   "audience": 5215
+   "audience": 5166
   },
   {
    "id": 5022658,
@@ -8858,7 +8858,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0920/20160920114429.jpeg",
-   "audience": 2202
+   "audience": 2135
   },
   {
    "id": 5022660,
@@ -8870,7 +8870,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0613/20220613112022.jpeg",
-   "audience": 5661
+   "audience": 5576
   },
   {
    "id": 5022668,
@@ -8882,7 +8882,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0413/20170413034613.jpeg",
-   "audience": 3966
+   "audience": 3947
   },
   {
    "id": 5022671,
@@ -8894,7 +8894,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1116/20151116121546587.jpg",
-   "audience": 10232
+   "audience": 10366
   },
   {
    "id": 5022688,
@@ -8906,7 +8906,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1629265990554_IPnnT8aB4.jpeg",
-   "audience": 118562
+   "audience": 118264
   },
   {
    "id": 5022689,
@@ -8918,7 +8918,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1027/20151027122118779.jpg",
-   "audience": 3977
+   "audience": 3794
   },
   {
    "id": 5022692,
@@ -8930,7 +8930,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1629266085800_em9JnL2xL.jpeg",
-   "audience": 28338
+   "audience": 28330
   },
   {
    "id": 5022699,
@@ -8942,7 +8942,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1101/20221101044926.jpeg",
-   "audience": 13580
+   "audience": 13742
   },
   {
    "id": 5022712,
@@ -8954,7 +8954,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1105/20151105175139709.jpg",
-   "audience": 2150
+   "audience": 2214
   },
   {
    "id": 5022716,
@@ -8966,7 +8966,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0209/20220209113713.jpeg",
-   "audience": 3659
+   "audience": 3553
   },
   {
    "id": 5022718,
@@ -8978,7 +8978,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0703/20200703061323.jpeg",
-   "audience": 6507
+   "audience": 6515
   },
   {
    "id": 5022719,
@@ -8991,7 +8991,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1122/20151122230110526.png",
-   "audience": 4557
+   "audience": 4642
   },
   {
    "id": 5022725,
@@ -9003,7 +9003,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0428/20200428120032.png",
-   "audience": 5419
+   "audience": 5526
   },
   {
    "id": 5022729,
@@ -9015,7 +9015,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1021/20191021051040.jpeg",
-   "audience": 3331
+   "audience": 3460
   },
   {
    "id": 15318098,
@@ -9028,7 +9028,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1231/20191231022929.jpeg",
-   "audience": 6124
+   "audience": 6152
   },
   {
    "id": 15318107,
@@ -9040,7 +9040,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0512/20260512081152.jpeg",
-   "audience": 54782
+   "audience": 54564
   },
   {
    "id": 15318120,
@@ -9052,7 +9052,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1202/20151202164012526.png",
-   "audience": 7105
+   "audience": 6985
   },
   {
    "id": 15318125,
@@ -9065,7 +9065,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0127/20260127041043.jpeg",
-   "audience": 21186
+   "audience": 21200
   },
   {
    "id": 15318128,
@@ -9090,7 +9090,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0113/20230113115020.jpeg",
-   "audience": 56528
+   "audience": 56455
   },
   {
    "id": 15318153,
@@ -9102,7 +9102,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1214/20151214202022415.jpg",
-   "audience": 4362
+   "audience": 4481
   },
   {
    "id": 15318156,
@@ -9114,7 +9114,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0808/20160808041737.jpeg",
-   "audience": 7278
+   "audience": 7440
   },
   {
    "id": 15318158,
@@ -9126,7 +9126,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1031/20231031035912.jpeg",
-   "audience": 5279
+   "audience": 5312
   },
   {
    "id": 15318160,
@@ -9138,7 +9138,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0312/20230312122458.jpeg",
-   "audience": 55166
+   "audience": 54857
   },
   {
    "id": 15318165,
@@ -9150,7 +9150,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1223/20151223123452419.jpg",
-   "audience": 13943
+   "audience": 13871
   },
   {
    "id": 15318176,
@@ -9162,7 +9162,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1225/20151225175724432.png",
-   "audience": 1238
+   "audience": 1258
   },
   {
    "id": 15318178,
@@ -9174,7 +9174,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1229/20151229082622360.jpg",
-   "audience": 2669
+   "audience": 2496
   },
   {
    "id": 15318180,
@@ -9186,7 +9186,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1018/20171018103540.jpeg",
-   "audience": 584
+   "audience": 546
   },
   {
    "id": 15318182,
@@ -9198,7 +9198,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1579157779334_vIGnDZ1BZ.png",
-   "audience": 4168
+   "audience": 4190
   },
   {
    "id": 15318189,
@@ -9210,7 +9210,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2015/1230/2015123018455936.png",
-   "audience": 217473
+   "audience": 219241
   },
   {
    "id": 15318191,
@@ -9222,7 +9222,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0309/20200309044714.png",
-   "audience": 3412
+   "audience": 3528
   },
   {
    "id": 15318194,
@@ -9234,7 +9234,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0113/20160113101543174.jpg",
-   "audience": 5116
+   "audience": 5068
   },
   {
    "id": 15318197,
@@ -9246,7 +9246,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0319/20190319033640.jpeg",
-   "audience": 4391
+   "audience": 4354
   },
   {
    "id": 15318201,
@@ -9258,7 +9258,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0530/20160530115751500.png",
-   "audience": 1200
+   "audience": 1183
   },
   {
    "id": 15318203,
@@ -9270,7 +9270,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0727/20220727104735.jpeg",
-   "audience": 30564
+   "audience": 30436
   },
   {
    "id": 15318208,
@@ -9282,7 +9282,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0508/20200508104906.jpeg",
-   "audience": 4334
+   "audience": 4282
   },
   {
    "id": 15318209,
@@ -9294,7 +9294,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0511/20200511011606.jpeg",
-   "audience": 4120
+   "audience": 4064
   },
   {
    "id": 15318216,
@@ -9306,7 +9306,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0704/20160704100252695.png",
-   "audience": 7781
+   "audience": 7700
   },
   {
    "id": 15318219,
@@ -9318,7 +9318,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1575452479803_PcVDIedDD.jpeg",
-   "audience": 4103
+   "audience": 4125
   },
   {
    "id": 15318224,
@@ -9330,7 +9330,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0215/20210215102555.png",
-   "audience": 13666
+   "audience": 13574
   },
   {
    "id": 15318227,
@@ -9342,7 +9342,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0121/2019012113131263.jpg",
-   "audience": 1243
+   "audience": 1250
   },
   {
    "id": 15318231,
@@ -9354,7 +9354,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0220/20170220051434.jpeg",
-   "audience": 4078
+   "audience": 4264
   },
   {
    "id": 15318233,
@@ -9366,7 +9366,7 @@
     "方言台"
    ],
    "cover": "https://pic.qtfm.cn/2026/1211/20261211122428.gif",
-   "audience": 4653
+   "audience": 4738
   },
   {
    "id": 15318265,
@@ -9378,7 +9378,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0519/20230519010552.jpeg",
-   "audience": 5253
+   "audience": 5317
   },
   {
    "id": 15318285,
@@ -9390,7 +9390,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0311/20240311125755.png",
-   "audience": 11834
+   "audience": 11486
   },
   {
    "id": 15318294,
@@ -9402,7 +9402,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0424/20230424033746.jpeg",
-   "audience": 8185
+   "audience": 8234
   },
   {
    "id": 15318298,
@@ -9414,7 +9414,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0902/20160902122757.jpeg",
-   "audience": 8327
+   "audience": 8355
   },
   {
    "id": 15318300,
@@ -9426,7 +9426,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1111/20201111040035.jpeg",
-   "audience": 7499
+   "audience": 7434
   },
   {
    "id": 15318307,
@@ -9438,7 +9438,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0829/20220829030948.jpeg",
-   "audience": 33402
+   "audience": 33471
   },
   {
    "id": 15318316,
@@ -9450,7 +9450,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0414/20200414023514.png",
-   "audience": 11098
+   "audience": 11200
   },
   {
    "id": 15318317,
@@ -9462,7 +9462,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1031/20181031104215.jpeg",
-   "audience": 4473
+   "audience": 4388
   },
   {
    "id": 15318331,
@@ -9474,7 +9474,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1031/20181031023436.jpeg",
-   "audience": 7814
+   "audience": 7895
   },
   {
    "id": 15318332,
@@ -9486,7 +9486,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0406/20160406155909145.jpg",
-   "audience": 5248
+   "audience": 5146
   },
   {
    "id": 15318335,
@@ -9498,7 +9498,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0821/20170821123420.jpeg",
-   "audience": 3461
+   "audience": 3494
   },
   {
    "id": 15318341,
@@ -9510,7 +9510,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0712/20220712122303.jpeg",
-   "audience": 94249
+   "audience": 94367
   },
   {
    "id": 15318346,
@@ -9522,7 +9522,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0509/20180509034900.jpeg",
-   "audience": 93813
+   "audience": 93399
   },
   {
    "id": 15318359,
@@ -9534,7 +9534,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0713/20160713101537946.png",
-   "audience": 3264
+   "audience": 3291
   },
   {
    "id": 15318379,
@@ -9546,7 +9546,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0228/20200228112858.png",
-   "audience": 11527
+   "audience": 11552
   },
   {
    "id": 15318385,
@@ -9558,7 +9558,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0429/20160429155729830.jpg",
-   "audience": 4237
+   "audience": 4129
   },
   {
    "id": 15318386,
@@ -9570,7 +9570,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0607/20230607082808.png",
-   "audience": 7299
+   "audience": 7337
   },
   {
    "id": 15318388,
@@ -9582,7 +9582,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0930/20210930025713.png",
-   "audience": 1899
+   "audience": 1897
   },
   {
    "id": 15318398,
@@ -9594,7 +9594,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/1029/20201029101716.png",
-   "audience": 5164
+   "audience": 5213
   },
   {
    "id": 15318405,
@@ -9606,7 +9606,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0711/20220711055656.jpeg",
-   "audience": 1818
+   "audience": 1819
   },
   {
    "id": 15318429,
@@ -9618,7 +9618,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0710/20190710074446.jpeg",
-   "audience": 42510
+   "audience": 42658
   },
   {
    "id": 15318431,
@@ -9630,7 +9630,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0906/20170906104255.jpeg",
-   "audience": 5896
+   "audience": 5829
   },
   {
    "id": 15318432,
@@ -9642,7 +9642,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0603/20160603144029870.png",
-   "audience": 177376
+   "audience": 178031
   },
   {
    "id": 15318464,
@@ -9654,7 +9654,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0928/20220928101323.jpeg",
-   "audience": 4145
+   "audience": 4155
   },
   {
    "id": 15318480,
@@ -9666,7 +9666,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0508/20230508021125.jpeg",
-   "audience": 1902
+   "audience": 1942
   },
   {
    "id": 15318481,
@@ -9678,7 +9678,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0129/20220129110427.jpeg",
-   "audience": 11072
+   "audience": 11209
   },
   {
    "id": 15318503,
@@ -9690,7 +9690,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0628/20230628042336.jpeg",
-   "audience": 22829
+   "audience": 22998
   },
   {
    "id": 15318507,
@@ -9702,7 +9702,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0727/20160727020016.jpeg",
-   "audience": 2347
+   "audience": 2366
   },
   {
    "id": 15318519,
@@ -9714,7 +9714,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0715/20210715040840.png",
-   "audience": 2929
+   "audience": 2909
   },
   {
    "id": 15318538,
@@ -9726,7 +9726,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1731031176671_k-FBzAMQh.png",
-   "audience": 2354
+   "audience": 2319
   },
   {
    "id": 15318544,
@@ -9738,7 +9738,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1029/20181029053329.jpeg",
-   "audience": 4809
+   "audience": 4833
   },
   {
    "id": 15318546,
@@ -9750,7 +9750,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1220/20191220031327.png",
-   "audience": 1257
+   "audience": 1292
   },
   {
    "id": 15318549,
@@ -9762,7 +9762,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405120457.jpeg",
-   "audience": 2030
+   "audience": 1932
   },
   {
    "id": 15318550,
@@ -9774,7 +9774,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0210/20200210040931.png",
-   "audience": 3251
+   "audience": 3146
   },
   {
    "id": 15318551,
@@ -9786,7 +9786,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0520/20250520121226.jpeg",
-   "audience": 14750
+   "audience": 14853
   },
   {
    "id": 15318568,
@@ -9798,7 +9798,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/0909/20160909110142186.jpg",
-   "audience": 22325
+   "audience": 22138
   },
   {
    "id": 15318569,
@@ -9810,7 +9810,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1019/20221019042732.jpeg",
-   "audience": 503870
+   "audience": 505140
   },
   {
    "id": 15318571,
@@ -9822,7 +9822,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1008/20161008102126749.jpg",
-   "audience": 1326
+   "audience": 1343
   },
   {
    "id": 15318579,
@@ -9834,7 +9834,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1641450220778_bpzCFuHSL.jpeg",
-   "audience": 4169
+   "audience": 4173
   },
   {
    "id": 15318602,
@@ -9846,7 +9846,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/1013/20261013023450.png",
-   "audience": 9525
+   "audience": 9351
   },
   {
    "id": 15318612,
@@ -9858,7 +9858,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0922/20210922104405.jpeg",
-   "audience": 11028
+   "audience": 10962
   },
   {
    "id": 15318631,
@@ -9870,7 +9870,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0531/20230531105224.png",
-   "audience": 10609
+   "audience": 10708
   },
   {
    "id": 15318638,
@@ -9882,7 +9882,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1207/20161207011221.jpeg",
-   "audience": 1767
+   "audience": 1801
   },
   {
    "id": 15318663,
@@ -9894,7 +9894,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1219/20161219142814871.jpg",
-   "audience": 4655
+   "audience": 4642
   },
   {
    "id": 15318668,
@@ -9906,7 +9906,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1018/20181018124644.jpeg",
-   "audience": 76092
+   "audience": 76631
   },
   {
    "id": 15318689,
@@ -9918,7 +9918,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2016/1227/20161227044516.jpeg",
-   "audience": 11845
+   "audience": 11860
   },
   {
    "id": 15318691,
@@ -9930,7 +9930,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1628043155407_RQBN6PrYp.jpeg",
-   "audience": 827
+   "audience": 774
   },
   {
    "id": 15318698,
@@ -9942,7 +9942,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0701/20210701111917.png",
-   "audience": 15094
+   "audience": 15276
   },
   {
    "id": 15318700,
@@ -9954,7 +9954,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0120/20170120170336391.jpg",
-   "audience": 16966
+   "audience": 16864
   },
   {
    "id": 15318703,
@@ -9967,7 +9967,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0115/20220115044031.gif",
-   "audience": 56033
+   "audience": 56098
   },
   {
    "id": 15318704,
@@ -9980,7 +9980,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0223/2017022312061743.jpg",
-   "audience": 3713
+   "audience": 3737
   },
   {
    "id": 15318706,
@@ -9992,7 +9992,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0223/20170223120547248.jpg",
-   "audience": 4870
+   "audience": 4899
   },
   {
    "id": 20207732,
@@ -10004,7 +10004,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0601/20170601032444.jpeg",
-   "audience": 8377
+   "audience": 8355
   },
   {
    "id": 20207734,
@@ -10016,7 +10016,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0228/2017022811583045.jpg",
-   "audience": 4548
+   "audience": 4640
   },
   {
    "id": 20207739,
@@ -10028,7 +10028,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0922/20230922123953.jpeg",
-   "audience": 4942
+   "audience": 4880
   },
   {
    "id": 20207747,
@@ -10040,7 +10040,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1614907970518_TZNtYYlz9.jpeg",
-   "audience": 4236
+   "audience": 4209
   },
   {
    "id": 20207749,
@@ -10052,7 +10052,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0618/20210618110416.jpeg",
-   "audience": 16554
+   "audience": 16519
   },
   {
    "id": 20207753,
@@ -10064,7 +10064,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1121/20221121105514.jpeg",
-   "audience": 4272
+   "audience": 4195
   },
   {
    "id": 20207759,
@@ -10076,7 +10076,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0517/20220517093705.jpeg",
-   "audience": 1561
+   "audience": 1539
   },
   {
    "id": 20207767,
@@ -10088,7 +10088,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0220/20190220035940.png",
-   "audience": 15939
+   "audience": 16019
   },
   {
    "id": 20207769,
@@ -10100,7 +10100,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0625/20250625094123.png",
-   "audience": 3111
+   "audience": 3090
   },
   {
    "id": 20207772,
@@ -10112,7 +10112,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0731/20230731051856.jpeg",
-   "audience": 2707
+   "audience": 2632
   },
   {
    "id": 20207773,
@@ -10124,7 +10124,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0615/20260615014135.jpeg",
-   "audience": 8732
+   "audience": 8800
   },
   {
    "id": 20207776,
@@ -10137,7 +10137,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0627/20170627045850.jpeg",
-   "audience": 4912
+   "audience": 5032
   },
   {
    "id": 20207778,
@@ -10149,7 +10149,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0629/20170629042328.jpeg",
-   "audience": 2559
+   "audience": 2633
   },
   {
    "id": 20207779,
@@ -10161,7 +10161,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0312/20250312060007.jpeg",
-   "audience": 6352
+   "audience": 6253
   },
   {
    "id": 20207780,
@@ -10173,7 +10173,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0705/20170705122740.jpeg",
-   "audience": 2691
+   "audience": 2618
   },
   {
    "id": 20207781,
@@ -10186,7 +10186,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1030/20191030112640.png",
-   "audience": 16360
+   "audience": 16495
   },
   {
    "id": 20207782,
@@ -10198,7 +10198,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0328/20190328112845.jpeg",
-   "audience": 3848
+   "audience": 4039
   },
   {
    "id": 20207784,
@@ -10210,7 +10210,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0717/20170717161608555.png",
-   "audience": 10683
+   "audience": 10462
   },
   {
    "id": 20207785,
@@ -10222,7 +10222,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0331/20200331034545.jpeg",
-   "audience": 4152
+   "audience": 4166
   },
   {
    "id": 20207787,
@@ -10234,7 +10234,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1563785094291_vO1t_8uzm.png",
-   "audience": 14719
+   "audience": 14631
   },
   {
    "id": 20209339,
@@ -10246,7 +10246,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0901/20200901080321.jpeg",
-   "audience": 2356
+   "audience": 2438
   },
   {
    "id": 20210236,
@@ -10258,7 +10258,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0223/20210223120730.jpeg",
-   "audience": 8759
+   "audience": 8790
   },
   {
    "id": 20210239,
@@ -10270,7 +10270,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2026/1201/20261201083255.jpeg",
-   "audience": 8635
+   "audience": 8736
   },
   {
    "id": 20210752,
@@ -10282,7 +10282,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0822/20170822110051790.jpg",
-   "audience": 3892
+   "audience": 3839
   },
   {
    "id": 20210755,
@@ -10294,7 +10294,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/0906/20170906155546583.jpg",
-   "audience": 89795
+   "audience": 89800
   },
   {
    "id": 20210757,
@@ -10306,7 +10306,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0424/20190424092416.png",
-   "audience": 1484
+   "audience": 1517
   },
   {
    "id": 20211321,
@@ -10318,7 +10318,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0223/20220223115521.png",
-   "audience": 2903
+   "audience": 2898
   },
   {
    "id": 20211562,
@@ -10330,7 +10330,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1018/20171018100108.jpeg",
-   "audience": 5144
+   "audience": 5110
   },
   {
    "id": 20211563,
@@ -10343,7 +10343,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1013/20171013181920284.png",
-   "audience": 3651
+   "audience": 3669
   },
   {
    "id": 20211566,
@@ -10355,7 +10355,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0515/20220515074518.jpeg",
-   "audience": 6066
+   "audience": 6157
   },
   {
    "id": 20211575,
@@ -10367,7 +10367,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0815/20190815020529.jpeg",
-   "audience": 24850
+   "audience": 24779
   },
   {
    "id": 20211577,
@@ -10379,7 +10379,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1121/20171121044209.jpeg",
-   "audience": 14222
+   "audience": 14237
   },
   {
    "id": 20211578,
@@ -10391,7 +10391,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1123/20171123024527.jpeg",
-   "audience": 10416
+   "audience": 10502
   },
   {
    "id": 20211580,
@@ -10403,7 +10403,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1559532442556_yaY313W1-.jpeg",
-   "audience": 4478
+   "audience": 4469
   },
   {
    "id": 20211586,
@@ -10415,7 +10415,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1214/20171214095832.jpeg",
-   "audience": 3264
+   "audience": 3212
   },
   {
    "id": 20211587,
@@ -10427,7 +10427,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0911/20180911032019.jpeg",
-   "audience": 4459
+   "audience": 4435
   },
   {
    "id": 20211598,
@@ -10439,7 +10439,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2017/1227/20171227035100.jpeg",
-   "audience": 2343
+   "audience": 2368
   },
   {
    "id": 20211602,
@@ -10451,7 +10451,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0504/20190504112053.png",
-   "audience": 24540
+   "audience": 24710
   },
   {
    "id": 20211604,
@@ -10463,7 +10463,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0426/20190426084956.jpeg",
-   "audience": 3821
+   "audience": 3785
   },
   {
    "id": 20211615,
@@ -10475,7 +10475,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1128/20241128114803.jpeg",
-   "audience": 2180
+   "audience": 2187
   },
   {
    "id": 20211616,
@@ -10487,7 +10487,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0706/20200706061702.png",
-   "audience": 3229
+   "audience": 3279
   },
   {
    "id": 20211619,
@@ -10499,7 +10499,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1230/20241230035451.png",
-   "audience": 42986
+   "audience": 43101
   },
   {
    "id": 20211620,
@@ -10511,7 +10511,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0627/20220627041423.gif",
-   "audience": 19431
+   "audience": 19297
   },
   {
    "id": 20211621,
@@ -10523,7 +10523,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0202/20180202105335630.png",
-   "audience": 6983
+   "audience": 7099
   },
   {
    "id": 20211622,
@@ -10535,7 +10535,7 @@
     "曲艺台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0212/20180212113048425.jpg",
-   "audience": 8442
+   "audience": 8411
   },
   {
    "id": 20211623,
@@ -10547,7 +10547,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0705/20230705113554.png",
-   "audience": 7389
+   "audience": 7239
   },
   {
    "id": 20211628,
@@ -10559,7 +10559,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0620/20230620091342.jpeg",
-   "audience": 13834
+   "audience": 14035
   },
   {
    "id": 20211632,
@@ -10571,7 +10571,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0312/20180312104641.jpeg",
-   "audience": 15222
+   "audience": 15195
   },
   {
    "id": 20211637,
@@ -10583,7 +10583,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0413/20180413142701325.png",
-   "audience": 1569
+   "audience": 1567
   },
   {
    "id": 20211638,
@@ -10596,7 +10596,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1206/20191206100052.jpeg",
-   "audience": 20254
+   "audience": 20243
   },
   {
    "id": 20211643,
@@ -10608,7 +10608,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0420/20180420103528851.jpg",
-   "audience": 14421
+   "audience": 14483
   },
   {
    "id": 20211644,
@@ -10620,7 +10620,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0611/20180611090830.jpeg",
-   "audience": 46443
+   "audience": 46612
   },
   {
    "id": 20211646,
@@ -10632,7 +10632,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0504/20180504035705.png",
-   "audience": 1396
+   "audience": 1411
   },
   {
    "id": 20211647,
@@ -10644,7 +10644,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2026/1119/20261119024939.jpeg",
-   "audience": 3116
+   "audience": 3181
   },
   {
    "id": 20211648,
@@ -10656,7 +10656,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0502/20180502105316.jpeg",
-   "audience": 5763
+   "audience": 5814
   },
   {
    "id": 20211652,
@@ -10668,7 +10668,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0511/20180511182216137.png",
-   "audience": 3190
+   "audience": 3172
   },
   {
    "id": 20211658,
@@ -10680,7 +10680,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0518/20180518124852.jpeg",
-   "audience": 3319
+   "audience": 3268
   },
   {
    "id": 20211668,
@@ -10692,7 +10692,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2025/0603/20250603025340.jpeg",
-   "audience": 3300
+   "audience": 3218
   },
   {
    "id": 20211676,
@@ -10704,7 +10704,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0626/20180626012804.jpeg",
-   "audience": 5765
+   "audience": 5838
   },
   {
    "id": 20211678,
@@ -10716,7 +10716,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0717/20180717092127.jpeg",
-   "audience": 13559
+   "audience": 13696
   },
   {
    "id": 20211679,
@@ -10728,7 +10728,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0705/20180705042126.jpeg",
-   "audience": 11468
+   "audience": 11671
   },
   {
    "id": 20211680,
@@ -10740,7 +10740,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0116/20190116104636.jpeg",
-   "audience": 3986
+   "audience": 4105
   },
   {
    "id": 20211686,
@@ -10752,7 +10752,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1027/20221027120014.gif",
-   "audience": 151517
+   "audience": 151981
   },
   {
    "id": 20211689,
@@ -10764,7 +10764,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0217/20200217094845.jpeg",
-   "audience": 10328
+   "audience": 10245
   },
   {
    "id": 20211690,
@@ -10776,7 +10776,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0726/20180726104937.png",
-   "audience": 34604
+   "audience": 34319
   },
   {
    "id": 20211692,
@@ -10788,7 +10788,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0903/20210903110922.jpeg",
-   "audience": 14548
+   "audience": 14617
   },
   {
    "id": 20211693,
@@ -10800,7 +10800,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0827/20180827071433.jpeg",
-   "audience": 959
+   "audience": 1005
   },
   {
    "id": 20211694,
@@ -10812,7 +10812,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0815/20180815014553.png",
-   "audience": 5223
+   "audience": 5331
   },
   {
    "id": 20211696,
@@ -10825,7 +10825,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0225/20190225094045.jpeg",
-   "audience": 6842
+   "audience": 6960
   },
   {
    "id": 20211701,
@@ -10837,7 +10837,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1203/20191203120233.jpeg",
-   "audience": 21631
+   "audience": 21694
   },
   {
    "id": 20211702,
@@ -10849,7 +10849,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/0927/20180927100414.png",
-   "audience": 50009
+   "audience": 49943
   },
   {
    "id": 20211703,
@@ -10861,7 +10861,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1129/20191129062130.png",
-   "audience": 12746
+   "audience": 12590
   },
   {
    "id": 20211704,
@@ -10873,7 +10873,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1010/20181010115515155.png",
-   "audience": 1318
+   "audience": 1348
   },
   {
    "id": 20211705,
@@ -10885,7 +10885,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1010/2018101012302230.jpg",
-   "audience": 10561
+   "audience": 10475
   },
   {
    "id": 20211706,
@@ -10897,7 +10897,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1030/20181030062341.jpeg",
-   "audience": 2026
+   "audience": 2047
   },
   {
    "id": 20211708,
@@ -10909,7 +10909,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1022/20181022095355.png",
-   "audience": 6474
+   "audience": 6520
   },
   {
    "id": 20211711,
@@ -10921,7 +10921,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0331/20260331042339.jpeg",
-   "audience": 6632
+   "audience": 6430
   },
   {
    "id": 20212203,
@@ -10933,7 +10933,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0107/20200107031320.png",
-   "audience": 5042
+   "audience": 5131
   },
   {
    "id": 20212204,
@@ -10945,7 +10945,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1128/2018112810355677.jpg",
-   "audience": 2847
+   "audience": 2895
   },
   {
    "id": 20212207,
@@ -10957,7 +10957,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0421/20220421030857.jpeg",
-   "audience": 2711
+   "audience": 2600
   },
   {
    "id": 20212209,
@@ -10969,7 +10969,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0817/20200817115611.jpeg",
-   "audience": 2263
+   "audience": 2212
   },
   {
    "id": 20212210,
@@ -10981,7 +10981,7 @@
     "旅游台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1219/20181219142100824.png",
-   "audience": 2248
+   "audience": 2327
   },
   {
    "id": 20212211,
@@ -10993,7 +10993,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2018/1220/20181220151233204.gif",
-   "audience": 41776
+   "audience": 41528
   },
   {
    "id": 20212215,
@@ -11005,7 +11005,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0316/20230316045838.jpeg",
-   "audience": 42786
+   "audience": 43051
   },
   {
    "id": 20212216,
@@ -11017,7 +11017,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0924/20200924094609.jpeg",
-   "audience": 4434
+   "audience": 4371
   },
   {
    "id": 20212227,
@@ -11029,7 +11029,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0923/20190923055022.jpeg",
-   "audience": 44630
+   "audience": 44697
   },
   {
    "id": 20212230,
@@ -11041,7 +11041,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0128/20190128065744.jpeg",
-   "audience": 4681
+   "audience": 4821
   },
   {
    "id": 20212256,
@@ -11053,7 +11053,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0731/20200731094409.jpeg",
-   "audience": 26744
+   "audience": 26827
   },
   {
    "id": 20212259,
@@ -11065,7 +11065,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0624/20220624012624.jpeg",
-   "audience": 4562
+   "audience": 4761
   },
   {
    "id": 20212269,
@@ -11077,7 +11077,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0313/20190313115555.png",
-   "audience": 418807
+   "audience": 419648
   },
   {
    "id": 20212293,
@@ -11089,7 +11089,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1206/20231206124945.png",
-   "audience": 10100
+   "audience": 10075
   },
   {
    "id": 20212294,
@@ -11101,7 +11101,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0320/20190320175410791.png",
-   "audience": 8629
+   "audience": 8763
   },
   {
    "id": 20212320,
@@ -11113,7 +11113,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0322/20190322105702292.jpg",
-   "audience": 5779
+   "audience": 5820
   },
   {
    "id": 20212380,
@@ -11125,7 +11125,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0106/20230106045027.jpeg",
-   "audience": 10700
+   "audience": 10620
   },
   {
    "id": 20212386,
@@ -11137,7 +11137,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0403/20190403032758.jpeg",
-   "audience": 5865
+   "audience": 6004
   },
   {
    "id": 20212390,
@@ -11149,7 +11149,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0406/20200406111744.png",
-   "audience": 4390
+   "audience": 4463
   },
   {
    "id": 20212393,
@@ -11161,7 +11161,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0325/20200325015646.jpeg",
-   "audience": 2263
+   "audience": 2249
   },
   {
    "id": 20212394,
@@ -11173,7 +11173,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0520/20190520094742.jpeg",
-   "audience": 1165
+   "audience": 1118
   },
   {
    "id": 20212397,
@@ -11185,7 +11185,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0604/20200604113902.jpeg",
-   "audience": 951
+   "audience": 901
   },
   {
    "id": 20212405,
@@ -11197,7 +11197,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0817/20210817052232.jpeg",
-   "audience": 1985
+   "audience": 1963
   },
   {
    "id": 20212410,
@@ -11209,7 +11209,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0801/20190801052913.jpeg",
-   "audience": 819
+   "audience": 835
   },
   {
    "id": 20212412,
@@ -11221,7 +11221,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1563777165187_eVuKKBu68.png",
-   "audience": 26219
+   "audience": 26270
   },
   {
    "id": 20212414,
@@ -11233,7 +11233,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1648714185529_cj_VwP1EU.jpeg",
-   "audience": 69781
+   "audience": 69437
   },
   {
    "id": 20212417,
@@ -11245,7 +11245,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0714/20200714043806.jpeg",
-   "audience": 24949
+   "audience": 25204
   },
   {
    "id": 20212419,
@@ -11257,7 +11257,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1566272158040_WgsIdDpS-.jpeg",
-   "audience": 2458
+   "audience": 2441
   },
   {
    "id": 20212423,
@@ -11269,7 +11269,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1566814701439_3TFXoQbZ5.png",
-   "audience": 6720
+   "audience": 6670
   },
   {
    "id": 20212425,
@@ -11281,7 +11281,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1567736690355_wmKuD52jo.jpeg",
-   "audience": 2797
+   "audience": 2749
   },
   {
    "id": 20212426,
@@ -11293,7 +11293,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0405/20200405120329.jpeg",
-   "audience": 98469
+   "audience": 98653
   },
   {
    "id": 20212427,
@@ -11305,7 +11305,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1207/20221207074421.jpeg",
-   "audience": 112588
+   "audience": 111974
   },
   {
    "id": 20212429,
@@ -11317,7 +11317,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2019/0919/20190919034737.png",
-   "audience": 2072
+   "audience": 2096
   },
   {
    "id": 20500011,
@@ -11329,7 +11329,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0419/20220419055908.jpeg",
-   "audience": 1129
+   "audience": 1101
   },
   {
    "id": 20500015,
@@ -11341,7 +11341,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1730445756612_mPcC-dRZ9.png",
-   "audience": 2457
+   "audience": 2524
   },
   {
    "id": 20500020,
@@ -11353,7 +11353,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2019/1114/20191114100739.jpeg",
-   "audience": 3233
+   "audience": 3283
   },
   {
    "id": 20500021,
@@ -11377,7 +11377,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1576659876522_A1pbqetr0.png",
-   "audience": 13933
+   "audience": 14033
   },
   {
    "id": 20500031,
@@ -11389,7 +11389,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1576826506358_0tWMi8ZoN.png",
-   "audience": 2138
+   "audience": 2053
   },
   {
    "id": 20500033,
@@ -11401,7 +11401,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1577678256067_rilQuqZux.png",
-   "audience": 2510
+   "audience": 2499
   },
   {
    "id": 20500035,
@@ -11413,7 +11413,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1578296450955_ccx00r14c.png",
-   "audience": 3428
+   "audience": 3501
   },
   {
    "id": 20500036,
@@ -11425,7 +11425,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1113/20241113042249.jpeg",
-   "audience": 1786
+   "audience": 1799
   },
   {
    "id": 20500037,
@@ -11437,7 +11437,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0412/20220412024455.jpeg",
-   "audience": 4451
+   "audience": 4505
   },
   {
    "id": 20500038,
@@ -11449,7 +11449,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1578894276503_W5Zbkg4ZK.png",
-   "audience": 4064
+   "audience": 3968
   },
   {
    "id": 20500039,
@@ -11461,7 +11461,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1579058771810_xiXvXM3cN.png",
-   "audience": 9684
+   "audience": 9653
   },
   {
    "id": 20500041,
@@ -11473,7 +11473,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0428/20210428042508.png",
-   "audience": 3472
+   "audience": 3557
   },
   {
    "id": 20500047,
@@ -11485,7 +11485,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1725527980478_BKXMPW2oW.png",
-   "audience": 1659
+   "audience": 1715
   },
   {
    "id": 20500051,
@@ -11497,7 +11497,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0421/20200421024420.jpeg",
-   "audience": 2529
+   "audience": 2512
   },
   {
    "id": 20500052,
@@ -11509,7 +11509,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0417/20200417062536.png",
-   "audience": 12902
+   "audience": 13003
   },
   {
    "id": 20500054,
@@ -11521,7 +11521,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0329/20220329110539.jpeg",
-   "audience": 6292
+   "audience": 6193
   },
   {
    "id": 20500057,
@@ -11533,7 +11533,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0514/20200514045520.jpeg",
-   "audience": 14678
+   "audience": 14785
   },
   {
    "id": 20500058,
@@ -11545,7 +11545,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/2020/0526/20200526102129.png",
-   "audience": 3086
+   "audience": 3025
   },
   {
    "id": 20500060,
@@ -11557,7 +11557,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1710402409441_42CQhUu-C.png",
-   "audience": 29588
+   "audience": 29843
   },
   {
    "id": 20500061,
@@ -11569,7 +11569,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1710402249722_qFJRRCI6f.png",
-   "audience": 26246
+   "audience": 26508
   },
   {
    "id": 20500064,
@@ -11581,7 +11581,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1591326549817_f4_-UWq2g.png",
-   "audience": 1917
+   "audience": 1863
   },
   {
    "id": 20500066,
@@ -11593,7 +11593,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0114/20220114060455.jpeg",
-   "audience": 104289
+   "audience": 103791
   },
   {
    "id": 20500075,
@@ -11604,8 +11604,8 @@
    "cat": [
     "综合台"
    ],
-   "cover": "https://pic.qtfm.cn/2025/1214/20251214121137.jpeg",
-   "audience": 11604
+   "cover": "https://pic.qtfm.cn/2026/1212/20261212082337.jpeg",
+   "audience": 11487
   },
   {
    "id": 20500077,
@@ -11617,7 +11617,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0113/20220113024252.jpeg",
-   "audience": 675
+   "audience": 674
   },
   {
    "id": 20500085,
@@ -11629,7 +11629,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1605597300910_11IL-0xZd.png",
-   "audience": 2270
+   "audience": 2311
   },
   {
    "id": 20500086,
@@ -11641,7 +11641,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1606786293040_YuKtUNYKb.png",
-   "audience": 1201
+   "audience": 1142
   },
   {
    "id": 20500087,
@@ -11653,7 +11653,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0419/20210419102841.jpeg",
-   "audience": 13964
+   "audience": 14262
   },
   {
    "id": 20500088,
@@ -11665,7 +11665,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0425/20230425101811.jpeg",
-   "audience": 42582
+   "audience": 42560
   },
   {
    "id": 20500089,
@@ -11677,7 +11677,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1608270100204_r-yPPObLT.png",
-   "audience": 6097
+   "audience": 6107
   },
   {
    "id": 20500090,
@@ -11689,7 +11689,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1609746972665_mFrSAYu1I.jpeg",
-   "audience": 1579
+   "audience": 1612
   },
   {
    "id": 20500092,
@@ -11701,7 +11701,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1212/20221212113007.jpeg",
-   "audience": 13582
+   "audience": 13714
   },
   {
    "id": 20500094,
@@ -11713,7 +11713,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0317/20210317045113.png",
-   "audience": 52298
+   "audience": 52485
   },
   {
    "id": 20500095,
@@ -11725,7 +11725,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1612513066321_8TitHWcsC.png",
-   "audience": 2081
+   "audience": 2064
   },
   {
    "id": 20500096,
@@ -11737,7 +11737,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0402/20210402061623.png",
-   "audience": 2445
+   "audience": 2514
   },
   {
    "id": 20500097,
@@ -11749,7 +11749,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1615777819331_KtsUtpB-K.png",
-   "audience": 22950
+   "audience": 23217
   },
   {
    "id": 20500099,
@@ -11761,7 +11761,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1615950062021_f6kGDDG7Y.jpeg",
-   "audience": 1938
+   "audience": 1870
   },
   {
    "id": 20500100,
@@ -11773,7 +11773,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0408/20210408090016.jpeg",
-   "audience": 2139
+   "audience": 2203
   },
   {
    "id": 20500102,
@@ -11785,7 +11785,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/0419/20210419043719.png",
-   "audience": 2684
+   "audience": 2705
   },
   {
    "id": 20500104,
@@ -11797,7 +11797,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1620379993681_wy5Oyd1nn.png",
-   "audience": 8647
+   "audience": 8626
   },
   {
    "id": 20500106,
@@ -11809,7 +11809,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0323/20220323030008.jpeg",
-   "audience": 1809
+   "audience": 1784
   },
   {
    "id": 20500108,
@@ -11821,7 +11821,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1627896201476_n7riSB6sY.png",
-   "audience": 2621
+   "audience": 2576
   },
   {
    "id": 20500110,
@@ -11833,7 +11833,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1628153925899_sb5h5wFx4.jpeg",
-   "audience": 1453
+   "audience": 1474
   },
   {
    "id": 20500111,
@@ -11845,7 +11845,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/198/1628754080641_zdI8Dh_mC.png",
-   "audience": 39335
+   "audience": 39811
   },
   {
    "id": 20500112,
@@ -11857,7 +11857,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2025/1129/20251129052250.jpeg",
-   "audience": 2982
+   "audience": 2929
   },
   {
    "id": 20500113,
@@ -11869,7 +11869,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0317/20220317120840.jpeg",
-   "audience": 2115
+   "audience": 2089
   },
   {
    "id": 20500115,
@@ -11881,7 +11881,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0709/20260709072912.jpeg",
-   "audience": 7370
+   "audience": 7401
   },
   {
    "id": 20500116,
@@ -11893,7 +11893,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0905/20220905015941.jpeg",
-   "audience": 2036
+   "audience": 2064
   },
   {
    "id": 20500118,
@@ -11905,7 +11905,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2021/1108/20211108111439.jpeg",
-   "audience": 6862
+   "audience": 6830
   },
   {
    "id": 20500119,
@@ -11917,7 +11917,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1636532264048_HkCdNBgXD.jpeg",
-   "audience": 6426
+   "audience": 6431
   },
   {
    "id": 20500120,
@@ -11929,7 +11929,7 @@
     "交通台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1638169763786_ZmXhVPppM.jpeg",
-   "audience": 22952
+   "audience": 23263
   },
   {
    "id": 20500121,
@@ -11941,7 +11941,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1638178888016_H4yQSkpzP.jpeg",
-   "audience": 3666
+   "audience": 3646
   },
   {
    "id": 20500124,
@@ -11953,7 +11953,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1639704947691_M3w-uQctz.jpeg",
-   "audience": 4649
+   "audience": 4648
   },
   {
    "id": 20500125,
@@ -11965,7 +11965,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1640338349240_eAOwXbvyQ.jpeg",
-   "audience": 2151
+   "audience": 2186
   },
   {
    "id": 20500128,
@@ -11977,7 +11977,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1642040563066_dcbC_Vi1R.png",
-   "audience": 1980
+   "audience": 1977
   },
   {
    "id": 20500129,
@@ -11989,7 +11989,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0424/20220424114914.jpeg",
-   "audience": 655
+   "audience": 637
   },
   {
    "id": 20500132,
@@ -12001,7 +12001,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1646619165885_YlPPV8qX9.png",
-   "audience": 1830
+   "audience": 1837
   },
   {
    "id": 20500135,
@@ -12013,7 +12013,7 @@
     "都市台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1790225259202_Nj-ZZB4WJ.jpeg",
-   "audience": 2020
+   "audience": 1983
   },
   {
    "id": 20500136,
@@ -12025,7 +12025,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1647851514296_nKRSy1J5-.png",
-   "audience": 3791
+   "audience": 3753
   },
   {
    "id": 20500137,
@@ -12037,7 +12037,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1648093154886_TiwxdVDsk.jpeg",
-   "audience": 4793
+   "audience": 4846
   },
   {
    "id": 20500138,
@@ -12049,7 +12049,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1648107664963_bjTq_UCZC.png",
-   "audience": 1438
+   "audience": 1467
   },
   {
    "id": 20500139,
@@ -12061,7 +12061,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1648623555209_ZdXzVjyE7.jpeg",
-   "audience": 3538
+   "audience": 3529
   },
   {
    "id": 20500141,
@@ -12073,7 +12073,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1013/20231013044232.jpeg",
-   "audience": 1235
+   "audience": 1213
   },
   {
    "id": 20500144,
@@ -12085,7 +12085,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0731/20230731094432.jpeg",
-   "audience": 1744
+   "audience": 1731
   },
   {
    "id": 20500145,
@@ -12097,7 +12097,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1651149078126_TIxhACydt.jpeg",
-   "audience": 2446
+   "audience": 2472
   },
   {
    "id": 20500148,
@@ -12109,7 +12109,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0721/20220721115247.jpeg",
-   "audience": 2837
+   "audience": 2838
   },
   {
    "id": 20500149,
@@ -12121,7 +12121,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0619/20220619063631.jpeg",
-   "audience": 7118124
+   "audience": 7114296
   },
   {
    "id": 20500150,
@@ -12133,7 +12133,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0616/20220616044011.jpeg",
-   "audience": 209566
+   "audience": 208411
   },
   {
    "id": 20500153,
@@ -12145,7 +12145,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0703/20220703121159.jpeg",
-   "audience": 13676
+   "audience": 13446
   },
   {
    "id": 20500154,
@@ -12157,7 +12157,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2022/1028/20221028122619.png",
-   "audience": 2155
+   "audience": 2179
   },
   {
    "id": 20500156,
@@ -12169,7 +12169,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0912/20230912112528.png",
-   "audience": 1716
+   "audience": 1719
   },
   {
    "id": 20500158,
@@ -12181,7 +12181,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1660267747041_0XoZaLCRa.png",
-   "audience": 2509
+   "audience": 2460
   },
   {
    "id": 20500159,
@@ -12193,7 +12193,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2026/1210/20261210104944.png",
-   "audience": 5136
+   "audience": 5048
   },
   {
    "id": 20500160,
@@ -12205,7 +12205,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0919/20220919022913.gif",
-   "audience": 11973
+   "audience": 11949
   },
   {
    "id": 20500161,
@@ -12217,7 +12217,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2022/0921/20220921112337.gif",
-   "audience": 4905
+   "audience": 4794
   },
   {
    "id": 20500163,
@@ -12229,7 +12229,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0710/20230710050911.jpeg",
-   "audience": 15564
+   "audience": 15548
   },
   {
    "id": 20500164,
@@ -12241,7 +12241,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1667288468586_M8ugnFjLw.png",
-   "audience": 6148
+   "audience": 6210
   },
   {
    "id": 20500167,
@@ -12253,7 +12253,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1670814875328_Itwcvja0Z.jpeg",
-   "audience": 1192
+   "audience": 1139
   },
   {
    "id": 20500168,
@@ -12265,7 +12265,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1674972181484_uuYnzX3TS.png",
-   "audience": 1128
+   "audience": 1144
   },
   {
    "id": 20500169,
@@ -12277,7 +12277,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0209/20230209061451.png",
-   "audience": 37374
+   "audience": 37253
   },
   {
    "id": 20500170,
@@ -12289,7 +12289,7 @@
     "经济台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1676441501187_kkuzwLjbF.png",
-   "audience": 29106
+   "audience": 29057
   },
   {
    "id": 20500171,
@@ -12301,7 +12301,7 @@
     "体育台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1676441572126_C9qHTJD8J.png",
-   "audience": 14562
+   "audience": 14676
   },
   {
    "id": 20500172,
@@ -12313,7 +12313,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1678171152584_a6BwhQSVz.png",
-   "audience": 499861
+   "audience": 498020
   },
   {
    "id": 20500173,
@@ -12325,7 +12325,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1678698590276_TBu3AmsAB.png",
-   "audience": 1792
+   "audience": 1843
   },
   {
    "id": 20500175,
@@ -12337,7 +12337,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1679640320463_-BRIJKBBX.png",
-   "audience": 4603
+   "audience": 4503
   },
   {
    "id": 20500176,
@@ -12349,7 +12349,7 @@
     "资讯台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1679640382475_91nNw0Shg.png",
-   "audience": 2462
+   "audience": 2424
   },
   {
    "id": 20500178,
@@ -12361,7 +12361,7 @@
     "曲艺台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1680485022212_lNhTeE2C0.jpeg",
-   "audience": 6351
+   "audience": 6310
   },
   {
    "id": 20500180,
@@ -12373,7 +12373,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1680485207774_HK_nYIlK3.jpeg",
-   "audience": 2460
+   "audience": 2343
   },
   {
    "id": 20500181,
@@ -12385,7 +12385,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1681194551458_Ts_c5duR5.png",
-   "audience": 6104
+   "audience": 6144
   },
   {
    "id": 20500182,
@@ -12397,7 +12397,7 @@
     "文艺台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1681194685101_C-GRakvDz.png",
-   "audience": 8028
+   "audience": 8124
   },
   {
    "id": 20500183,
@@ -12409,7 +12409,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0704/20230704044820.jpeg",
-   "audience": 6483
+   "audience": 6580
   },
   {
    "id": 20500184,
@@ -12421,7 +12421,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1681292099788_yhI5T24n9.png",
-   "audience": 6383
+   "audience": 6365
   },
   {
    "id": 20500186,
@@ -12433,7 +12433,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1685610385234_hc3URA8eR.jpeg",
-   "audience": 1460
+   "audience": 1411
   },
   {
    "id": 20500187,
@@ -12445,7 +12445,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2023/0717/20230717031145.png",
-   "audience": 41282
+   "audience": 41302
   },
   {
    "id": 20500188,
@@ -12457,7 +12457,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1689299822172_6xU1NwD4c.png",
-   "audience": 1343
+   "audience": 1291
   },
   {
    "id": 20500189,
@@ -12469,7 +12469,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2023/1011/20231011052952.png",
-   "audience": 1885
+   "audience": 1819
   },
   {
    "id": 20500191,
@@ -12481,7 +12481,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1692176675554_qt-nQa8Mn.png",
-   "audience": 2050
+   "audience": 2011
   },
   {
    "id": 20500192,
@@ -12493,7 +12493,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1692672571799_7CBcpzyo0.png",
-   "audience": 1891
+   "audience": 1944
   },
   {
    "id": 20500194,
@@ -12505,7 +12505,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1697012724986_3kQU6kulj.png",
-   "audience": 4005
+   "audience": 4027
   },
   {
    "id": 20500196,
@@ -12517,7 +12517,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0417/20240417092744.jpeg",
-   "audience": 2419
+   "audience": 2494
   },
   {
    "id": 20500198,
@@ -12529,7 +12529,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1702626513505_iwkBtmMEr.png",
-   "audience": 3420
+   "audience": 3529
   },
   {
    "id": 20500199,
@@ -12541,7 +12541,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1702630197034_fy9iMUmAT.png",
-   "audience": 3534
+   "audience": 3502
   },
   {
    "id": 20500201,
@@ -12553,7 +12553,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1704165322689_yviT76O7h.png",
-   "audience": 1362
+   "audience": 1379
   },
   {
    "id": 20500202,
@@ -12565,7 +12565,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0109/20240109105403.png",
-   "audience": 3305
+   "audience": 3300
   },
   {
    "id": 20500203,
@@ -12577,7 +12577,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1704348992639_gbNMIhY2y.jpeg",
-   "audience": 1633
+   "audience": 1585
   },
   {
    "id": 20500204,
@@ -12589,7 +12589,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/1213/20241213042739.jpeg",
-   "audience": 1282
+   "audience": 1270
   },
   {
    "id": 20500205,
@@ -12601,7 +12601,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1705570085684_QP-Uvhfs7.jpeg",
-   "audience": 1398
+   "audience": 1402
   },
   {
    "id": 20500206,
@@ -12613,7 +12613,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0129/20260129042445.jpeg",
-   "audience": 1883
+   "audience": 1761
   },
   {
    "id": 20500208,
@@ -12625,7 +12625,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1708484531223_0lufmZ26e.png",
-   "audience": 20800
+   "audience": 20889
   },
   {
    "id": 20500209,
@@ -12637,7 +12637,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1709101549028_NwRHtMATe.png",
-   "audience": 2367
+   "audience": 2349
   },
   {
    "id": 20500210,
@@ -12649,7 +12649,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1709710796755_Wm-C5BcCT.png",
-   "audience": 2894
+   "audience": 2911
   },
   {
    "id": 20500211,
@@ -12661,7 +12661,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2024/0313/20240313021326.jpeg",
-   "audience": 6037
+   "audience": 6069
   },
   {
    "id": 20500212,
@@ -12673,7 +12673,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1710402154463_xjM_Q_W91.png",
-   "audience": 11452
+   "audience": 11544
   },
   {
    "id": 20500213,
@@ -12685,7 +12685,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1712027454972_KusoeWYpG.png",
-   "audience": 8371
+   "audience": 8268
   },
   {
    "id": 20500215,
@@ -12697,7 +12697,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/2025/1001/20251001070637.png",
-   "audience": 18483
+   "audience": 18514
   },
   {
    "id": 20500216,
@@ -12709,7 +12709,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1716368234341__vnusXqXQ.png",
-   "audience": 1577
+   "audience": 1561
   },
   {
    "id": 20500218,
@@ -12721,7 +12721,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1721710806052_vK5__-P72.png",
-   "audience": 4649
+   "audience": 4617
   },
   {
    "id": 20500219,
@@ -12733,7 +12733,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1722819124489_W0K_-wXc9.png",
-   "audience": 3244
+   "audience": 3290
   },
   {
    "id": 20500220,
@@ -12745,7 +12745,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1726648982820_PhoFlXq8I.png",
-   "audience": 2387
+   "audience": 2436
   },
   {
    "id": 20500221,
@@ -12757,7 +12757,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1727058969300_-PFl-j9iy.jpeg",
-   "audience": 1704
+   "audience": 1649
   },
   {
    "id": 20500222,
@@ -12769,7 +12769,7 @@
     "音乐台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1727059647546_p2VWrr4LH.png",
-   "audience": 5621
+   "audience": 5471
   },
   {
    "id": 20500225,
@@ -12781,7 +12781,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1735543633395_CO1tkCEKo.png",
-   "audience": 5706
+   "audience": 5890
   },
   {
    "id": 20500226,
@@ -12793,7 +12793,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1736388727441_0Fy9ZiSoW.png",
-   "audience": 1979
+   "audience": 2068
   },
   {
    "id": 20500227,
@@ -12805,7 +12805,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1738824807903_BAyxGs1uy.jpeg",
-   "audience": 1614
+   "audience": 1670
   },
   {
    "id": 20500228,
@@ -12817,7 +12817,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1741920127223_ttXIhyQrg.png",
-   "audience": 2235
+   "audience": 2231
   },
   {
    "id": 20500231,
@@ -12829,7 +12829,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1746779030392_HdlemfDoi.jpeg",
-   "audience": 3871
+   "audience": 3938
   },
   {
    "id": 20500232,
@@ -12841,7 +12841,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1749008771452_GBktxdSG5.jpeg",
-   "audience": 4126
+   "audience": 4080
   },
   {
    "id": 20500233,
@@ -12853,7 +12853,7 @@
     "生活台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1750988323778_kYAImyfh7.png",
-   "audience": 2164
+   "audience": 2158
   },
   {
    "id": 20500234,
@@ -12865,7 +12865,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1752832157979_ZmhlcsFLY.png",
-   "audience": 3253
+   "audience": 3239
   },
   {
    "id": 20500235,
@@ -12877,7 +12877,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1762742634211_Yk6s0fCvF.png",
-   "audience": 2443
+   "audience": 2389
   },
   {
    "id": 20500236,
@@ -12889,7 +12889,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1763452587089_lEfBP1wvG.png",
-   "audience": 1626
+   "audience": 1578
   },
   {
    "id": 20500237,
@@ -12901,7 +12901,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1769740260557_b6QSqi3QN.png",
-   "audience": 2130
+   "audience": 2151
   },
   {
    "id": 20500238,
@@ -12913,7 +12913,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1773019418270_o4GFIld0l.png",
-   "audience": 3367
+   "audience": 3348
   },
   {
    "id": 20500240,
@@ -12925,7 +12925,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/2026/0608/20260608062129.png",
-   "audience": 6437
+   "audience": 6496
   },
   {
    "id": 20500242,
@@ -12949,7 +12949,7 @@
     "综合台"
    ],
    "cover": "https://pic.qtfm.cn/sso/48/1794966978548_QQu09d4H5.png",
-   "audience": 2948
+   "audience": 3190
   }
  ]
 }
