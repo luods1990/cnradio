@@ -50,3 +50,16 @@ export function restorePosition(list, mark) {
     ? list.scrollTop + anchor.getBoundingClientRect().top - list.getBoundingClientRect().top - mark.delta
     : mark.y;
 }
+
+// Width is the list's inner width after side margins. Use min-height in CSS
+// so a station with extra lines can still grow beyond this target.
+export function stationRowHeight(height, width, national) {
+  const target = national ? 64 : width < 330 ? 95 : 77;
+  const rows = Math.max(1, Math.floor(height / target));
+  return Math.max(target, Math.floor((height / rows) * 64) / 64);
+}
+
+export function swipeDirection(dx, dy) {
+  if (Math.abs(dx) <= 45 || Math.abs(dx) <= Math.abs(dy) * 1.8) return 0;
+  return dx < 0 ? 1 : -1;
+}

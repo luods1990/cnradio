@@ -1,6 +1,6 @@
 import { Player } from './player.js';
 import { prefetchYunting, enrichStationUrls, yuntingUrlsFor } from './yunting.js';
-import { adjacent, uniqueStations, readPosition, restorePosition, filterCity } from './library.js';
+import { adjacent, uniqueStations, readPosition, restorePosition, filterCity, stationRowHeight, swipeDirection } from './library.js';
 import { esc, shortCity, icon, btn, bindIndex, nav, regionBar, top, picker, head, pop, field } from './navigation.js';
 
 /* ---------- tiny helpers ---------- */
@@ -487,7 +487,11 @@ function updateMini() {
   const s = S.current; if (!s) return;
   $('#mini').classList.remove('hide'); document.body.classList.add('has-mini');
   setImg($('#miniImg'), s);
-  $('#miniName').textContent = s.n;
+  const name = $('#miniName');
+  name.textContent = s.n;
+  name.classList.toggle('long', s.n.length > 8);
+  name.classList.toggle('very-long', s.n.length > 14);
+  $('#mini').classList.toggle('playing', player.state === 'playing');
   const st = { loading: '连接中…', error: '连接失败，点右侧重试', paused: '已暂停' }[player.state];
   $('#miniSub').textContent = st || (S.nowplaying[s.id] ? '正在播：' + S.nowplaying[s.id] : '') || freqLine(s) || '直播中';
   $('#miniPP').innerHTML = ppIcon();
@@ -812,6 +816,7 @@ async function render(keep = true, mark) {
   S.visible = items;
   list.innerHTML = resultHtml(items);
   bindImgFallbacks(list);
+  fitRows();
   restorePosition(list, mark);
 }
 function draw() {
@@ -993,9 +998,54 @@ function locate() {
   }, () => toast('定位失败，请手动选择'), { timeout: 10000, maximumAge: 3600e3 });
 }
 
+// Fit whole rows in the actual list area after the player and safe insets take their space.
+function fitRows() {
+  const list = scrollBox();
+  const { width, height } = list.getBoundingClientRect();
+  if (!height) return;
+  const size = stationRowHeight(height, width, list.classList.contains('national'));
+  list.style.setProperty('--row-height', size + 'px');
+}
+
+function bindViewport() {
+  const viewport = window.visualViewport;
+  const sync = () => {
+    // Safari can resize the visual viewport without resizing the layout viewport.
+    // Leave accessibility zoom to the browser.
+    if (viewport && viewport.scale === 1 && viewport.height > 0) {
+      box.style.setProperty('--visible-height', viewport.height + 'px');
+    }
+    fitRows();
+  };
+  viewport?.addEventListener('resize', sync);
+  window.addEventListener('resize', sync);
+  window.addEventListener('pageshow', sync);
+  if (window.ResizeObserver) new ResizeObserver(fitRows).observe(scrollBox());
+  sync();
+}
+
+function bindMiniSwipe(button) {
+  let start;
+  button.addEventListener('touchstart', e => {
+    start = e.touches.length === 1 ? e.touches[0] : null;
+  }, { passive: true });
+  button.addEventListener('touchcancel', () => { start = null; });
+  button.addEventListener('touchend', e => {
+    if (!start) return;
+    const end = e.changedTouches[0];
+    const direction = swipeDirection(end.clientX - start.clientX, end.clientY - start.clientY);
+    start = null;
+    if (!direction) return;
+    // Suppress the synthetic tap that would also open the detail page.
+    if (e.cancelable) e.preventDefault();
+    step(direction);
+  }, { passive: false });
+}
+
 /* ---------- events ---------- */
 function bind() {
   bindNavigation();
+  bindViewport();
   window.cnradioBack = handleBack;
   $('#clockBadge').innerHTML = ICON.clock;
   $('#list').onclick = e => {
@@ -1013,6 +1063,7 @@ function bind() {
   $('#miniPrev').onclick = () => step(-1);
   $('#miniPP').onclick = togglePlayback;
   $('#miniNext').onclick = () => step(1);
+  bindMiniSwipe($('#miniOpen'));
   $('#miniOpen').onclick = () => openFull(true);
 
   // Full detail player controls
