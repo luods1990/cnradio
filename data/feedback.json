@@ -38,6 +38,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 25,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/25",
+   "id": "qt20211577",
+   "name": "荆门综合广播",
+   "province": "湖北",
+   "reason": "卡顿断流",
+   "note": "",
+   "url": "https://ytcast.radio.cn/89/radios/12006/index_12006.m3u8?type=1&key=46a59c10489f8afa64b2d938da060033&time=6b2262e2",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-16T10:10:27.777Z"
+  },
+  {
    "issueNumber": 24,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/24",
    "id": "qt20198",
