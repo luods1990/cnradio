@@ -64,6 +64,7 @@ function main() {
     if (s.cover) o.img = s.cover;
     if (s.fm.length) o.fm = s.fm;
     if (s.am.length) o.am = s.am;
+    if (s.fl) o.fl = s.fl;
     if (s.fsrc) o.fs = s.fsrc;
     if (s.note) o.note = s.note;
     if (s.audience) o.hot = s.audience;

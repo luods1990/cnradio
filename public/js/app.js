@@ -350,7 +350,10 @@ function freqLine(s) {
   const a = [];
   if (s.fm?.length) a.push('FM ' + s.fm.map(fmt.fm).join(' / '));
   if (s.am?.length) a.push('AM ' + s.am.join(' / '));
-  return a.join(' · ');
+  if (a.length) return a.join(' · ');
+  if (s.fl) return s.fl;
+  if (s.p && s.p !== '中央台' && s.p !== '中央') return '网络电台';
+  return '';
 }
 function row(s, opts = {}) {
   const fav = S.favs.some(f => f.id === s.id);
@@ -461,7 +464,7 @@ function stationById(id) {
   for (const d of Object.values(S.provData)) { const s = d.stations.find(x => x.id === id); if (s) return s; }
   return S.visible.find(s => s.id === id) || S.favs.find(s => s.id === id) || S.recent.find(s => s.id === id);
 }
-const snap = s => ({ id: s.id, n: s.n, u: s.u, fm: s.fm, am: s.am, img: s.img, c: s.c, p: s.p, cat: s.cat });
+const snap = s => ({ id: s.id, n: s.n, u: s.u, fm: s.fm, am: s.am, fl: s.fl, img: s.img, c: s.c, p: s.p, cat: s.cat });
 
 function syncRowIndicators() {
   document.querySelectorAll('.row').forEach(el => {

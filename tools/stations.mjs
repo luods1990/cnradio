@@ -129,6 +129,7 @@ export function assemble() {
   const raw = readJSON(p('data/raw/qtfm.json'), { channels: [] }).channels;
   const rb = readJSON(p('data/raw/rb.json'), { cn: [], tw: [], hk: [], mo: [] });
   const feedbackHide = new Set((readJSON(p('data/feedback.json'), { hiddenIds: [] }).hiddenIds || []).map(String));
+  const freqMap = readJSON(p('data/freqs.json'), {});
 
   // Global set of all Qingting channel IDs in the official catalog so RB never duplicates a Qingting station into the wrong province
   const globalQtCatalogIds = new Set(raw.map(c => c.id));
@@ -257,6 +258,17 @@ export function assemble() {
         desc: '', cover: r.cover || '', urls, fm: auto.fm, am: auto.am,
         audience: (r.votes || 0) * 50, fsrc: auto.fm.length || auto.am.length ? 'auto' : '', note: '',
       });
+    }
+  }
+  for (const s of stations) {
+    if (!s.fm.length && !s.am.length) {
+      const f = freqMap[s.id];
+      if (f) {
+        if (Array.isArray(f.fm) && f.fm.length) s.fm = uniq(f.fm);
+        if (Array.isArray(f.am) && f.am.length) s.am = uniq(f.am);
+        if (f.fl) s.fl = f.fl;
+        if (s.fm.length || s.am.length || s.fl) s.fsrc = 'verified';
+      }
     }
   }
   return { cfg, stations, national };
