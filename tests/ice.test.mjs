@@ -2,18 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { stationRowHeight, swipeDirection } from '../public/js/library.js';
 
-test('the iPhone list can show eight national or six local stations with playback controls', () => {
-  for (const [height, national, count] of [[564, true, 8], [513, false, 6]]) {
-    const row = stationRowHeight(height, 376, national);
+test('the iPhone list can show eight national or eight local stations cleanly', () => {
+  for (const [height, national, count] of [[564, true, 8], [520, false, 8]]) {
+    const row = stationRowHeight(height, 402, national);
     assert.ok(row * count <= height);
-    assert.ok(height - row * count < 1);
+    assert.ok(row >= 64 && row <= 70);
   }
 });
 
 test('narrow screens leave room for wrapping without shrinking touch targets', () => {
-  assert.equal(stationRowHeight(320, 306, false), 106.65625);
+  assert.ok(stationRowHeight(320, 306, false) >= 84);
   assert.ok(stationRowHeight(40, 300, true) >= 64);
-  assert.ok(stationRowHeight(40, 300, false) >= 77);
+  assert.ok(stationRowHeight(40, 300, false) >= 84);
 });
 
 test('horizontal swipes change station, taps and vertical gestures do not', () => {

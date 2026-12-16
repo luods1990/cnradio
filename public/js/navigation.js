@@ -133,6 +133,12 @@ export const head = (title, other = '') =>
   '</h2>' +
   other +
   '</div>';
+export const topTitle = (title, other = '') =>
+  '<div class="top top-unified"><h2>' +
+  esc(title) +
+  '</h2><div class="tools">' +
+  other +
+  '</div></div>';
 export function field(ph, query) {
   return (
     '<div class="sbox flex">' +

@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://ytcast.radio.cn" crossorigin>
 <link rel="preconnect" href="https://lhttp-hw.qtfm.cn" crossorigin>
 <meta name="description" content="在线收听全国调频（FM）和中波（AM）广播电台">
-<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#e2efff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1320" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e1effe" media="(prefers-color-scheme: light)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="全国电台">
@@ -23,16 +23,17 @@
 <header id="header"></header>
 <div id="picker" class="hide"></div>
 <main id="list" class="content" aria-live="polite"></main>
-<div class="mini hide" id="mini">
-  <button class="mini-body" id="miniOpen"><img id="miniImg" alt=""><span id="clockBadge" hidden aria-hidden="true"></span><div><b id="miniName"></b><small><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="miniSub"></span></small></div></button>
-  <div class="mini-ctrl">
-    <button class="skip" id="miniPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6V6zm10 0-8 6 8 6V6z"/></svg></button>
-    <button class="pp" id="miniPP" aria-label="播放/暂停"></button>
-    <button class="skip" id="miniNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6V6zM3 6l8 6-8 6V6z"/></svg></button>
+<div id="bottomDock" class="bottom-dock">
+  <div class="mini hide" id="mini">
+    <button class="mini-body" id="miniOpen"><img id="miniImg" alt=""><span id="clockBadge" hidden aria-hidden="true"></span><div><b id="miniName"></b><small><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="miniSub"></span></small></div></button>
+    <div class="mini-ctrl">
+      <button class="skip" id="miniPrev" aria-label="上一台"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6V6zm10 0-8 6 8 6V6z"/></svg></button>
+      <button class="pp" id="miniPP" aria-label="播放/暂停"></button>
+      <button class="skip" id="miniNext" aria-label="下一台"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6V6zM3 6l8 6-8 6V6z"/></svg></button>
+    </div>
   </div>
+  <nav id="foot" aria-label="主导航"></nav>
 </div>
-
-<nav id="foot" aria-label="主导航"></nav>
 <div id="fly"></div>
 <div id="alphaBubble" hidden aria-hidden="true"></div>
 <div id="undo" role="status" hidden>已清空最近收听<button data-act="undo">撤销</button></div>

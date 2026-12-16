@@ -1,7 +1,7 @@
 import { Player } from './player.js';
 import { prefetchYunting, enrichStationUrls, yuntingUrlsFor } from './yunting.js';
 import { adjacent, uniqueStations, readPosition, restorePosition, filterCity, stationRowHeight, swipeDirection } from './library.js';
-import { esc, shortCity, icon, btn, bindIndex, nav, regionBar, top, picker, head, pop, field } from './navigation.js';
+import { esc, shortCity, icon, btn, bindIndex, nav, regionBar, top, topTitle, picker, head, pop, field } from './navigation.js';
 
 /* ---------- tiny helpers ---------- */
 const $ = s => document.querySelector(s);
@@ -28,7 +28,38 @@ const ICON = {
   radio: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2a2f3a"/><rect x="12" y="24" width="40" height="26" rx="5" fill="#e8553f"/><circle cx="24" cy="37" r="7" fill="#2a2f3a"/><rect x="35" y="32" width="12" height="3" rx="1.5" fill="#fff"/><rect x="35" y="39" width="12" height="3" rx="1.5" fill="#fff"/><path d="M20 24 44 12" stroke="#c9ced8" stroke-width="3" stroke-linecap="round"/></svg>'),
   cnr: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#c82820"/><circle cx="32" cy="32" r="20" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"/><text x="32" y="38" text-anchor="middle" fill="#fff" font-family="-apple-system,PingFang SC,sans-serif" font-size="18" font-weight="700">央广</text></svg>'),
 };
-const fallbackImg = s => s?.p === '中央台' ? ICON.cnr : ICON.radio;
+const CNR_BADGES = {
+  'cnr-zgzs': ['CNR 1', '#C82820'],
+  'cnr-jjzs': ['CNR 2', '#D97706'],
+  'cnr-yyzs': ['CNR 3', '#7C3AED'],
+  'cnr-jdyy': ['CNR 4', '#0F766E'],
+  'cnr-thzs': ['CNR 5', '#0284C7'],
+  'cnr-szzs': ['CNR 6', '#B45309'],
+  'cnr-dwqzs': ['CNR 7', '#2563EB'],
+  'cnr-mzzs': ['CNR 8', '#059669'],
+  'cnr-wyzs': ['CNR 9', '#9333EA'],
+  'cnr-lnzs': ['CNR 10', '#C2410C'],
+  'cnr-zygb': ['CNR 11', '#9A3412'],
+  'cnr-wygb': ['CNR 13', '#4F46E5'],
+  'cnr-xgzs': ['CNR 14', '#BE123C'],
+  'cnr-xczs': ['CNR 16', '#15803D'],
+  'cnr-hygb': ['CNR 17', '#1D4ED8'],
+  'cnr-nhzs': ['CMG', '#0369A1'],
+};
+const cnrBadgeCache = {};
+function cnrBadgeImg(s) {
+  const spec = s?.id && CNR_BADGES[s.id];
+  if (!spec) return ICON.cnr;
+  if (!cnrBadgeCache[s.id]) {
+    const [code, bg] = spec;
+    const fs = code.length >= 6 ? 13.5 : 15.5;
+    cnrBadgeCache[s.id] = 'data:image/svg+xml,' + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="${bg}"/><text x="32" y="37" text-anchor="middle" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,sans-serif" font-size="${fs}" font-weight="800" letter-spacing="-0.3">${code}</text></svg>`
+    );
+  }
+  return cnrBadgeCache[s.id];
+}
+const fallbackImg = s => s?.p === '中央台' ? cnrBadgeImg(s) : ICON.radio;
 const coverOf = s => s?.img || fallbackImg(s);
 function setImg(el, s) { el.onerror = () => { el.onerror = null; el.src = fallbackImg(s); }; el.src = coverOf(s); }
 const qtIdOf = s => (s?.id && /^qt(\d+)$/.test(s.id)) ? s.id.slice(2) : null;
@@ -334,9 +365,11 @@ function row(s, opts = {}) {
       ${isPlaying ? '<div class="eq"><i></i><i></i><i></i></div>' : ''}
     </div>
     <div class="meta">
-      <b>${esc(s.n)}</b>
-      <small class="freq">${esc(metaLine)}${s.warn ? (metaLine ? ' · ' : '') + '<span class="warn">信号不稳</span>' : ''}</small>
-      <small class="np${opts.hitNp && np ? ' hit' : ''}">${np ? '正在播：' + esc(np) : ''}</small>
+      <div class="row-title"><b>${esc(s.n)}</b>${s.warn ? '<span class="warn-pill">信号不稳</span>' : ''}</div>
+      <div class="row-sub">
+        <small class="freq">${esc(metaLine)}</small>
+        <small class="np${opts.hitNp && np ? ' hit' : ''}">${np ? '正在播：' + esc(np) : ''}</small>
+      </div>
     </div>
     <button class="fav${fav ? ' on' : ''}" data-fav="${esc(s.id)}" aria-pressed="${fav}" aria-label="${fav ? '取消收藏' : '收藏'}${esc(s.n)}">${ICON.heart}</button>
   </div>`;
@@ -496,6 +529,7 @@ function updateMini() {
   $('#miniSub').textContent = st || (S.nowplaying[s.id] ? '正在播：' + S.nowplaying[s.id] : '') || freqLine(s) || '直播中';
   $('#miniPP').innerHTML = ppIcon();
   syncMiniExtras();
+  syncDockHeight();
 }
 function updateFull() {
   const s = S.current; if (!s) return;
@@ -731,8 +765,6 @@ function undoRecent() {
   if (page === 'recent' || (page === 'search' && !query)) render(false);
 }
 function resultHtml(list) {
-  const count = $('#libraryCount');
-  if (count) count.textContent = list.length;
   const more = $('[data-act="more"]');
   if (more) more.hidden = !list.length;
   let title = '';
@@ -747,15 +779,15 @@ function resultHtml(list) {
       (page === 'cat' ? btn('refresh', '刷新节目', 'sec-act') : '') +
       '</div>'
     : '';
-  const hint =
+  const emptyBlock =
     page === 'recent'
-      ? '收听过的电台会显示在这里'
+      ? '<div class="empty-state"><div class="empty-ic">' + ICON.clock + '</div><h4>还没有收听记录</h4><p>听过的电台会自动记在这里，方便下次一键续听</p>' + btn('home', '去逛逛电台', 'empty-cta') + '</div>'
       : page === 'favorites'
-        ? '点电台旁的爱心，收藏常听的电台'
-        : '暂无匹配的电台';
+        ? '<div class="empty-state"><div class="empty-ic">' + ICON.heartLine + '</div><h4>暂无收藏电台</h4><p>轻点任意电台右侧的爱心，即可加入常听清单</p>' + btn('home', '去逛逛电台', 'empty-cta') + '</div>'
+        : '<div class="empty">暂无匹配的电台</div>';
   const opts = { showProv: page === 'cat' || (page === 'search' && !!query), hitNp: page === 'cat' };
   return (
-    section + (list.length ? list.map((s) => row(s, opts)).join('') : '<div class="empty">' + hint + '</div>')
+    section + (list.length ? list.map((s) => row(s, opts)).join('') : emptyBlock)
   );
 }
 function updateScope() {
@@ -839,30 +871,32 @@ function draw() {
     page === 'cat'
       ? icon('search', '搜索电台', 'search', 21, 'other')
       : page === 'recent'
-        ? icon('more', '更多选项', 'more', 23, 'other')
+        ? btn('more', '清空', 'clear-pill', '清空最近收听')
         : page === 'regions'
           ? icon('pin', '定位当前地区', 'locate', 20, 'other')
           : '';
+  const isTopTab = page === 'recent' || page === 'favorites';
   $('#header').innerHTML =
     page === 'home'
       ? top(local) + (local ? '<div id="scope"></div>' : '')
-      : head(title, other) +
-        (isPicker() || page === 'search'
-          ? field(
-              page === 'regions'
-                ? '搜索省份或地区'
-                : page === 'city'
-                  ? '搜索城市或分组'
-                  : '搜索台名、频率、城市、正在播节目',
-              query,
-            )
-          : '');
-  if (page === 'recent' || page === 'favorites')
-    $('#header h2').insertAdjacentHTML('beforeend', '<span id="libraryCount"></span>');
+      : isTopTab
+        ? topTitle(title, other)
+        : head(title, other) +
+          (isPicker() || page === 'search'
+            ? field(
+                page === 'regions'
+                  ? '搜索省份或地区'
+                  : page === 'city'
+                    ? '搜索城市或分组'
+                    : '搜索台名、频率、城市、正在播节目',
+                query,
+              )
+            : '');
   $('#picker').classList.toggle('hide', !isPicker());
   if (isPicker()) drawPicker();
   else $('#picker').replaceChildren();
   $('#foot').innerHTML = ['home', 'recent', 'favorites'].includes(page) ? nav(page) : '';
+  syncDockHeight();
   scrollBox().className = isPicker()
     ? 'hide'
     : 'content ' + (page === 'home' ? (local ? 'localRows' : 'national') : '');
@@ -998,29 +1032,47 @@ function locate() {
   }, () => toast('定位失败，请手动选择'), { timeout: 10000, maximumAge: 3600e3 });
 }
 
+function syncDockHeight() {
+  const dock = $('#bottomDock');
+  if (!dock) return;
+  const h = Math.round(dock.getBoundingClientRect().height);
+  box.style.setProperty('--dock-h', h + 'px');
+}
+
 // Fit whole rows in the actual list area after the player and safe insets take their space.
 function fitRows() {
+  syncDockHeight();
   const list = scrollBox();
   const { width, height } = list.getBoundingClientRect();
   if (!height) return;
-  const size = stationRowHeight(height, width, list.classList.contains('national'));
+  const dockH = parseFloat(box.style.getPropertyValue('--dock-h')) || 0;
+  const usable = Math.max(180, height - dockH);
+  const size = stationRowHeight(usable, width, list.classList.contains('national'));
   list.style.setProperty('--row-height', size + 'px');
 }
 
 function bindViewport() {
   const viewport = window.visualViewport;
+  const isStandalone = window.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone === true;
   const sync = () => {
-    // Safari can resize the visual viewport without resizing the layout viewport.
-    // Leave accessibility zoom to the browser.
-    if (viewport && viewport.scale === 1 && viewport.height > 0) {
+    // In iOS standalone PWA (e.g. iPhone 17), let 100dvh + env(safe-area-inset-*) govern full height
+    // unless a text input is focused (software keyboard open), avoiding bottom safe-area gaps.
+    const typingInput = document.activeElement && /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+    if (viewport && viewport.scale === 1 && viewport.height > 0 && (!isStandalone || typingInput)) {
       box.style.setProperty('--visible-height', viewport.height + 'px');
+    } else if (isStandalone && !typingInput) {
+      box.style.removeProperty('--visible-height');
     }
     fitRows();
   };
   viewport?.addEventListener('resize', sync);
   window.addEventListener('resize', sync);
   window.addEventListener('pageshow', sync);
-  if (window.ResizeObserver) new ResizeObserver(fitRows).observe(scrollBox());
+  if (window.ResizeObserver) {
+    new ResizeObserver(fitRows).observe(scrollBox());
+    const dock = $('#bottomDock');
+    if (dock) new ResizeObserver(syncDockHeight).observe(dock);
+  }
   sync();
 }
 
