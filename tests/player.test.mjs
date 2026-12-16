@@ -157,15 +157,23 @@ test('yunting md5Hex matches Node crypto MD5 and station matcher resolves Hubei 
   assert.equal(md5Hex(''), 'D41D8CD98F00B204E9800998ECF8427E');
 
   const ytList = [
-    { title: '武汉音乐广播' },
-    { title: '襄阳交通广播' },
-    { title: '荆州901交通广播' },
-    { title: '孝昌综合广播 FM96.4' },
+    { contentId: '1', title: '武汉音乐广播' },
+    { contentId: '2', title: '襄阳交通广播' },
+    { contentId: '3', title: '荆州901交通广播' },
+    { contentId: '4', title: '孝昌综合广播 FM96.4' },
+    { contentId: '2008', title: '襄阳综合广播' },
+    { contentId: '1074', title: '深圳新闻频率-先锋898' },
+    { contentId: '488', title: '广东股市广播' },
+    { contentId: '1986', title: '江门旅游音乐广播' },
   ];
   assert.equal(matchYuntingStation('武汉经典音乐广播', ytList)?.title, '武汉音乐广播');
   assert.equal(matchYuntingStation('襄阳交通音乐广播', ytList)?.title, '襄阳交通广播');
   assert.equal(matchYuntingStation('荆州广播电视台90.1汽车广播', ytList)?.title, '荆州901交通广播');
   assert.equal(matchYuntingStation('孝昌964电台', ytList)?.title, '孝昌综合广播 FM96.4');
+  assert.equal(matchYuntingStation('襄阳之声', ytList)?.title, '襄阳综合广播');
+  assert.equal(matchYuntingStation('深圳先锋898', ytList)?.title, '深圳新闻频率-先锋898');
+  assert.equal(matchYuntingStation('投资传媒（股市广播）', ytList)?.title, '广东股市广播');
+  assert.equal(matchYuntingStation('江门旅游之声', ytList)?.title, '江门旅游音乐广播');
 });
 
 test('iOS Safari prioritizes verified HLS ahead of stale MP3 cache without broken ls.qingting.fm', t => {
@@ -206,17 +214,21 @@ test('parallel candidate race skips 0-byte Yunting HLS immediately and promotes 
   const origFetch = Object.getOwnPropertyDescriptor(globalThis, 'fetch');
   t.after(() => { if (origFetch) Object.defineProperty(globalThis, 'fetch', origFetch); });
   const emptyHls = 'https://ytcast.radio.cn/63/radios/10529/index_10529.m3u8?type=1&key=a&time=1';
+  const deadSegHls = 'https://ytcast.radio.cn/84/radios/11029/index_11029.m3u8?type=1&key=c&time=1';
   const liveHls = 'https://ytcast.radio.cn/129/radios/13624/index_13624.m3u8?type=1&key=b&time=1';
   Object.defineProperty(globalThis, 'fetch', {
     configurable: true,
     value: async url => {
       if (url === emptyHls) return new Response('', { status: 200 });
+      if (url === deadSegHls) return new Response('#EXTM3U\n#EXTINF:10,\ndead.ts\n', { status: 200 });
       if (url === liveHls) return new Response('#EXTM3U\n#EXTINF:10,\nseg1.aac\n', { status: 200 });
+      if (url === 'https://ytcast.radio.cn/129/radios/13624/seg1.aac') return new Response('ok', { status: 200 });
       return new Response('', { status: 404 });
     },
   });
   player.audio.hls = 'maybe';
-  player.play({ id: 'qt-test', n: '竞速测试台', u: [emptyHls, liveHls] });
+  player.play({ id: 'qt-test', n: '竞速测试台', u: [emptyHls, deadSegHls, liveHls] });
+  await new Promise(r => setImmediate(r));
   await new Promise(r => setImmediate(r));
   await new Promise(r => setImmediate(r));
   assert.equal(player.currentUrl, liveHls);

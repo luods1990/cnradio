@@ -32,9 +32,35 @@
   "rb9de7cf57",
   "rb9196ed7d",
   "mo-tdm-zh",
-  "mo-tdm-pt"
+  "mo-tdm-pt",
+  "qt15318432",
+  "qt20211692"
  ],
  "reports": [
+  {
+   "issueNumber": 16,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/16",
+   "id": "qt20207776",
+   "name": "黄冈交通音乐广播",
+   "province": "湖北",
+   "reason": "无法播放",
+   "status": "fixed",
+   "source": "github-issue",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "屏蔽 0 字节云听 ID 1949，直连实测可用的 lhttp.qingting.fm"
+  },
+  {
+   "issueNumber": 20,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/20",
+   "id": "qt20211676",
+   "name": "大足人民广播电台",
+   "province": "重庆",
+   "reason": "无法播放",
+   "status": "fixed",
+   "source": "github-issue",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "云听大足人民广播电台（441ms HLS）+ lhttp.qingting.fm 实测可用"
+  },
   {
    "issueNumber": 23,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/23",
@@ -45,10 +71,12 @@
    "note": "",
    "url": "https://ytcast.radio.cn/88/radios/11028/index_11028.m3u8?type=1&key=6a1e52504c4c66067e8d3a877d1f6dc1&time=6b1dec16",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-13T00:53:08.885Z"
+   "reportedAt": "2026-12-13T00:53:08.885Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "云听 HLS 流正常（413ms）并优先 lhttp.qingting.fm，去除失效云听 MP3 分片干扰"
   },
   {
    "issueNumber": 22,
@@ -60,10 +88,12 @@
    "note": "",
    "url": "https://lhttp.qtfm.cn/live/15318405/64k.mp3",
    "error": "The operation is not supported. (https://ytcast.radio.cn/65/radios/13467/index_13467.m3u8?type=1&key=5788841134e66f94dc3f2fd441d35a79&time=6b1cc01d)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-12T03:32:42.588Z"
+   "reportedAt": "2026-12-12T03:32:42.588Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "屏蔽失效云听 ID 3467（404），直连实测可用的 lhttp.qingting.fm / lhttp-hw.qtfm.cn"
   },
   {
    "issueNumber": 21,
@@ -75,10 +105,12 @@
    "note": "",
    "url": "https://lhttp.qtfm.cn/live/15318480/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-12T03:32:31.751Z"
+   "reportedAt": "2026-12-12T03:32:31.751Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "优化蜻蜓节点顺序（优先 lhttp.qingting.fm）与并行竞速窗口，双节点实测可用"
   },
   {
    "issueNumber": 19,
@@ -90,10 +122,12 @@
    "note": "",
    "url": "https://lhttp-hw.qtfm.cn/live/20211692/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "hidden",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-12T03:32:07.636Z"
+   "reportedAt": "2026-12-12T03:32:07.636Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "蜻蜓三节点均无流且无可用 CORS 官方源，已下架"
   },
   {
    "issueNumber": 18,
@@ -105,10 +139,12 @@
    "note": "",
    "url": "https://lhttp.qingting.fm/live/20500108/64k.mp3",
    "error": "The operation is not supported. (https://ytcast.radio.cn/133/radios/13700/index_13700.m3u8?type=1&key=24df2b908c71108735e8c4ec16f20641&time=6b1a8704)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-10T11:17:32.355Z"
+   "reportedAt": "2026-12-10T11:17:32.355Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "云听 HLS 13700 实测可用（466ms，64KB 音频分片），放宽竞速窗口优先切换"
   },
   {
    "issueNumber": 17,
@@ -120,10 +156,12 @@
    "note": "",
    "url": "https://lhttp-hw.qtfm.cn/live/1301/64k.mp3",
    "error": "The operation is not supported. (https://ytcastmp3.radio.cn/88/stream_11948.mp3?type=1&key=514ebbadab8be0c5973eeae0cf7229b0&time=6b1a8704)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-10T11:16:59.338Z"
+   "reportedAt": "2026-12-10T11:16:59.338Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "屏蔽 0 字节云听 ID 1948，直连实测可用蜻蜓源"
   },
   {
    "issueNumber": 15,
@@ -135,10 +173,12 @@
    "note": "",
    "url": "https://ytcast.radio.cn/84/radios/11029/index_11029.m3u8?type=1&key=0b9c2b6b2b2245d2aa798ef87d4d253f&time=6b1a8704",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-10T11:16:44.987Z"
+   "reportedAt": "2026-12-10T11:16:44.987Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "屏蔽分片 404 的云听 ID 1029，新增 HLS 分片实测校验，直连可用蜻蜓双节点"
   },
   {
    "issueNumber": 14,
@@ -150,10 +190,12 @@
    "note": "",
    "url": "https://lhttp.qingting.fm/live/5022064/64k.mp3",
    "error": "The operation is not supported. (https://ytcastmp3.radio.cn/88/stream_21039.mp3?type=1&key=7b3d1c12ecce666acf466434ce57dbca&time=6b1a8704)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-10T11:16:22.387Z"
+   "reportedAt": "2026-12-10T11:16:22.387Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "屏蔽 0 字节云听 ID 1039，优先 lhttp.qingting.fm 实测可用"
   },
   {
    "issueNumber": 13,
@@ -165,10 +207,12 @@
    "note": "",
    "url": "https://lhttp.qingting.fm/live/20567/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-10T11:16:06.840Z"
+   "reportedAt": "2026-12-10T11:16:06.840Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "三路蜻蜓源均实测可用，优化优先节点顺序"
   },
   {
    "issueNumber": 12,
@@ -180,10 +224,12 @@
    "note": "",
    "url": "https://lhttp.qtfm.cn/live/1295/64k.mp3",
    "error": "The operation is not supported. (https://ytcast.radio.cn/129/radios/220532/index_220532.m3u8?type=1&key=88dc9ef28c9f8ce8370059ca197a31a2&time=6b1a8704)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-10T11:15:51.652Z"
+   "reportedAt": "2026-12-10T11:15:51.652Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "屏蔽 0 字节云听 ID 532，补充央广卫星官方 HLS 源（satellitepull.cnr.cn/live/wx32hubjjgb）"
   },
   {
    "issueNumber": 11,
@@ -195,10 +241,12 @@
    "note": "",
    "url": "https://lhttp.qtfm.cn/live/3964/64k.mp3",
    "error": "The operation was aborted. (https://lhttp-hw.qtfm.cn/live/3964/64k.mp3)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-10T11:11:55.664Z"
+   "reportedAt": "2026-12-10T11:11:55.664Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "移除失效高码率空流，优先云听 13432 低延迟 HLS（430ms）及 lhttp.qingting.fm"
   },
   {
    "issueNumber": 10,
@@ -210,10 +258,12 @@
    "note": "",
    "url": "https://lhttp.qtfm.cn/live/1296/64k.mp3",
    "error": "The operation is not supported. (https://ytcast.radio.cn/128/radios/40534/index_40534.m3u8?type=1&key=5e2ccd2a01990b89ef2dca93d77c6b54&time=6b195b8e)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:54:55.026Z"
+   "reportedAt": "2026-12-09T13:54:55.026Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "屏蔽 0 字节云听 ID 534，补充央广卫星官方 HLS 源（satellitepull.cnr.cn/live/wx32hubyygb）"
   },
   {
    "issueNumber": 9,
@@ -225,10 +275,12 @@
    "note": "",
    "url": "https://lhttp.qingting.fm/live/1283/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:52:38.514Z"
+   "reportedAt": "2026-12-09T13:52:38.514Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "新增云听别名映射（江门旅游之声→江门旅游音乐广播），362ms 官方 HLS 实测可用"
   },
   {
    "issueNumber": 8,
@@ -240,10 +292,12 @@
    "note": "",
    "url": "https://lhttp-hw.qtfm.cn/live/5061/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:52:17.041Z"
+   "reportedAt": "2026-12-09T13:52:17.041Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "云听 13370 官方 HLS（283ms）+ 蜻蜓双节点实测可用，优化优先顺序"
   },
   {
    "issueNumber": 7,
@@ -255,10 +309,12 @@
    "note": "",
    "url": "https://lhttp-hw.qtfm.cn/live/15318432/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "hidden",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:51:46.323Z"
+   "reportedAt": "2026-12-09T13:51:46.323Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "蜻蜓三节点全断、云听分片 404 且无可用 CORS 官方源，已下架"
   },
   {
    "issueNumber": 6,
@@ -270,10 +326,12 @@
    "note": "",
    "url": "https://lhttp.qtfm.cn/live/1270/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:51:13.010Z"
+   "reportedAt": "2026-12-09T13:51:13.010Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "新增云听别名映射（深圳先锋898→深圳新闻频率-先锋898），409ms 官方 HLS 实测可用"
   },
   {
    "issueNumber": 5,
@@ -285,10 +343,12 @@
    "note": "",
    "url": "https://lhttp-hw.qtfm.cn/live/4847/64k.mp3",
    "error": "startup timeout (https://lhttp.qtfm.cn/live/4847/64k.mp3)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:50:57.966Z"
+   "reportedAt": "2026-12-09T13:50:57.966Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "补充央广卫星官方 HLS 源（70ms）并新增云听别名（广东股市广播 373ms）"
   },
   {
    "issueNumber": 4,
@@ -300,10 +360,12 @@
    "note": "",
    "url": "https://lhttp-hw.qtfm.cn/live/20500227/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:49:11.616Z"
+   "reportedAt": "2026-12-09T13:49:11.616Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "调整蜻蜓默认节点顺序，优先 lhttp.qingting.fm（实测可用）"
   },
   {
    "issueNumber": 3,
@@ -315,10 +377,12 @@
    "note": "",
    "url": "https://lhttp.qingting.fm/live/20500204/64k.mp3",
    "error": "",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:48:53.749Z"
+   "reportedAt": "2026-12-09T13:48:53.749Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "调整蜻蜓默认节点顺序，优先 lhttp.qingting.fm（实测可用）"
   },
   {
    "issueNumber": 2,
@@ -330,10 +394,12 @@
    "note": "",
    "url": "https://lhttp-hw.qtfm.cn/live/1307/64k.mp3",
    "error": "startup timeout (https://lhttp-hw.qtfm.cn/live/1307/64k.mp3)",
-   "status": "open",
+   "status": "fixed",
    "source": "github-issue",
    "reportedBy": "luods1990",
-   "reportedAt": "2026-12-09T13:47:48.863Z"
+   "reportedAt": "2026-12-09T13:47:48.863Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "新增云听别名映射（襄阳之声→襄阳综合广播），315ms 官方 HLS 实测可用"
   },
   {
    "id": "rbaa42fb46",
@@ -343,9 +409,11 @@
    "note": "",
    "url": "https://liveplay.ycrmt.cn/fm/qct.m3u8",
    "error": "hls manifestLoadError (https://liveplay.ycrmt.cn/fm/qct.m3u8)",
-   "status": "open",
+   "status": "hidden",
    "source": "local-app",
-   "reportedAt": "2026-12-06T06:49:37.877Z"
+   "reportedAt": "2026-12-06T06:49:37.877Z",
+   "resolvedAt": "2026-12-16T07:12:00.000Z",
+   "resolution": "官方 HLS 分片缺失 CORS，构建时已自动剔除"
   }
  ]
 }

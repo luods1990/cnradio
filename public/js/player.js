@@ -14,7 +14,7 @@ const LAST_GOOD_KEY = 'cnradio.lastGoodStream';
 const LAST_GOOD_MAX_AGE = 24 * 60 * 60 * 1000;
 const IS_HLS = /\.m3u8(?:[?#]|$)/i;
 const SIGNED_EPHEMERAL = /[?&](?:key|time|auth_key)=/i;
-const RACE_HOSTS = /^https:\/\/(?:ytcast(?:mp3)?\.radio\.cn|lhttp(?:-hw)?\.(?:qtfm\.cn|qingting\.fm)|(?:satellitepull|ngcdn\d+)\.cnr\.cn)\//i;
+const RACE_HOSTS = /^https:\/\/(?:ytcast(?:mp3)?\.radio\.cn|lhttp(?:-hw)?\.(?:qtfm\.cn|qingting\.fm)|(?:satellitepull|ngcdn\d+)\.cnr\.cn|[^/]+\.cjyun\.org|liveplay\.ycrmt\.cn)\//i;
 
 function isAppleMobile() {
   if (typeof navigator === 'undefined') return false;
@@ -60,7 +60,15 @@ async function probeStream(url, signal) {
   if (isHls) {
     const text = await res.text();
     const ok = text.includes('#EXTM3U') && (/#EXTINF|#EXT-X-STREAM-INF/.test(text));
-    return { ok, dead: !ok, isHls: true };
+    if (!ok) return { ok: false, dead: true, isHls: true };
+    const segLine = text.split(/\r?\n/).map(l => l.trim()).find(l => l && !l.startsWith('#'));
+    if (segLine && !/#EXT-X-STREAM-INF/.test(text)) {
+      const segUrl = new URL(segLine, res.url || url).href;
+      const segRes = await fetch(segUrl, { signal, cache: 'no-store' });
+      segRes.body?.cancel().catch(() => {});
+      if (!segRes.ok) return { ok: false, dead: segRes.status >= 400, isHls: true };
+    }
+    return { ok: true, dead: false, isHls: true };
   }
   if (!res.body?.getReader) return { ok: true, dead: false, isHls: false };
   const reader = res.body.getReader();
@@ -287,7 +295,7 @@ export class Player extends EventTarget {
   _raceCandidates(tok) {
     if (this._raced || this.urls.length < 2 || typeof fetch !== 'function' || typeof AbortController === 'undefined') return;
     const indices = [];
-    for (let i = 0; i < this.urls.length && indices.length < 5; i++) {
+    for (let i = 0; i < this.urls.length && indices.length < 8; i++) {
       if (RACE_HOSTS.test(this.urls[i])) indices.push(i);
     }
     if (indices.length < 2) return;

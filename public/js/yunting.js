@@ -6,6 +6,14 @@ const YT_API = 'https://ytmsout.radio.cn/web/appBroadcast/list';
 const YT_KEY = 'f0fc4c668392f9f9a447e48584c214ee';
 const CACHE_TTL_MS = 15 * 60 * 1000;
 const SKIP_CODES = new Set(['710000', '810000', '820000']);
+// Confirmed broken Yunting channels (0-byte .m3u8 or 404 .ts segments) so they never block live backups.
+const BROKEN_YT_IDS = new Set(['532', '534', '1029', '1039', '1645', '1948', '1949', '3467']);
+const STATION_ALIASES = {
+  '襄阳之声': '襄阳综合广播',
+  '深圳先锋898': '深圳新闻频率-先锋898',
+  '投资传媒（股市广播）': '广东股市广播',
+  '江门旅游之声': '江门旅游音乐广播',
+};
 
 const cache = new Map();     // ytCode -> { at, list }
 const inflight = new Map();  // ytCode -> Promise<Array>
@@ -75,8 +83,8 @@ export function normStationName(s) {
 }
 
 function extractUrls(entry) {
-  if (!entry) return [];
-  const raw = [entry.playUrlLow, entry.mp3PlayUrlLow, entry.mp3PlayUrlHigh, entry.playUrlHigh]
+  if (!entry || BROKEN_YT_IDS.has(String(entry.contentId || ''))) return [];
+  const raw = [entry.playUrlLow, entry.playUrlHigh, entry.mp3PlayUrlLow]
     .filter(u => typeof u === 'string' && /^https?:\/\//i.test(u))
     .map(u => u.replace(/^http:\/\//i, 'https://'));
   const hls = raw.filter(u => /\.m3u8(?:[?#]|$)/i.test(u));
@@ -125,6 +133,11 @@ export function prefetchYunting(provCode) {
 
 export function matchYuntingStation(stationName, ytList) {
   if (!stationName || !Array.isArray(ytList) || !ytList.length) return null;
+  const alias = STATION_ALIASES[stationName];
+  if (alias) {
+    const byAlias = ytList.find(y => y.title === alias);
+    if (byAlias) return byAlias;
+  }
   const exact = ytList.find(y => y.title === stationName);
   if (exact) return exact;
   const n1 = normStationName(stationName);

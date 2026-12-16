@@ -3,9 +3,9 @@
 import { p, readJSON, parseFreqs } from './lib.mjs';
 
 export const qtUrls = id => [
-  `https://lhttp.qtfm.cn/live/${id}/64k.mp3`,
-  `https://lhttp-hw.qtfm.cn/live/${id}/64k.mp3`,
   `https://lhttp.qingting.fm/live/${id}/64k.mp3`,
+  `https://lhttp-hw.qtfm.cn/live/${id}/64k.mp3`,
+  `https://lhttp.qtfm.cn/live/${id}/64k.mp3`,
 ];
 
 const uniq = a => [...new Set(a)].sort((x, y) => x - y);

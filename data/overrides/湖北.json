@@ -3,8 +3,8 @@
  "stations": {
   "1303":     {"city": "省台", "am": [846, 1440], "extraUrls": ["https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8"]},
   "1291":     {"city": "省台", "fm": [92.7], "am": [684, 945, 1179], "extraUrls": ["https://satellitepull.cnr.cn/live/wx32hubctjtgb/playlist.m3u8"], "note": "AM684 荆门转播、945 荆州转播"},
-  "1295":     {"city": "省台", "am": [1125]},
-  "1296":     {"city": "省台"},
+  "1295":     {"city": "省台", "am": [1125], "extraUrls": ["https://satellitepull.cnr.cn/live/wx32hubjjgb/playlist.m3u8"]},
+  "1296":     {"city": "省台", "extraUrls": ["https://satellitepull.cnr.cn/live/wx32hubyygb/playlist.m3u8"]},
   "5021868":  {"city": "省台"},
   "1301":     {"am": [900]},
   "4665":     {"fm": [89.6], "am": [603]},
@@ -22,6 +22,21 @@
  "relays": [
   {"id": "cnr-zgzs", "am": [639, 1035], "note": "襄阳 639 / 武汉、宜昌 1035"},
   {"id": "cnr-jjzs", "am": [720]}
+ ],
+ "extraStations": [
+  {
+   "id": "hb-chibi",
+   "name": "赤壁人民广播电台",
+   "city": "咸宁市",
+   "cat": ["综合台"],
+   "fm": [102.7],
+   "am": [1341],
+   "desc": "赤壁市融媒体中心综合广播（赤壁之声 FM 102.7 / AM 1341）",
+   "urls": [
+    "https://chibi-live21.cjyun.org/10138/s10138-CBFM01.m3u8?auth_key=1830268799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-8cbb986357afbbbba3571e8068585725"
+   ],
+   "audience": 180000
+  }
  ],
  "hide": []
 }
