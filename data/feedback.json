@@ -38,6 +38,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 26,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/26",
+   "id": "qt5022064",
+   "name": "孝感新闻综合广播",
+   "province": "湖北",
+   "reason": "卡顿断流",
+   "note": "",
+   "url": "https://lhttp.qingting.fm/live/5022064/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-16T15:30:43.159Z"
+  },
+  {
    "issueNumber": 25,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/25",
    "id": "qt20211577",
