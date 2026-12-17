@@ -38,6 +38,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 28,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/28",
+   "id": "qt1188",
+   "name": "晋城新闻综合广播FM1072",
+   "province": "山西",
+   "reason": "卡顿断流",
+   "note": "",
+   "url": "https://lhttp.qingting.fm/live/1188/64k.mp3",
+   "error": "",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-17T14:40:30.787Z"
+  },
+  {
    "issueNumber": 27,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/27",
    "id": "qt20211679",
