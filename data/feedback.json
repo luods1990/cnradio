@@ -38,6 +38,21 @@
  ],
  "reports": [
   {
+   "issueNumber": 29,
+   "issueUrl": "https://github.com/luods1990/cnradio/issues/29",
+   "id": "qt5022397",
+   "name": "FM100.7咸阳人民广播电台",
+   "province": "陕西",
+   "reason": "卡顿断流",
+   "note": "",
+   "url": "https://lhttp.qtfm.cn/live/5022397/64k.mp3",
+   "error": "startup timeout (https://lhttp-hw.qtfm.cn/live/5022397/64k.mp3)",
+   "status": "open",
+   "source": "github-issue",
+   "reportedBy": "luods1990",
+   "reportedAt": "2026-12-24T14:11:41.069Z"
+  },
+  {
    "issueNumber": 28,
    "issueUrl": "https://github.com/luods1990/cnradio/issues/28",
    "id": "qt1188",
