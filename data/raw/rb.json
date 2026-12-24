@@ -1,7 +1,7 @@
 {
  "source": "radio-browser.info",
- "fetchedAt": "2026-12-23T00:33:37.256Z",
- "cnCount": 1559,
+ "fetchedAt": "2026-12-24T00:28:22.828Z",
+ "cnCount": 1558,
  "twCount": 71,
  "hkCount": 58,
  "moCount": 18,
@@ -15,18 +15,18 @@
    "tags": "news",
    "codec": "MP3",
    "bitrate": 0,
-   "votes": 4
+   "votes": 9
   },
   {
-   "uuid": "8cf69c8e-0d32-4f6c-ac83-2e7c3acf4349",
-   "name": "KBS韩国国际广播电台",
-   "url": "https://api.xmgspace.me/api/kbs-stream/",
-   "cover": "https://media2.fishtank.my/stations/astro-kbs-world/updated/square_md.png",
-   "state": "Beijing Shi",
-   "tags": "international",
-   "codec": "AAC",
-   "bitrate": 128,
-   "votes": 4
+   "uuid": "ab0cc7f6-df03-4923-ac83-f4a7d8c55916",
+   "name": "国际新闻",
+   "url": "https://lhttp.qtfm.cn/live/20500172/64k.mp3",
+   "cover": "https://pic.qtfm.cn/sso/48/1678171152584_a6BwhQSVz.png",
+   "state": "",
+   "tags": "information,news",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 8
   },
   {
    "uuid": "a09db942-832d-4932-8c05-494e17dc37e0",
@@ -37,7 +37,51 @@
    "tags": "music",
    "codec": "UNKNOWN",
    "bitrate": 0,
-   "votes": 4
+   "votes": 8
+  },
+  {
+   "uuid": "7f0d6d5c-7707-4812-bbc1-a44eb9ccc74a",
+   "name": "怀旧音乐广播",
+   "url": "https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8",
+   "cover": "",
+   "state": "Anhui Sheng",
+   "tags": "89.5,895,music,地方台,怀旧,音乐",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 6
+  },
+  {
+   "uuid": "8cf69c8e-0d32-4f6c-ac83-2e7c3acf4349",
+   "name": "KBS韩国国际广播电台",
+   "url": "https://api.xmgspace.me/api/kbs-stream/",
+   "cover": "https://media2.fishtank.my/stations/astro-kbs-world/updated/square_md.png",
+   "state": "Beijing Shi",
+   "tags": "international",
+   "codec": "AAC",
+   "bitrate": 128,
+   "votes": 6
+  },
+  {
+   "uuid": "984551df-e095-4ace-aa81-d86580f12749",
+   "name": "CCTV-13 新闻（伴音）",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 6
+  },
+  {
+   "uuid": "24711f7f-8ff5-4141-8e0f-ab17f3da1b89",
+   "name": "怀集音乐之声",
+   "url": "https://lhttp.qingting.fm/live/4804/64k.mp3",
+   "cover": "",
+   "state": "Guangdong Sheng",
+   "tags": "music",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 6
   },
   {
    "uuid": "be3f02ca-57fc-46d5-bc11-e4471c132fb3",
@@ -51,13 +95,35 @@
    "votes": 3
   },
   {
-   "uuid": "ab0cc7f6-df03-4923-ac83-f4a7d8c55916",
-   "name": "国际新闻",
-   "url": "https://lhttp.qtfm.cn/live/20500172/64k.mp3",
-   "cover": "https://pic.qtfm.cn/sso/48/1678171152584_a6BwhQSVz.png",
+   "uuid": "ab9c3a36-0f56-4238-beb2-c7527793ca10",
+   "name": "怀集音乐之声(AAC)",
+   "url": "https://ls-hw.qtfm.cn/live/4804/64k.m3u8?format=aac",
+   "cover": "",
+   "state": "Guangdong Sheng",
+   "tags": "music",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 3
+  },
+  {
+   "uuid": "1328e18b-ab1a-4471-a7c4-99bf68d34dbc",
+   "name": "AsiaFM亚洲音乐台(新)",
+   "url": "https://live.xmcdn.com/live/764/64.m3u8",
+   "cover": "https://www.radiotaiwan.tw/favicon.ico",
    "state": "",
-   "tags": "information,news",
-   "codec": "MP3",
+   "tags": "music,pop",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 3
+  },
+  {
+   "uuid": "7478cbd8-9217-4e39-8da7-a0d4385685ce",
+   "name": "CCTV-4中文国际伴音",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "news",
+   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 3
   },
@@ -84,6 +150,39 @@
    "votes": 3
   },
   {
+   "uuid": "0ab8efd5-9110-4fc0-a961-f397d00ea93f",
+   "name": "德云社相声合集",
+   "url": "https://stream.zeno.fm/yqawwmweq8mtv",
+   "cover": "",
+   "state": "",
+   "tags": "crosstalk,entertainment",
+   "codec": "MP3",
+   "bitrate": 128,
+   "votes": 2
+  },
+  {
+   "uuid": "f8df1bbf-be1f-41b8-b187-60ff60a14df6",
+   "name": "恐怖在線（周一至周五23:11）",
+   "url": "https://acast01.kolorboxlab.com/radio/8010/radio.mp3",
+   "cover": "https://www.edmondpoon.com/img/edmondpoon_favicon.png",
+   "state": "Hong Kong SAR",
+   "tags": "storytelling",
+   "codec": "MP3",
+   "bitrate": 128,
+   "votes": 2
+  },
+  {
+   "uuid": "288d0219-4d05-4f5d-8b1d-671bb6c51733",
+   "name": "安徽小说评书广播",
+   "url": "https://lhttp.qtfm.cn/live/1951/64k.mp3",
+   "cover": "",
+   "state": "Anhui Sheng",
+   "tags": "storytelling",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 2
+  },
+  {
    "uuid": "a7aa00ac-6086-49cf-a0c9-e17f3b059fb8",
    "name": "顺德音乐之声（HLS）",
    "url": "https://ls-hw.qtfm.cn/live/20500150/64k.m3u8?format=aac",
@@ -106,17 +205,6 @@
    "votes": 2
   },
   {
-   "uuid": "7f0d6d5c-7707-4812-bbc1-a44eb9ccc74a",
-   "name": "怀旧音乐广播",
-   "url": "https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8",
-   "cover": "",
-   "state": "Anhui Sheng",
-   "tags": "89.5,895,music,地方台,怀旧,音乐",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 2
-  },
-  {
    "uuid": "c114d020-1733-4ba0-80e2-a095257118aa",
    "name": "军事新闻",
    "url": "https://rscdn.ajmide.com/r_3124/nglive_3124.m3u8",
@@ -128,21 +216,43 @@
    "votes": 2
   },
   {
-   "uuid": "ab9c3a36-0f56-4238-beb2-c7527793ca10",
-   "name": "怀集音乐之声(AAC)",
-   "url": "https://ls-hw.qtfm.cn/live/4804/64k.m3u8?format=aac",
-   "cover": "",
-   "state": "Guangdong Sheng",
-   "tags": "music",
-   "codec": "UNKNOWN",
+   "uuid": "3398e9a7-40f4-454e-b0ec-de5b56a20270",
+   "name": "德云社相声合集",
+   "url": "https://proxy.breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fyqawwmweq8mtv",
+   "cover": "https://liveonlineradio.net/wp-content/uploads/2025/08/de-yun-she-xiang-sheng-he-ji.jpg",
+   "state": "Tianjin Shi",
+   "tags": "crosstalk,entertainment",
+   "codec": "MP3",
    "bitrate": 0,
    "votes": 2
   },
   {
-   "uuid": "984551df-e095-4ace-aa81-d86580f12749",
-   "name": "CCTV-13 新闻（伴音）",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "cover": "",
+   "uuid": "19e53eff-9f77-4012-a34d-27248383b9ee",
+   "name": "HIT FM台北之音",
+   "url": "https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fhitoradio-ott2b2.cdn.hinet.net%2Fott2b2-hitoradio%2Fn1077%2Fplaylist.m3u8",
+   "cover": "https://www.hitoradio.com/mobile/images/logo.png",
+   "state": "Taiwan Sheng",
+   "tags": "music",
+   "codec": "AAC",
+   "bitrate": 130,
+   "votes": 2
+  },
+  {
+   "uuid": "393397dc-d516-45ad-865a-a609dd6b1f3f",
+   "name": "HardBestFM-Hardcore",
+   "url": "https://fm.hardbest.cn/listen/hardcore/radio.mp3",
+   "cover": "https://fm.hardbest.cn/static/uploads/browser_icon/original.1790605035.png",
+   "state": "",
+   "tags": "hardcore,hardstyle",
+   "codec": "MP3",
+   "bitrate": 192,
+   "votes": 2
+  },
+  {
+   "uuid": "9bc68eed-02fd-456b-b170-b8fcc3f046d5",
+   "name": "80后音悦台",
+   "url": "https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts",
+   "cover": "https://radio5.cn/file/2023/04/2023051012135064.jpeg",
    "state": "",
    "tags": "",
    "codec": "UNKNOWN",
@@ -172,12 +282,12 @@
    "votes": 2
   },
   {
-   "uuid": "24711f7f-8ff5-4141-8e0f-ab17f3da1b89",
-   "name": "怀集音乐之声",
-   "url": "https://lhttp.qingting.fm/live/4804/64k.mp3",
-   "cover": "",
-   "state": "Guangdong Sheng",
-   "tags": "music",
+   "uuid": "246f65be-8b48-4e6c-b643-b42350e8cf8c",
+   "name": "听梦想FM",
+   "url": "https://lhttp-hw.qtfm.cn/live/4917/64k.mp3",
+   "cover": "https://pic.qtfm.cn/2022/0824/20220824093601.png",
+   "state": "Yunnan Sheng",
+   "tags": "internet radio,music",
    "codec": "MP3",
    "bitrate": 0,
    "votes": 2
@@ -194,6 +304,28 @@
    "votes": 2
   },
   {
+   "uuid": "49a3c31b-b635-4af2-94f0-e072d9eab328",
+   "name": "CGTN - English",
+   "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8",
+   "cover": "https://i.imgur.com/rn2H3o8.png",
+   "state": "",
+   "tags": "documentaries,news,variety",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 2
+  },
+  {
+   "uuid": "a96edcea-56a3-462b-9187-68ffd356a12a",
+   "name": "佛山电台真爱946",
+   "url": "https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_46_audio.m3u8",
+   "cover": "https://radio5.cn/file/2023/04/2023051007522824.jpg",
+   "state": "Guangdong Sheng",
+   "tags": "information",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 2
+  },
+  {
    "uuid": "289cf6b5-318d-4176-b91d-6732fc007db4",
    "name": "佛山南海广播",
    "url": "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_42_audio.m3u8",
@@ -205,12 +337,56 @@
    "votes": 2
   },
   {
+   "uuid": "77f888ca-f6fd-464b-8f87-3dec255f65c6",
+   "name": "清晨音乐台(AAC)",
+   "url": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
+   "cover": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg",
+   "state": "Guangxi Zhuangzu Zizhiqu",
+   "tags": "music,pop",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 2
+  },
+  {
+   "uuid": "e87de336-49bb-4f67-887c-ddfb25de6384",
+   "name": "北京新闻广播",
+   "url": "https://lhttp.qtfm.cn/live/339/64k.mp3",
+   "cover": "https://pic.qtfm.cn/2015/0514/2015051417385422.jpg",
+   "state": "Beijing Shi",
+   "tags": "94.5,94.5 fm,am828,news",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 2
+  },
+  {
+   "uuid": "b22f1554-9aa0-4c10-af51-4b159e6990e9",
+   "name": "CNR-1 中国之声",
+   "url": "https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908087306150&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3",
+   "cover": "https://ytmedia.radio.cn/CCYT/202302/09/16/ooaRWbtET4tHDAMFR2023020916528.png",
+   "state": "",
+   "tags": "information,news",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 2
+  },
+  {
    "uuid": "3a8d31da-c145-43b5-961e-33363794d1f9",
    "name": "广东音乐之声(AAC)",
    "url": "https://ls-hw.qtfm.cn/live/1260/64k.m3u8?format=aac",
    "cover": "",
    "state": "Guangdong Sheng",
    "tags": "music",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 2
+  },
+  {
+   "uuid": "948c6e7c-aee1-4d50-87bf-ce338e38e311",
+   "name": "CCTV-2财经伴音",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "tv",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 2
@@ -249,6 +425,17 @@
    "votes": 1
   },
   {
+   "uuid": "60d86e06-ac92-4ff7-82a8-0e337b39d3f4",
+   "name": "say whaaaaaaaaaaaaaaat",
+   "url": "https://stream.zeno.fm/afh4crom56mvv",
+   "cover": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F7P4QCm5D7iRUDLS7BfrENuf_h7RMccH3wYAW0OPAFz8%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FmYjg4NmY4LTI1ZTktNGNlYy04YTI0LWU0NDQ4M2JiMjUzZC9pbWFnZS8_dXBkYXRlZD0xNjcyMjM4NzcwMDAw.webp&w=750&q=100",
+   "state": "Zhejiang Sheng",
+   "tags": "",
+   "codec": "MP3",
+   "bitrate": 128,
+   "votes": 1
+  },
+  {
    "uuid": "e4d04e0a-556b-4f39-8ddf-194c01132a94",
    "name": "PlayFM 89.7",
    "url": "https://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8",
@@ -260,14 +447,14 @@
    "votes": 1
   },
   {
-   "uuid": "0ab8efd5-9110-4fc0-a961-f397d00ea93f",
-   "name": "德云社相声合集",
-   "url": "https://stream.zeno.fm/yqawwmweq8mtv",
+   "uuid": "a1ed4925-64d3-432f-90c8-0604f52b621d",
+   "name": "章丘广播电视台（HLS）",
+   "url": "https://ls-hw.qtfm.cn/live/20212207/64k.m3u8?format=aac",
    "cover": "",
-   "state": "",
-   "tags": "crosstalk,entertainment",
-   "codec": "MP3",
-   "bitrate": 128,
+   "state": "Shandong Sheng",
+   "tags": "public radio",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
    "votes": 1
   },
   {
@@ -282,14 +469,14 @@
    "votes": 1
   },
   {
-   "uuid": "f8df1bbf-be1f-41b8-b187-60ff60a14df6",
-   "name": "恐怖在線（周一至周五23:11）",
-   "url": "https://acast01.kolorboxlab.com/radio/8010/radio.mp3",
-   "cover": "https://www.edmondpoon.com/img/edmondpoon_favicon.png",
-   "state": "Hong Kong SAR",
-   "tags": "storytelling",
+   "uuid": "3fa9f0d8-1cd1-4bc3-9492-50e949d41baa",
+   "name": "爵士乐",
+   "url": "https://ec3.yesstreaming.net:3455/stream",
+   "cover": "https://pic.pngsucai.com/00/84/02/02845c3850e9e036.webp",
+   "state": "Beijing Shi",
+   "tags": "jazz",
    "codec": "MP3",
-   "bitrate": 128,
+   "bitrate": 64,
    "votes": 1
   },
   {
@@ -300,6 +487,39 @@
    "state": "",
    "tags": "lifestyle",
    "codec": "MP3",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "db3e45b9-c393-447b-9f15-613ae678df0c",
+   "name": "CNR-15 中国交通广播甘肃",
+   "url": "https://rscdn.ajmide.com/r_2865/nglive_2865.m3u8",
+   "cover": "https://img-ossimg-qn.ajmide.com/program/1JTNix.png@350w_1l",
+   "state": "Gansu Sheng",
+   "tags": "traffic radio broadcast",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "35b66907-f49b-408b-a593-2b747b02e231",
+   "name": "中国风的歌曲",
+   "url": "https://stream.zeno.fm/ftaareifzcyvv",
+   "cover": "https://zeno.fm/_ipx/_/https://images.zeno.fm/i8lvTJJ4RxTAg2LCFe8whtXQfuLEpneivqCRq1e8qc4/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYmEzMGM5MzItODBmMy00NTljLTkzNjAtYTRjYmYyZTViYzhmL2ltYWdlLz91PTE2OTI0Mjg5ODkwMDA.webp",
+   "state": "",
+   "tags": "music",
+   "codec": "MP3",
+   "bitrate": 128,
+   "votes": 1
+  },
+  {
+   "uuid": "1bfe12c4-e8af-4ed5-991c-a1156f47366a",
+   "name": "CNR-15 中国交通广播河北",
+   "url": "https://rscdn.ajmide.com/r_1968/nglive_1968.m3u8",
+   "cover": "https://ad.cnr.cn/zytj/zgjtgb/20210926/W020211009633560655729.jpg",
+   "state": "Hebei Sheng",
+   "tags": "traffic radio broadcast",
+   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
   },
@@ -381,12 +601,34 @@
    "votes": 1
   },
   {
+   "uuid": "74d2ef6a-8388-4f45-a4f9-b279ebc5c741",
+   "name": "故事广播-阿基米德故事会（HLS）",
+   "url": "https://ls-hw.qtfm.cn/live/20500182/64k.m3u8?format=aac",
+   "cover": "https://pic.qtfm.cn/sso/48/1681194685101_C-GRakvDz.png",
+   "state": "",
+   "tags": "storytelling",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
    "uuid": "a706aaa4-95d0-45a0-8dec-15fb394c6086",
    "name": "南方生活广播（HLS）",
    "url": "https://ls-hw.qtfm.cn/live/468/64k.m3u8?format=aac",
    "cover": "https://m.gdtv.cn/statics/images/logo.png",
    "state": "Guangdong Sheng",
    "tags": "lifestyle",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "680542fa-94b7-4a92-9688-3344c66f843e",
+   "name": "新疆交通广播",
+   "url": "https://live.ximalaya.com/radio-first-page-app/live/987/64.m3u8?transcode=ts",
+   "cover": "https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7caa2f96bdef51fbe096b63a90f?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
+   "state": "Xinjiang Uygur Zizhiqu",
+   "tags": "traffic radio broadcast",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
@@ -436,13 +678,13 @@
    "votes": 1
   },
   {
-   "uuid": "3398e9a7-40f4-454e-b0ec-de5b56a20270",
-   "name": "德云社相声合集",
-   "url": "https://proxy.breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fyqawwmweq8mtv",
-   "cover": "https://liveonlineradio.net/wp-content/uploads/2025/08/de-yun-she-xiang-sheng-he-ji.jpg",
-   "state": "Tianjin Shi",
-   "tags": "crosstalk,entertainment",
-   "codec": "MP3",
+   "uuid": "764949b0-3bf3-46cc-985b-1bfbec8f2d17",
+   "name": "科技情报站",
+   "url": "https://rscdn.ajmide.com/r_3144/nglive_3144.m3u8",
+   "cover": "https://pic.qtfm.cn/sso/48/1679640320463_-BRIJKBBX.png",
+   "state": "",
+   "tags": "internet radio,science",
+   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
   },
@@ -455,6 +697,17 @@
    "tags": "",
    "codec": "MP3",
    "bitrate": 128,
+   "votes": 1
+  },
+  {
+   "uuid": "eefb1d6f-fa4a-4de8-8eff-6ed324cb681c",
+   "name": "CNR-1 中国之声(AAC)",
+   "url": "https://ls-hw.qtfm.cn/live/15318317/64k.m3u8?format=aac",
+   "cover": "https://cnvod.cnr.cn/audio2017/ondemand/media/1100/20210425/1619317448858.jpg",
+   "state": "",
+   "tags": "information,news",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
    "votes": 1
   },
   {
@@ -491,14 +744,25 @@
    "votes": 1
   },
   {
-   "uuid": "19e53eff-9f77-4012-a34d-27248383b9ee",
-   "name": "HIT FM台北之音",
-   "url": "https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fhitoradio-ott2b2.cdn.hinet.net%2Fott2b2-hitoradio%2Fn1077%2Fplaylist.m3u8",
-   "cover": "https://www.hitoradio.com/mobile/images/logo.png",
-   "state": "Taiwan Sheng",
-   "tags": "music",
-   "codec": "AAC",
-   "bitrate": 130,
+   "uuid": "58314387-40dc-4733-b094-a7bb4a7bee1a",
+   "name": "",
+   "url": "https://vip1.fhbf9.com/20210705/eoQxrzxS/index.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "",
+   "codec": "UNKNOWN",
+   "bitrate": 2000,
+   "votes": 1
+  },
+  {
+   "uuid": "72fa86ec-a990-43d6-98f8-ecc6236ea61e",
+   "name": "雨声轻音乐",
+   "url": "https://stream.zeno.fm/689zc32y4x8uv",
+   "cover": "https://zeno.fm/favicon.ico",
+   "state": "",
+   "tags": "ambient,instrumental,relax",
+   "codec": "MP3",
+   "bitrate": 128,
    "votes": 1
   },
   {
@@ -508,6 +772,39 @@
    "cover": "https://ytmedia.radio.cn/CCYT/202302/09/17/j5t4Bt3drpLhkZnDREc2023020917793.png",
    "state": "",
    "tags": "music",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "a9354e1c-92fc-4a7a-9650-fa2d5c208196",
+   "name": "动听音乐台",
+   "url": "https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3",
+   "cover": "https://pic.qtfm.cn/2021/0411/20210411040015.jpeg",
+   "state": "",
+   "tags": "music",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "4c89d9d8-37bd-436a-87a5-f199f2a14a9e",
+   "name": "汕头综合广播",
+   "url": "https://stream.zeno.fm/fjsl1teq6vjuv",
+   "cover": "https://poi.mapbar.com/favicon.ico",
+   "state": "",
+   "tags": "",
+   "codec": "MP3",
+   "bitrate": 128,
+   "votes": 1
+  },
+  {
+   "uuid": "e9878626-2a0c-4ada-bd25-35bb6bf8e5c5",
+   "name": "福建都市生活广播（HLS）",
+   "url": "https://ls-hw.qtfm.cn/live/1736/64k.m3u8?format=aac",
+   "cover": "",
+   "state": "Fujian Sheng",
+   "tags": "98.7,98.7 fm",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
@@ -524,12 +821,45 @@
    "votes": 1
   },
   {
-   "uuid": "9bc68eed-02fd-456b-b170-b8fcc3f046d5",
-   "name": "80后音悦台",
-   "url": "https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts",
-   "cover": "https://radio5.cn/file/2023/04/2023051012135064.jpeg",
-   "state": "",
+   "uuid": "5b9133a9-2fc6-4b96-ab0f-a6338a7938ad",
+   "name": "上海流行音乐广播 动感101 FM101.7",
+   "url": "https://lhttp-hw.qtfm.cn/live/274/64k.mp3",
+   "cover": "",
+   "state": "Shanghai Shi",
    "tags": "",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "fdd2ed7c-1b5d-487b-8e11-9d4032d47484",
+   "name": "东方卫视伴音",
+   "url": "https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8",
+   "cover": "https://www.smg.cn/favicon.ico",
+   "state": "Shanghai Shi",
+   "tags": "",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "85bd17c9-e8ef-436f-9699-5de0d180a56f",
+   "name": "星空电台 STAR RADIO",
+   "url": "https://lhttp-hw.qtfm.cn/live/5022379/64k.mp3",
+   "cover": "https://so1.360tres.com/t017f7678dc1805885e.jpg",
+   "state": "",
+   "tags": "music",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "9d277131-2267-46d4-ac53-eb46ed3d78e4",
+   "name": "CCTV-15音乐伴音",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "music",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
@@ -590,12 +920,34 @@
    "votes": 1
   },
   {
+   "uuid": "fb2650fd-ade5-4045-8b6a-76ece15a00a4",
+   "name": "项城广播-国风国潮105.9",
+   "url": "https://lhttp-hw.qtfm.cn/live/20210757/64k.mp3",
+   "cover": "",
+   "state": "Henan Sheng",
+   "tags": "",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
    "uuid": "1b74f18b-3d70-440f-b088-618d9c5f4b3f",
    "name": "馒头说·历史的温度",
    "url": "https://rscdn.ajmide.com/r_3172/nglive_3172.m3u8",
    "cover": "https://upload-qn.ajmide.com/image/2023/08/30/98afadba52ba3a9911f0ce4a53c6bdc7.jpeg@350w_1l",
    "state": "",
    "tags": "history",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "a5728087-31c6-46e6-91ce-cabd97fab61f",
+   "name": "社会新闻",
+   "url": "https://rscdn.ajmide.com/r_3098/nglive_3098.m3u8",
+   "cover": "https://upload-qn.ajmide.com/image/2023/04/24/2c824b1a27659dc421e7b3fce2956706.png@350w_1l",
+   "state": "",
+   "tags": "news",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
@@ -630,6 +982,17 @@
    "state": "",
    "tags": "history",
    "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "b80cca75-05ce-4dce-b097-a188e21ce5a8",
+   "name": "广东新闻广播",
+   "url": "https://lhttp.qtfm.cn/live/1254/64k.mp3",
+   "cover": "https://img.gdtv.cn/image/202109/0.03748908070393519628f4c932fb282e942OSS1630576729.png",
+   "state": "Guangdong Sheng",
+   "tags": "",
+   "codec": "MP3",
    "bitrate": 0,
    "votes": 1
   },
@@ -689,6 +1052,17 @@
    "votes": 1
   },
   {
+   "uuid": "5ea6e695-d138-462c-a2df-ea0e82ff575c",
+   "name": "美以袭击伊朗最新资讯",
+   "url": "https://rscdn.ajmide.com/r_3848/nglive_3848.m3u8",
+   "cover": "https://upload-qn.ajmide.com/image/2026/03/02/cbc9b695b4ba40198bc19e9d64b6f68f.png@350w_1l",
+   "state": "",
+   "tags": "news",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
    "uuid": "47ee61a3-e45f-460e-8384-ee79d7e40934",
    "name": "CCTV-1综合伴音",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8",
@@ -711,13 +1085,13 @@
    "votes": 1
   },
   {
-   "uuid": "246f65be-8b48-4e6c-b643-b42350e8cf8c",
-   "name": "听梦想FM",
-   "url": "https://lhttp-hw.qtfm.cn/live/4917/64k.mp3",
-   "cover": "https://pic.qtfm.cn/2022/0824/20220824093601.png",
-   "state": "Yunnan Sheng",
-   "tags": "internet radio,music",
-   "codec": "MP3",
+   "uuid": "892b8bae-b7b4-47bc-810b-9200ab1124af",
+   "name": "CCTV-7国防军事伴音",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8",
+   "cover": "https://so1.360tres.com/t012431846557889e55.png",
+   "state": "",
+   "tags": "information,military,tv",
+   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
   },
@@ -755,6 +1129,28 @@
    "votes": 1
   },
   {
+   "uuid": "9936ad1a-fffe-4675-99ef-8bf6425826f9",
+   "name": "蒙古之声",
+   "url": "https://api.xmgspace.me/api/vom-latest/",
+   "cover": "",
+   "state": "Beijing Shi",
+   "tags": "international",
+   "codec": "MP3",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "9d3abd86-c706-431f-a8f6-483f2904958d",
+   "name": "中国之声",
+   "url": "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8",
+   "cover": "https://cnvod.cnr.cn/audio2017/ondemand/media/1100/20210425/1619317448858.jpg",
+   "state": "Jiangsu Sheng",
+   "tags": "中国之声",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
    "uuid": "1bb42d3d-8b0b-4f4d-a967-6ae3ba72fd59",
    "name": "哈尔滨综合广播",
    "url": "https://stream.hrbtv.net/xwpl/playlist.m3u8",
@@ -766,12 +1162,45 @@
    "votes": 1
   },
   {
+   "uuid": "4fe581a6-c049-4646-89ac-c37764970e39",
+   "name": "辽宁音乐广播",
+   "url": "https://rscdn.ajmide.com/r_1637/nglive_1637.m3u8",
+   "cover": "https://bkimg.cdn.bcebos.com/pic/80cb39dbb6fd5266d016b5a6ac55802bd40735fa9866?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
+   "state": "Liaoning Sheng",
+   "tags": "traffic radio broadcast",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "6fc00fa2-1583-4638-9a90-cfe14fa7375a",
+   "name": "CCTV-4中文国际欧洲伴音",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "news",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
    "uuid": "ae3bdab7-bc79-4ba7-b720-fe9e094113c5",
    "name": "辽宁乡村广播",
    "url": "https://rscdn.ajmide.com/r_1122/nglive_1122.m3u8",
    "cover": "https://bkimg.cdn.bcebos.com/pic/4610b912c8fcc3cec3fd56819508c188d43f87948a66?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
    "state": "Liaoning Sheng",
    "tags": "agriculture",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "c06b59ff-2e93-4805-83c6-22c35ce5a7ac",
+   "name": "CMG环球资讯广播",
+   "url": "https://sk.cri.cn/905.m3u8",
+   "cover": "https://newsradio.cri.cn/favicon.ico",
+   "state": "",
+   "tags": "",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
@@ -799,6 +1228,17 @@
    "votes": 1
   },
   {
+   "uuid": "6678ee03-a9fb-48c2-9ca7-e13c7e0ae2d5",
+   "name": "全国党员干部现代远程教育",
+   "url": "https://12371wbndks.v.kcdnvip.com/12371wbnd/dangyuanwang_2/index.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "public radio",
+   "codec": "UNKNOWN",
+   "bitrate": 900,
+   "votes": 1
+  },
+  {
    "uuid": "991c605f-ad55-4dcd-9437-544f1bc11a07",
    "name": "CHTV百姓健康频道",
    "url": "https://p2hs.vzan.com/1532537644/njyq869272051046520219/live.m3u8",
@@ -816,17 +1256,6 @@
    "cover": "https://radio-res.cgtn.com/image/2112/1640224082788.JPG",
    "state": "",
    "tags": "international",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 1
-  },
-  {
-   "uuid": "49a3c31b-b635-4af2-94f0-e072d9eab328",
-   "name": "CGTN - English",
-   "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8",
-   "cover": "https://i.imgur.com/rn2H3o8.png",
-   "state": "",
-   "tags": "documentaries,news,variety",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
@@ -876,17 +1305,6 @@
    "votes": 1
   },
   {
-   "uuid": "a96edcea-56a3-462b-9187-68ffd356a12a",
-   "name": "佛山电台真爱946",
-   "url": "https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_46_audio.m3u8",
-   "cover": "https://radio5.cn/file/2023/04/2023051007522824.jpg",
-   "state": "Guangdong Sheng",
-   "tags": "information",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 1
-  },
-  {
    "uuid": "2e56033d-1662-4e4e-a080-1e0ea9abd102",
    "name": "CNR-2 经济之声",
    "url": "https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908108209742&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3",
@@ -909,17 +1327,6 @@
    "votes": 1
   },
   {
-   "uuid": "e87de336-49bb-4f67-887c-ddfb25de6384",
-   "name": "北京新闻广播",
-   "url": "https://lhttp.qtfm.cn/live/339/64k.mp3",
-   "cover": "https://pic.qtfm.cn/2015/0514/2015051417385422.jpg",
-   "state": "Beijing Shi",
-   "tags": "94.5,94.5 fm,am828,news",
-   "codec": "MP3",
-   "bitrate": 0,
-   "votes": 1
-  },
-  {
    "uuid": "441af6bf-e784-4f51-82d1-4b403f85d790",
    "name": "哈尔滨文艺广播",
    "url": "https://stream.hrbtv.net/wypl/playlist.m3u8",
@@ -931,14 +1338,14 @@
    "votes": 1
   },
   {
-   "uuid": "948c6e7c-aee1-4d50-87bf-ce338e38e311",
-   "name": "CCTV-2财经伴音",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "tv",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
+   "uuid": "82a2903d-b2d7-49c6-93f1-c1d734a9d21a",
+   "name": "REPLAY NEWS - 中文 每5分钟播报一次新闻的电台",
+   "url": "https://replaynewszh.ice.infomaniak.ch/replaynewszh-128.mp3",
+   "cover": "https://www.publicsante.com/BIENVENU/LOGO REPLAY NEWS-ZH.png",
+   "state": "Liaoning Sheng",
+   "tags": "news",
+   "codec": "MP3",
+   "bitrate": 128,
    "votes": 1
   },
   {
@@ -1071,17 +1478,6 @@
    "tags": "bunibear",
    "codec": "MP3",
    "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "60d86e06-ac92-4ff7-82a8-0e337b39d3f4",
-   "name": "say whaaaaaaaaaaaaaaat",
-   "url": "https://stream.zeno.fm/afh4crom56mvv",
-   "cover": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F7P4QCm5D7iRUDLS7BfrENuf_h7RMccH3wYAW0OPAFz8%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FmYjg4NmY4LTI1ZTktNGNlYy04YTI0LWU0NDQ4M2JiMjUzZC9pbWFnZS8_dXBkYXRlZD0xNjcyMjM4NzcwMDAw.webp&w=750&q=100",
-   "state": "Zhejiang Sheng",
-   "tags": "",
-   "codec": "MP3",
-   "bitrate": 128,
    "votes": 0
   },
   {
@@ -1289,17 +1685,6 @@
    "cover": "",
    "state": "Guangxi Zhuangzu Zizhiqu",
    "tags": "music,news,talk",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "a1ed4925-64d3-432f-90c8-0604f52b621d",
-   "name": "章丘广播电视台（HLS）",
-   "url": "https://ls-hw.qtfm.cn/live/20212207/64k.m3u8?format=aac",
-   "cover": "",
-   "state": "Shandong Sheng",
-   "tags": "public radio",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
@@ -2196,17 +2581,6 @@
    "votes": 0
   },
   {
-   "uuid": "3fa9f0d8-1cd1-4bc3-9492-50e949d41baa",
-   "name": "爵士乐",
-   "url": "https://ec3.yesstreaming.net:3455/stream",
-   "cover": "https://pic.pngsucai.com/00/84/02/02845c3850e9e036.webp",
-   "state": "Beijing Shi",
-   "tags": "jazz",
-   "codec": "MP3",
-   "bitrate": 64,
-   "votes": 0
-  },
-  {
    "uuid": "79b4bfdd-a35b-4ddc-9c98-2745ff86eac3",
    "name": "深圳龙岗星光991",
    "url": "https://lhttp.qingting.fm/live/20160/64k.mp3",
@@ -2867,17 +3241,6 @@
    "votes": 0
   },
   {
-   "uuid": "db3e45b9-c393-447b-9f15-613ae678df0c",
-   "name": "CNR-15 中国交通广播甘肃",
-   "url": "https://rscdn.ajmide.com/r_2865/nglive_2865.m3u8",
-   "cover": "https://img-ossimg-qn.ajmide.com/program/1JTNix.png@350w_1l",
-   "state": "Gansu Sheng",
-   "tags": "traffic radio broadcast",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "64124c98-bcd4-4a6a-a5c3-089c0b0f512d",
    "name": "Zhejiang Music",
    "url": "https://lhttp.qingting.fm/live/4866/64k.mp3",
@@ -2933,34 +3296,12 @@
    "votes": 0
   },
   {
-   "uuid": "35b66907-f49b-408b-a593-2b747b02e231",
-   "name": "中国风的歌曲",
-   "url": "https://stream.zeno.fm/ftaareifzcyvv",
-   "cover": "https://zeno.fm/_ipx/_/https://images.zeno.fm/i8lvTJJ4RxTAg2LCFe8whtXQfuLEpneivqCRq1e8qc4/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYmEzMGM5MzItODBmMy00NTljLTkzNjAtYTRjYmYyZTViYzhmL2ltYWdlLz91PTE2OTI0Mjg5ODkwMDA.webp",
-   "state": "",
-   "tags": "music",
-   "codec": "MP3",
-   "bitrate": 128,
-   "votes": 0
-  },
-  {
    "uuid": "e02ef2c9-601d-4e11-abee-ea7e2b78c817",
    "name": "宁德综合广播",
    "url": "https://live.0593tv.cn/live/grhg5jjxnev6.m3u8",
    "cover": "",
    "state": "Fujian Sheng",
    "tags": "full service",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "1bfe12c4-e8af-4ed5-991c-a1156f47366a",
-   "name": "CNR-15 中国交通广播河北",
-   "url": "https://rscdn.ajmide.com/r_1968/nglive_1968.m3u8",
-   "cover": "https://ad.cnr.cn/zytj/zgjtgb/20210926/W020211009633560655729.jpg",
-   "state": "Hebei Sheng",
-   "tags": "traffic radio broadcast",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
@@ -3061,17 +3402,6 @@
    "state": "",
    "tags": "tv",
    "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "288d0219-4d05-4f5d-8b1d-671bb6c51733",
-   "name": "安徽小说评书广播",
-   "url": "https://lhttp.qtfm.cn/live/1951/64k.mp3",
-   "cover": "",
-   "state": "Anhui Sheng",
-   "tags": "storytelling",
-   "codec": "MP3",
    "bitrate": 0,
    "votes": 0
   },
@@ -3401,17 +3731,6 @@
    "cover": "",
    "state": "Anhui Sheng",
    "tags": "folk,music,opera",
-   "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "be8acd11-2025-4f4b-bf0d-3b078200823a",
-   "name": "太仓综合广播",
-   "url": "https://lhttp-hw.qtfm.cn/live/20207759/64k.mp3",
-   "cover": "https://pic.qtfm.cn/2022/0517/20220517093705.jpeg",
-   "state": "Jiangsu Sheng",
-   "tags": "5g智慧电台",
    "codec": "MP3",
    "bitrate": 0,
    "votes": 0
@@ -4517,17 +4836,6 @@
    "votes": 0
   },
   {
-   "uuid": "74d2ef6a-8388-4f45-a4f9-b279ebc5c741",
-   "name": "故事广播-阿基米德故事会（HLS）",
-   "url": "https://ls-hw.qtfm.cn/live/20500182/64k.m3u8?format=aac",
-   "cover": "https://pic.qtfm.cn/sso/48/1681194685101_C-GRakvDz.png",
-   "state": "",
-   "tags": "storytelling",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "71a04da3-f1b5-4b95-918e-fcf831046393",
    "name": "太原经济广播",
    "url": "https://lhttp-hw.qtfm.cn/live/4018/64k.mp3",
@@ -4777,17 +5085,6 @@
    "state": "Liaoning Sheng",
    "tags": "full service",
    "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "680542fa-94b7-4a92-9688-3344c66f843e",
-   "name": "新疆交通广播",
-   "url": "https://live.ximalaya.com/radio-first-page-app/live/987/64.m3u8?transcode=ts",
-   "cover": "https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7caa2f96bdef51fbe096b63a90f?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
-   "state": "Xinjiang Uygur Zizhiqu",
-   "tags": "traffic radio broadcast",
-   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
   },
@@ -5644,7 +5941,7 @@
    "url": "https://ls-hw.qtfm.cn/live/20500215/64k.m3u8?format=aac",
    "cover": "https://fm891.net/891logo.jpg",
    "state": "",
-   "tags": "internet radio,music,pop music",
+   "tags": "internet radio,music,pop",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
@@ -6354,17 +6651,6 @@
    "votes": 0
   },
   {
-   "uuid": "764949b0-3bf3-46cc-985b-1bfbec8f2d17",
-   "name": "科技情报站",
-   "url": "https://rscdn.ajmide.com/r_3144/nglive_3144.m3u8",
-   "cover": "https://pic.qtfm.cn/sso/48/1679640320463_-BRIJKBBX.png",
-   "state": "",
-   "tags": "internet radio,science",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "6b0ae03b-1aa9-4405-97f2-8a48af5a4209",
    "name": "阿克苏市融媒体中心综合广播",
    "url": "https://lhttp-hw.qtfm.cn/live/20500041/64k.mp3",
@@ -6934,17 +7220,6 @@
    "tags": "culture,film,movie",
    "codec": "MP3",
    "bitrate": 128,
-   "votes": 0
-  },
-  {
-   "uuid": "eefb1d6f-fa4a-4de8-8eff-6ed324cb681c",
-   "name": "CNR-1 中国之声(AAC)",
-   "url": "https://ls-hw.qtfm.cn/live/15318317/64k.m3u8?format=aac",
-   "cover": "https://cnvod.cnr.cn/audio2017/ondemand/media/1100/20210425/1619317448858.jpg",
-   "state": "",
-   "tags": "information,news",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
    "votes": 0
   },
   {
@@ -7641,17 +7916,6 @@
    "votes": 0
   },
   {
-   "uuid": "58314387-40dc-4733-b094-a7bb4a7bee1a",
-   "name": "",
-   "url": "https://vip1.fhbf9.com/20210705/eoQxrzxS/index.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "",
-   "codec": "UNKNOWN",
-   "bitrate": 2000,
-   "votes": 0
-  },
-  {
    "uuid": "51a857ca-8a03-4d00-a3a7-35ea399c84d5",
    "name": "主内真生命-英语",
    "url": "https://stream.tligradio.org/listen/english/radio.mp3",
@@ -7715,17 +7979,6 @@
    "tags": "news",
    "codec": "UNKNOWN",
    "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "72fa86ec-a990-43d6-98f8-ecc6236ea61e",
-   "name": "雨声轻音乐",
-   "url": "https://stream.zeno.fm/689zc32y4x8uv",
-   "cover": "https://zeno.fm/favicon.ico",
-   "state": "",
-   "tags": "ambient,instrumental,relax",
-   "codec": "MP3",
-   "bitrate": 128,
    "votes": 0
   },
   {
@@ -8532,17 +8785,6 @@
    "votes": 0
   },
   {
-   "uuid": "a9354e1c-92fc-4a7a-9650-fa2d5c208196",
-   "name": "动听音乐台",
-   "url": "https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3",
-   "cover": "https://pic.qtfm.cn/2021/0411/20210411040015.jpeg",
-   "state": "",
-   "tags": "music",
-   "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "5c2d0b22-332c-4d48-84be-5b2cc9589cc8",
    "name": "鄂尔多斯蒙语综合广播",
    "url": "https://live.nxw.org.cn/lsdream/uE7XojO/1000/live.m3u8",
@@ -8573,17 +8815,6 @@
    "tags": "96.5,96.5 fm,music,pop,亚洲音乐96.5",
    "codec": "MP3",
    "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "4c89d9d8-37bd-436a-87a5-f199f2a14a9e",
-   "name": "汕头综合广播",
-   "url": "https://stream.zeno.fm/fjsl1teq6vjuv",
-   "cover": "https://poi.mapbar.com/favicon.ico",
-   "state": "",
-   "tags": "",
-   "codec": "MP3",
-   "bitrate": 128,
    "votes": 0
   },
   {
@@ -8807,17 +9038,6 @@
    "votes": 0
   },
   {
-   "uuid": "e9878626-2a0c-4ada-bd25-35bb6bf8e5c5",
-   "name": "福建都市生活广播（HLS）",
-   "url": "https://ls-hw.qtfm.cn/live/1736/64k.m3u8?format=aac",
-   "cover": "",
-   "state": "Fujian Sheng",
-   "tags": "98.7,98.7 fm",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "80f1e70f-8ad3-4de2-8123-4ef18826d1fa",
    "name": "济南交通广播",
    "url": "https://lhttp.qingting.fm/live/1669/64k.mp3",
@@ -8968,17 +9188,6 @@
    "state": "Jiangxi Sheng",
    "tags": "music",
    "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "5b9133a9-2fc6-4b96-ab0f-a6338a7938ad",
-   "name": "上海流行音乐广播 动感101 FM101.7",
-   "url": "https://lhttp-hw.qtfm.cn/live/274/64k.mp3",
-   "cover": "",
-   "state": "Shanghai Shi",
-   "tags": "",
-   "codec": "MP3",
    "bitrate": 0,
    "votes": 0
   },
@@ -9401,17 +9610,6 @@
    "votes": 0
   },
   {
-   "uuid": "393397dc-d516-45ad-865a-a609dd6b1f3f",
-   "name": "HardBestFM-Hardcore",
-   "url": "https://fm.hardbest.cn/listen/hardcore/radio.mp3",
-   "cover": "https://fm.hardbest.cn/static/uploads/browser_icon/original.1790605035.png",
-   "state": "",
-   "tags": "hardcore,hardstyle",
-   "codec": "MP3",
-   "bitrate": 192,
-   "votes": 0
-  },
-  {
    "uuid": "51bc52dc-ce28-45ef-991b-b328bf0aa05c",
    "name": "https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d",
    "url": "https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d",
@@ -9775,13 +9973,13 @@
    "votes": 0
   },
   {
-   "uuid": "fdd2ed7c-1b5d-487b-8e11-9d4032d47484",
-   "name": "东方卫视伴音",
-   "url": "https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8",
-   "cover": "https://www.smg.cn/favicon.ico",
-   "state": "Shanghai Shi",
-   "tags": "",
-   "codec": "UNKNOWN",
+   "uuid": "492ad3db-fab0-497d-93e8-3815b0f6870d",
+   "name": "淄博综合广播（FM89）",
+   "url": "https://lhttp-hw.qtfm.cn/live/1678/64k.mp3",
+   "cover": "",
+   "state": "",
+   "tags": "news",
+   "codec": "MP3",
    "bitrate": 0,
    "votes": 0
   },
@@ -9826,17 +10024,6 @@
    "state": "",
    "tags": "entertainment,information,lifestyle,music,traffic information",
    "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "85bd17c9-e8ef-436f-9699-5de0d180a56f",
-   "name": "星空电台 STAR RADIO",
-   "url": "https://lhttp-hw.qtfm.cn/live/5022379/64k.mp3",
-   "cover": "https://so1.360tres.com/t017f7678dc1805885e.jpg",
-   "state": "",
-   "tags": "music",
-   "codec": "MP3",
    "bitrate": 0,
    "votes": 0
   },
@@ -10193,17 +10380,6 @@
    "votes": 0
   },
   {
-   "uuid": "9d277131-2267-46d4-ac53-eb46ed3d78e4",
-   "name": "CCTV-15音乐伴音",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "music",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "3a93af65-9bae-4119-9c7f-7fe5fa3fae75",
    "name": "晋江电视台",
    "url": "https://live.ijjnews.com/jjtv/sd/live.m3u8",
@@ -10365,17 +10541,6 @@
    "state": "",
    "tags": "full service",
    "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "1328e18b-ab1a-4471-a7c4-99bf68d34dbc",
-   "name": "AsiaFM亚洲音乐台(新)",
-   "url": "https://live.xmcdn.com/live/764/64.m3u8",
-   "cover": "https://www.radiotaiwan.tw/favicon.ico",
-   "state": "",
-   "tags": "music,pop",
-   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
   },
@@ -11414,17 +11579,6 @@
    "votes": 0
   },
   {
-   "uuid": "fb2650fd-ade5-4045-8b6a-76ece15a00a4",
-   "name": "项城广播-国风国潮105.9",
-   "url": "https://lhttp-hw.qtfm.cn/live/20210757/64k.mp3",
-   "cover": "",
-   "state": "Henan Sheng",
-   "tags": "",
-   "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "17466db8-78cc-4ff3-a951-f553611621fc",
    "name": "河南旅游广播",
    "url": "https://stream.hndt.com/live/sijiache/playlist.m3u8",
@@ -11685,17 +11839,6 @@
    "state": "Hubei Sheng",
    "tags": "full service",
    "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "a5728087-31c6-46e6-91ce-cabd97fab61f",
-   "name": "社会新闻",
-   "url": "https://rscdn.ajmide.com/r_3098/nglive_3098.m3u8",
-   "cover": "https://upload-qn.ajmide.com/image/2023/04/24/2c824b1a27659dc421e7b3fce2956706.png@350w_1l",
-   "state": "",
-   "tags": "news",
-   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
   },
@@ -12169,17 +12312,6 @@
    "state": "Shaanxi Sheng",
    "tags": "music",
    "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "b80cca75-05ce-4dce-b097-a188e21ce5a8",
-   "name": "广东新闻广播",
-   "url": "https://lhttp.qtfm.cn/live/1254/64k.mp3",
-   "cover": "https://img.gdtv.cn/image/202109/0.03748908070393519628f4c932fb282e942OSS1630576729.png",
-   "state": "Guangdong Sheng",
-   "tags": "",
-   "codec": "MP3",
    "bitrate": 0,
    "votes": 0
   },
@@ -13262,17 +13394,6 @@
    "votes": 0
   },
   {
-   "uuid": "5ea6e695-d138-462c-a2df-ea0e82ff575c",
-   "name": "美以袭击伊朗最新资讯",
-   "url": "https://rscdn.ajmide.com/r_3848/nglive_3848.m3u8",
-   "cover": "https://upload-qn.ajmide.com/image/2026/03/02/cbc9b695b4ba40198bc19e9d64b6f68f.png@350w_1l",
-   "state": "",
-   "tags": "news",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "c9f4a597-e3ce-4213-8c6f-1b5d6a995666",
    "name": "鄞州区1052LoveRadio",
    "url": "https://lhttp.qtfm.cn/live/5022061/64k.mp3",
@@ -13312,17 +13433,6 @@
    "cover": "https://pic.qtfm.cn/2015/0116/20150116164937118.png",
    "state": "Anhui Sheng",
    "tags": "music",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "7478cbd8-9217-4e39-8da7-a0d4385685ce",
-   "name": "CCTV-4中文国际伴音",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "news",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
@@ -13669,17 +13779,6 @@
    "votes": 0
   },
   {
-   "uuid": "892b8bae-b7b4-47bc-810b-9200ab1124af",
-   "name": "CCTV-7国防军事伴音",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8",
-   "cover": "https://so1.360tres.com/t012431846557889e55.png",
-   "state": "",
-   "tags": "information,military,tv",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "fddefb22-cbc7-40bd-8d27-6f35d0357ebb",
    "name": "钦州综合广播",
    "url": "https://stream.gxqzxw.com/aac_zhgb986/fm/live.m3u8",
@@ -13698,7 +13797,7 @@
    "state": "",
    "tags": "mandopop,oldies",
    "codec": "UNKNOWN",
-   "bitrate": 158,
+   "bitrate": 160,
    "votes": 0
   },
   {
@@ -14051,17 +14150,6 @@
    "tags": "",
    "codec": "MP3",
    "bitrate": 128,
-   "votes": 0
-  },
-  {
-   "uuid": "9936ad1a-fffe-4675-99ef-8bf6425826f9",
-   "name": "蒙古之声",
-   "url": "https://api.xmgspace.me/api/vom-latest/",
-   "cover": "",
-   "state": "Beijing Shi",
-   "tags": "international",
-   "codec": "MP3",
-   "bitrate": 0,
    "votes": 0
   },
   {
@@ -14450,17 +14538,6 @@
    "votes": 0
   },
   {
-   "uuid": "9d3abd86-c706-431f-a8f6-483f2904958d",
-   "name": "中国之声",
-   "url": "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8",
-   "cover": "https://cnvod.cnr.cn/audio2017/ondemand/media/1100/20210425/1619317448858.jpg",
-   "state": "Jiangsu Sheng",
-   "tags": "中国之声",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "f4e875fd-1fef-4458-a0c4-baf1845671a6",
    "name": "CNR-15 中国交通广播长三角频率",
    "url": "https://rscdn.ajmide.com/r_2919/nglive_2919.m3u8",
@@ -14567,17 +14644,6 @@
    "state": "Shandong Sheng",
    "tags": "traffic radio broadcast",
    "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "4fe581a6-c049-4646-89ac-c37764970e39",
-   "name": "辽宁音乐广播",
-   "url": "https://rscdn.ajmide.com/r_1637/nglive_1637.m3u8",
-   "cover": "https://bkimg.cdn.bcebos.com/pic/80cb39dbb6fd5266d016b5a6ac55802bd40735fa9866?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
-   "state": "Liaoning Sheng",
-   "tags": "traffic radio broadcast",
-   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
   },
@@ -14879,17 +14945,6 @@
    "votes": 0
   },
   {
-   "uuid": "6fc00fa2-1583-4638-9a90-cfe14fa7375a",
-   "name": "CCTV-4中文国际欧洲伴音",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "news",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "6a0ea498-adf3-41f5-b9be-325dcaf44bc7",
    "name": "滨州交通音乐广播",
    "url": "https://lhttp-hw.qtfm.cn/live/20519/64k.mp3",
@@ -15051,17 +15106,6 @@
    "state": "Sichuan Sheng",
    "tags": "news,public radio",
    "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "c06b59ff-2e93-4805-83c6-22c35ce5a7ac",
-   "name": "CMG环球资讯广播",
-   "url": "https://sk.cri.cn/905.m3u8",
-   "cover": "https://newsradio.cri.cn/favicon.ico",
-   "state": "",
-   "tags": "",
-   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
   },
@@ -16457,7 +16501,7 @@
    "url": "https://ls-hw.qtfm.cn/live/20500215/64k.m3u8",
    "cover": "https://fm891.net/891logo.jpg",
    "state": "",
-   "tags": "internet radio,music,pop music",
+   "tags": "internet radio,music,pop",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 0
@@ -16760,17 +16804,6 @@
    "votes": 0
   },
   {
-   "uuid": "6678ee03-a9fb-48c2-9ca7-e13c7e0ae2d5",
-   "name": "全国党员干部现代远程教育",
-   "url": "https://12371wbndks.v.kcdnvip.com/12371wbnd/dangyuanwang_2/index.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "public radio",
-   "codec": "UNKNOWN",
-   "bitrate": 900,
-   "votes": 0
-  },
-  {
    "uuid": "fbca3940-2489-4668-94de-edc591b7fdd5",
    "name": "Bridge Radio - BEATS E.D.M.",
    "url": "https://das-edge14-live365-dal02.cdnstream.com/a19203_2",
@@ -17064,7 +17097,7 @@
    "state": "",
    "tags": "",
    "codec": "MP3",
-   "bitrate": 128,
+   "bitrate": 320,
    "votes": 0
   },
   {
@@ -17110,50 +17143,6 @@
    "codec": "MP3",
    "bitrate": 0,
    "votes": 0
-  },
-  {
-   "uuid": "33d1b165-536b-438c-81a6-16456c6fc34b",
-   "name": "大连长海之声FM91.7",
-   "url": "https://live.ximalaya.com/radio-first-page-app/live/2882/64.m3u8?transcode=ts",
-   "cover": "https://q5.itc.cn/q_70/images03/20240702/cd41d5d5ebd34c6595c5b07ef400d59c.jpeg",
-   "state": "",
-   "tags": "culture,information,news,tourism,travel",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "ec65e49b-0175-4f6d-8bd0-e8e3d6603aaf",
-   "name": "延安综合广播",
-   "url": "https://srs.yanews.cn/audio/FM107-7/index.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "news",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "a2f2325f-7f4a-4833-9af5-cfaa6c388e04",
-   "name": "湖北经典音乐广播（HLS）",
-   "url": "https://ls-hw.qtfm.cn/live/1296/64k.m3u8",
-   "cover": "",
-   "state": "Hubei Sheng",
-   "tags": "oldies",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "62c2a3be-a5b9-4d13-8889-07e4d9b08424",
-   "name": "长治综合广播（HLS）",
-   "url": "https://ls-hw.qtfm.cn/live/5021874/64k.m3u8?format=aac",
-   "cover": "https://weibo.com/favicon.ico",
-   "state": "Shanxi Sheng",
-   "tags": "public radio",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
   }
  ],
  "tw": [
@@ -17166,6 +17155,39 @@
    "tags": "news",
    "codec": "AAC",
    "bitrate": 0,
+   "votes": 9
+  },
+  {
+   "uuid": "a598b0a8-6863-4dac-9a62-74ceb084f39f",
+   "name": "RTI 臺灣之音",
+   "url": "https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 7
+  },
+  {
+   "uuid": "14cf2016-7ac7-482c-8573-49ceaf25c277",
+   "name": "九八新聞台",
+   "url": "https://n17a-eu.rcs.revma.com/pntx1639ntzuv",
+   "cover": "https://zuiai.tv/zb_users/upload/2023/9/2023091347046997.jpg",
+   "state": "",
+   "tags": "news",
+   "codec": "AAC",
+   "bitrate": 0,
+   "votes": 4
+  },
+  {
+   "uuid": "e8ac5c8f-e0ce-4bea-8846-b9ff7d911aea",
+   "name": "台北廣播電台",
+   "url": "https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8",
+   "cover": "https://www.radio.gov.taipei/images/favicon.ico",
+   "state": "",
+   "tags": "",
+   "codec": "AAC",
+   "bitrate": 322,
    "votes": 3
   },
   {
@@ -17177,7 +17199,7 @@
    "tags": "internet radio,music",
    "codec": "AAC",
    "bitrate": 0,
-   "votes": 2
+   "votes": 3
   },
   {
    "uuid": "43892763-bca1-49a5-9d64-11410c37bdbc",
@@ -17191,13 +17213,46 @@
    "votes": 2
   },
   {
-   "uuid": "14cf2016-7ac7-482c-8573-49ceaf25c277",
-   "name": "九八新聞台",
-   "url": "https://n17a-eu.rcs.revma.com/pntx1639ntzuv",
-   "cover": "https://zuiai.tv/zb_users/upload/2023/9/2023091347046997.jpg",
+   "uuid": "7a27042e-94ef-46aa-835d-dfa408bcca04",
+   "name": "佳音經典音樂網",
+   "url": "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8",
+   "cover": "",
    "state": "",
-   "tags": "news",
+   "tags": "chirstian,classical",
    "codec": "AAC",
+   "bitrate": 66,
+   "votes": 2
+  },
+  {
+   "uuid": "6be26492-2d96-444d-afa6-91fd5b374bed",
+   "name": "臺北電台AM",
+   "url": "https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8",
+   "cover": "",
+   "state": "",
+   "tags": "public radio",
+   "codec": "AAC",
+   "bitrate": 322,
+   "votes": 2
+  },
+  {
+   "uuid": "c96c5fd7-87f3-46fb-9a92-1500fabafc24",
+   "name": "中廣流行網",
+   "url": "https://n03.rcs.revma.com/aw9uqyxy2tzuv",
+   "cover": "https://www.bcc.com.tw/images/lg2.jpg",
+   "state": "",
+   "tags": "music",
+   "codec": "AAC",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "b396f10e-3722-4d13-b78d-20db0f72882e",
+   "name": "桃園GO GO104.3",
+   "url": "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8",
+   "cover": "https://liveonlineradio.net/wp-content/uploads/2021/09/gogo-radio-fm-104.3-220x108.jpg",
+   "state": "",
+   "tags": "music,talk",
+   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
   },
@@ -17235,6 +17290,17 @@
    "votes": 1
   },
   {
+   "uuid": "40c961b3-7c52-4da1-b956-5728759b2ad4",
+   "name": "正聲廣播電台FM104",
+   "url": "https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/chunklist_w872521607.m3u8",
+   "cover": "",
+   "state": "Taipei",
+   "tags": "music,news",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
    "uuid": "e4ad1f9d-f5fb-4992-bf52-ff86b405100e",
    "name": "Radio ICRT",
    "url": "https://n27a-eu.rcs.revma.com/nkdfurztxp3vv",
@@ -17242,6 +17308,28 @@
    "state": "",
    "tags": "music",
    "codec": "AAC",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "7753621d-c051-4380-af0f-b3f8e8b825cc",
+   "name": "Ai Radio TAIWAN 台灣AI電台",
+   "url": "https://n10.rcs.revma.com/h4ta80hbqwuvv",
+   "cover": "https://cdn.airadiotaiwan.com/stable/Web_logo.svg",
+   "state": "",
+   "tags": "culture,full service,information,news,science",
+   "codec": "AAC",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "5fc79d64-1690-46e5-aa91-94fc0c3d193e",
+   "name": "台海之聲",
+   "url": "https://satellitepull.cnr.cn/live/wxzhzs/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174761774475052&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5",
+   "cover": "https://ytmedia.radio.cn/CCYT/202306/12/18/Tmqb0FNuYzW6u5Ym7LhxxSemBelX3h7I70gh2023061218805.jpg",
+   "state": "",
+   "tags": "full service",
+   "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
   },
@@ -17265,17 +17353,6 @@
    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
    "codec": "AAC",
    "bitrate": 128,
-   "votes": 0
-  },
-  {
-   "uuid": "e8ac5c8f-e0ce-4bea-8846-b9ff7d911aea",
-   "name": "台北廣播電台",
-   "url": "https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8",
-   "cover": "https://www.radio.gov.taipei/images/favicon.ico",
-   "state": "",
-   "tags": "",
-   "codec": "AAC",
-   "bitrate": 322,
    "votes": 0
   },
   {
@@ -17320,28 +17397,6 @@
    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
    "codec": "AAC",
    "bitrate": 128,
-   "votes": 0
-  },
-  {
-   "uuid": "c96c5fd7-87f3-46fb-9a92-1500fabafc24",
-   "name": "中廣流行網",
-   "url": "https://n03.rcs.revma.com/aw9uqyxy2tzuv",
-   "cover": "https://www.bcc.com.tw/images/lg2.jpg",
-   "state": "",
-   "tags": "music",
-   "codec": "AAC",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "b396f10e-3722-4d13-b78d-20db0f72882e",
-   "name": "桃園GO GO104.3",
-   "url": "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8",
-   "cover": "https://liveonlineradio.net/wp-content/uploads/2021/09/gogo-radio-fm-104.3-220x108.jpg",
-   "state": "",
-   "tags": "music,talk",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
    "votes": 0
   },
   {
@@ -17477,17 +17532,6 @@
    "votes": 0
   },
   {
-   "uuid": "40c961b3-7c52-4da1-b956-5728759b2ad4",
-   "name": "正聲廣播電台FM104",
-   "url": "https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/chunklist_w872521607.m3u8",
-   "cover": "",
-   "state": "Taipei",
-   "tags": "music,news",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "02abdcd7-2477-46cf-8ccf-feb177d54d87",
    "name": "Stars RADIO星蹤之愛廣播網",
    "url": "https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/stars/playlist.m3u8",
@@ -17495,7 +17539,7 @@
    "state": "",
    "tags": "",
    "codec": "AAC",
-   "bitrate": 131,
+   "bitrate": 141,
    "votes": 0
   },
   {
@@ -17529,17 +17573,6 @@
    "tags": "",
    "codec": "MP3",
    "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "7a27042e-94ef-46aa-835d-dfa408bcca04",
-   "name": "佳音經典音樂網",
-   "url": "https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "chirstian,classical",
-   "codec": "AAC",
-   "bitrate": 65,
    "votes": 0
   },
   {
@@ -17587,17 +17620,6 @@
    "votes": 0
   },
   {
-   "uuid": "6be26492-2d96-444d-afa6-91fd5b374bed",
-   "name": "臺北電台AM",
-   "url": "https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "public radio",
-   "codec": "AAC",
-   "bitrate": 322,
-   "votes": 0
-  },
-  {
    "uuid": "e4c1345b-a989-40d7-9401-19f7da9d3d48",
    "name": "中國華藝廣播公司 AM873",
    "url": "https://lhttp-hw.qtfm.cn/live/20500139/64k.mp3",
@@ -17605,17 +17627,6 @@
    "state": "Taipei",
    "tags": "information,music",
    "codec": "MP3",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "7753621d-c051-4380-af0f-b3f8e8b825cc",
-   "name": "Ai Radio TAIWAN 台灣AI電台",
-   "url": "https://n10.rcs.revma.com/h4ta80hbqwuvv",
-   "cover": "https://cdn.airadiotaiwan.com/stable/Web_logo.svg",
-   "state": "",
-   "tags": "culture,full service,information,news,science",
-   "codec": "AAC",
    "bitrate": 0,
    "votes": 0
   },
@@ -17639,17 +17650,6 @@
    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
    "codec": "AAC",
    "bitrate": 128,
-   "votes": 0
-  },
-  {
-   "uuid": "5fc79d64-1690-46e5-aa91-94fc0c3d193e",
-   "name": "台海之聲",
-   "url": "https://satellitepull.cnr.cn/live/wxzhzs/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174761774475052&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5",
-   "cover": "https://ytmedia.radio.cn/CCYT/202306/12/18/Tmqb0FNuYzW6u5Ym7LhxxSemBelX3h7I70gh2023061218805.jpg",
-   "state": "",
-   "tags": "full service",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
    "votes": 0
   },
   {
@@ -17847,7 +17847,7 @@
    "state": "",
    "tags": "lifestyle",
    "codec": "AAC",
-   "bitrate": 132,
+   "bitrate": 131,
    "votes": 0
   },
   {
@@ -17870,17 +17870,6 @@
    "tags": "",
    "codec": "AAC",
    "bitrate": 65,
-   "votes": 0
-  },
-  {
-   "uuid": "a598b0a8-6863-4dac-9a62-74ceb084f39f",
-   "name": "RTI 臺灣之音",
-   "url": "https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8",
-   "cover": "",
-   "state": "",
-   "tags": "",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
    "votes": 0
   },
   {
@@ -17949,7 +17938,29 @@
    "tags": "culture,economics",
    "codec": "UNKNOWN",
    "bitrate": 0,
-   "votes": 4
+   "votes": 7
+  },
+  {
+   "uuid": "186b2887-e1bb-4e1f-8ffe-c17b7b501c96",
+   "name": "radio 1",
+   "url": "https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/index_56_a-p.m3u8",
+   "cover": "https://www.rthk.hk/img/apple-icon-114x114.png",
+   "state": "",
+   "tags": "",
+   "codec": "AAC",
+   "bitrate": 70,
+   "votes": 2
+  },
+  {
+   "uuid": "cb5b8578-166b-4b78-98a3-804adf69b99b",
+   "name": "第四台",
+   "url": "https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8",
+   "cover": "https://www.rthk.hk/img/apple-icon-114x114.png",
+   "state": "",
+   "tags": "",
+   "codec": "AAC",
+   "bitrate": 70,
+   "votes": 2
   },
   {
    "uuid": "140cbc06-7365-40c8-b81e-564f55e7f290",
@@ -17963,12 +17974,23 @@
    "votes": 1
   },
   {
-   "uuid": "cb5b8578-166b-4b78-98a3-804adf69b99b",
-   "name": "第四台",
-   "url": "https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8",
+   "uuid": "7c6d8cee-8c48-4895-b960-8103f6373508",
+   "name": "香港普通话台",
+   "url": "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8",
    "cover": "https://www.rthk.hk/img/apple-icon-114x114.png",
    "state": "",
-   "tags": "",
+   "tags": "information,news,public radio",
+   "codec": "AAC",
+   "bitrate": 70,
+   "votes": 1
+  },
+  {
+   "uuid": "f27f962c-b42a-4674-9b50-30216165b108",
+   "name": "RTHK Radio 5",
+   "url": "https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/index_56_a-p.m3u8",
+   "cover": "https://static.wikia.nocookie.net/hkradio/images/f/f8/RTHKRadio5_logo.gif/revision/latest?cb=20131022130417&path-prefix=zh",
+   "state": "",
+   "tags": "education,educational,news,public radio",
    "codec": "AAC",
    "bitrate": 70,
    "votes": 1
@@ -17991,6 +18013,17 @@
    "cover": "https://webstatic.rthk.hk/img/radio_icon/Player_Logo/R1_cNam_01.svg",
    "state": "Hong Kong SAR",
    "tags": "information,news",
+   "codec": "UNKNOWN",
+   "bitrate": 0,
+   "votes": 1
+  },
+  {
+   "uuid": "0e5b6b8c-8e85-4a3b-8664-64cd6d6ae4ca",
+   "name": "香港電台第七台 普通话台",
+   "url": "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8",
+   "cover": "https://sao.fm/wp-content/uploads/20220923022632737.jpg",
+   "state": "",
+   "tags": "full service",
    "codec": "UNKNOWN",
    "bitrate": 0,
    "votes": 1
@@ -18106,17 +18139,6 @@
    "votes": 0
   },
   {
-   "uuid": "7c6d8cee-8c48-4895-b960-8103f6373508",
-   "name": "香港普通话台",
-   "url": "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8",
-   "cover": "https://www.rthk.hk/img/apple-icon-114x114.png",
-   "state": "",
-   "tags": "information,news,public radio",
-   "codec": "AAC",
-   "bitrate": 70,
-   "votes": 0
-  },
-  {
    "uuid": "51232ec5-c0e7-4741-a86d-a5881c04879f",
    "name": "講台Talkonly",
    "url": "https://live.talkonly.net:8443/talkonly.mp3",
@@ -18156,17 +18178,6 @@
    "cover": "",
    "state": "",
    "tags": "97.6,97.6 fm,classical",
-   "codec": "AAC",
-   "bitrate": 70,
-   "votes": 0
-  },
-  {
-   "uuid": "186b2887-e1bb-4e1f-8ffe-c17b7b501c96",
-   "name": "radio 1",
-   "url": "https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/index_56_a-p.m3u8",
-   "cover": "https://www.rthk.hk/img/apple-icon-114x114.png",
-   "state": "",
-   "tags": "",
    "codec": "AAC",
    "bitrate": 70,
    "votes": 0
@@ -18257,17 +18268,6 @@
    "tags": "cdc,chinese,education,fda,health,news,public health,who",
    "codec": "MP3",
    "bitrate": 0,
-   "votes": 0
-  },
-  {
-   "uuid": "f27f962c-b42a-4674-9b50-30216165b108",
-   "name": "RTHK Radio 5",
-   "url": "https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/index_56_a-p.m3u8",
-   "cover": "https://static.wikia.nocookie.net/hkradio/images/f/f8/RTHKRadio5_logo.gif/revision/latest?cb=20131022130417&path-prefix=zh",
-   "state": "",
-   "tags": "education,educational,news,public radio",
-   "codec": "AAC",
-   "bitrate": 70,
    "votes": 0
   },
   {
@@ -18546,17 +18546,6 @@
    "votes": 0
   },
   {
-   "uuid": "0e5b6b8c-8e85-4a3b-8664-64cd6d6ae4ca",
-   "name": "香港電台第七台 普通话台",
-   "url": "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8",
-   "cover": "https://sao.fm/wp-content/uploads/20220923022632737.jpg",
-   "state": "",
-   "tags": "full service",
-   "codec": "UNKNOWN",
-   "bitrate": 0,
-   "votes": 0
-  },
-  {
    "uuid": "5d6f4010-91b7-11e9-a6c6-52543be04c81",
    "name": "香港普通话台",
    "url": "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8",
@@ -18592,6 +18581,17 @@
    "votes": 1
   },
   {
+   "uuid": "2c59da7b-3ac1-481a-8c8e-656163382326",
+   "name": "VOA Macau",
+   "url": "https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8",
+   "cover": "",
+   "state": "Macao",
+   "tags": "news,world news",
+   "codec": "AAC",
+   "bitrate": 140,
+   "votes": 1
+  },
+  {
    "uuid": "300f74ed-1fe7-4fc5-88fc-6063f73591f4",
    "name": "M80 Radio Macau - Rock",
    "url": "https://stream-icy.bauermedia.pt/m80rock.aac",
@@ -18599,7 +18599,7 @@
    "state": "Macao, SAR of China",
    "tags": "classic rock",
    "codec": "AAC",
-   "bitrate": 127,
+   "bitrate": 128,
    "votes": 0
   },
   {
@@ -18665,7 +18665,7 @@
    "state": "",
    "tags": "general,news,talk",
    "codec": "AAC,H.264",
-   "bitrate": 340,
+   "bitrate": 339,
    "votes": 0
   },
   {
@@ -18729,7 +18729,7 @@
    "url": "https://stream-icy.bauermedia.pt/m8090.aac",
    "cover": "https://bauermedia.pt/m80/m80-90/favicon.ico",
    "state": "Macao, SAR of China",
-   "tags": "90s,hits,pop,retro,rock",
+   "tags": "1990s,hits,pop,retro,rock",
    "codec": "AAC",
    "bitrate": 128,
    "votes": 0
@@ -18742,18 +18742,7 @@
    "state": "Macao, SAR of China",
    "tags": "classic hits",
    "codec": "AAC",
-   "bitrate": 127,
-   "votes": 0
-  },
-  {
-   "uuid": "2c59da7b-3ac1-481a-8c8e-656163382326",
-   "name": "VOA Macau",
-   "url": "https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8",
-   "cover": "",
-   "state": "Macao",
-   "tags": "news,world news",
-   "codec": "AAC",
-   "bitrate": 140,
+   "bitrate": 128,
    "votes": 0
   },
   {
@@ -18775,7 +18764,7 @@
    "state": "Macao, SAR of China",
    "tags": "top 40,variety,world music",
    "codec": "AAC",
-   "bitrate": 128,
+   "bitrate": 127,
    "votes": 0
   }
  ]
